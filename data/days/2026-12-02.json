@@ -1,31 +1,7 @@
 {
  "date": "2026-12-02",
- "generatedAt": "2026-12-03T01:35:13.328Z",
+ "generatedAt": "2026-12-03T01:54:24.628Z",
  "screenings": [
-  {
-   "id": "c599fa029b50",
-   "theaterId": "regal-meridian",
-   "title": "You Can See Everything",
-   "normTitle": "you can see everything",
-   "start": "2026-12-02T12:10:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "ab3e7ef7f9f8",
-   "theaterId": "regal-meridian",
-   "title": "Hadoota",
-   "normTitle": "hadoota",
-   "start": "2026-12-02T12:20:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
   {
    "id": "74b471a0391d",
    "theaterId": "amc-oak-tree",
@@ -37,30 +13,6 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
    "source": "cinemaclock-amc-oak-tree"
-  },
-  {
-   "id": "2627c0863fb5",
-   "theaterId": "regal-meridian",
-   "title": "Ebenezer",
-   "normTitle": "ebenezer",
-   "start": "2026-12-02T12:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "b88bdb373f48",
-   "theaterId": "regal-meridian",
-   "title": "I Play Rocky",
-   "normTitle": "i play rocky",
-   "start": "2026-12-02T12:40:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "557b477f43d9",
@@ -102,18 +54,6 @@
    "source": "pacsci"
   },
   {
-   "id": "f842d976d338",
-   "theaterId": "regal-meridian",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-02T12:50:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
    "id": "f32197d45ddd",
    "theaterId": "amc-oak-tree",
    "title": "Focker-in-Law",
@@ -140,44 +80,6 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
-   "id": "c8b73bf28758",
-   "theaterId": "regal-meridian",
-   "title": "Hexed",
-   "normTitle": "hexed",
-   "start": "2026-12-02T13:00:00-08:00",
-   "formats": [
-    "3D"
-   ],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "ff2b60323c09",
-   "theaterId": "regal-meridian",
-   "title": "Focker-in-Law",
-   "normTitle": "focker in law",
-   "start": "2026-12-02T13:20:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "84a74e3ff916",
-   "theaterId": "regal-meridian",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-02T13:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
    "id": "525bdafa0ce3",
    "theaterId": "crest",
    "title": "La Bola Negra",
@@ -192,18 +94,6 @@
    "source": "crest"
   },
   {
-   "id": "7bc6fd2695d1",
-   "theaterId": "regal-meridian",
-   "title": "Paper Tiger",
-   "normTitle": "paper tiger",
-   "start": "2026-12-02T13:40:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
    "id": "789aa04fb80c",
    "theaterId": "crest",
    "title": "Focker In-Law",
@@ -214,20 +104,6 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/f3079a7e-f15d-5fe6-bb0f-6e28c36fa1d2",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
-  },
-  {
-   "id": "65f696baf36f",
-   "theaterId": "regal-meridian",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-02T13:50:00-08:00",
-   "formats": [
-    "3D"
-   ],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "40576805bc2e",
@@ -254,18 +130,6 @@
    "source": "crest"
   },
   {
-   "id": "3c037a22f98d",
-   "theaterId": "regal-meridian",
-   "title": "Bitter Christmas",
-   "normTitle": "bitter christmas",
-   "start": "2026-12-02T14:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
    "id": "0b3797a59a7b",
    "theaterId": "crest",
    "title": "Wild Horse Nine",
@@ -276,18 +140,6 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/ccaaae8b-9704-5393-b629-64c38b85fba7",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
-  },
-  {
-   "id": "42e87432d1af",
-   "theaterId": "regal-meridian",
-   "title": "Hexed",
-   "normTitle": "hexed",
-   "start": "2026-12-02T14:10:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "250b67493bff",
@@ -326,30 +178,6 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
-  },
-  {
-   "id": "18e283d49c57",
-   "theaterId": "regal-meridian",
-   "title": "Focker-in-Law",
-   "normTitle": "focker in law",
-   "start": "2026-12-02T14:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "9045e94d3722",
-   "theaterId": "regal-meridian",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-02T14:40:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "e18234ea033e",
@@ -400,45 +228,6 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
-   "id": "0827178da4ba",
-   "theaterId": "regal-meridian",
-   "title": "Hexed",
-   "normTitle": "hexed",
-   "start": "2026-12-02T15:10:00-08:00",
-   "formats": [
-    "3D",
-    "4DX"
-   ],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "12ca186783d3",
-   "theaterId": "regal-meridian",
-   "title": "I Play Rocky",
-   "normTitle": "i play rocky",
-   "start": "2026-12-02T15:20:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "62739b02af24",
-   "theaterId": "regal-meridian",
-   "title": "Wild Horse Nine",
-   "normTitle": "wild horse nine",
-   "start": "2026-12-02T15:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
    "id": "d8dae7182b8c",
    "theaterId": "admiral",
    "title": "I Play Rocky",
@@ -475,18 +264,6 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
-   "id": "9728b6d50763",
-   "theaterId": "regal-meridian",
-   "title": "Hexed",
-   "normTitle": "hexed",
-   "start": "2026-12-02T15:45:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
    "id": "e0fa33a2856f",
    "theaterId": "siff-uptown",
    "title": "Wild Horse Nine",
@@ -510,18 +287,6 @@
    "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
    "source": "cinemaclock-admiral"
-  },
-  {
-   "id": "3318ec1d561c",
-   "theaterId": "regal-meridian",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-02T15:50:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "278e34591aa6",
@@ -589,18 +354,6 @@
    "info": "Simon Stone · 2026 · 111 min"
   },
   {
-   "id": "6f058b2a81d9",
-   "theaterId": "regal-meridian",
-   "title": "Focker-in-Law",
-   "normTitle": "focker in law",
-   "start": "2026-12-02T16:05:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
    "id": "75a7e18238f0",
    "theaterId": "crest",
    "title": "La Bola Negra",
@@ -613,18 +366,6 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/202c4454-ba27-5380-a3d5-476c20737693",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
-  },
-  {
-   "id": "020386a1e3bf",
-   "theaterId": "regal-meridian",
-   "title": "You Can See Everything",
-   "normTitle": "you can see everything",
-   "start": "2026-12-02T16:10:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "73618e6683d9",
@@ -1877,10 +1618,10 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
-   "id": "5108d2a74206",
+   "id": "0841fb8100aa",
    "theaterId": "regal-meridian",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
+   "title": "Paper Tiger",
+   "normTitle": "paper tiger",
    "start": "2026-12-02T23:00:00-08:00",
    "formats": [],
    "tags": [],
@@ -1899,68 +1640,6 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
    "source": "cinemaclock-regal-thornton"
-  },
-  {
-   "id": "567f0d8a3b8a",
-   "theaterId": "regal-meridian",
-   "title": "The Polar Express",
-   "normTitle": "polar express",
-   "start": "2026-12-02T23:10:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "2e128a3227b8",
-   "theaterId": "regal-meridian",
-   "title": "Hershey",
-   "normTitle": "hershey",
-   "start": "2026-12-02T23:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "59a465ca45a2",
-   "theaterId": "regal-meridian",
-   "title": "Hexed",
-   "normTitle": "hexed",
-   "start": "2026-12-02T23:20:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "a29f71e4db55",
-   "theaterId": "regal-meridian",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-02T23:30:00-08:00",
-   "formats": [
-    "4DX"
-   ],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "4c015e638ee1",
-   "theaterId": "regal-meridian",
-   "title": "Focker-in-Law",
-   "normTitle": "focker in law",
-   "start": "2026-12-02T23:45:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
   }
  ]
 }
