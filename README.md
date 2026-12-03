@@ -8,8 +8,8 @@ and needs no server or database.
   parsing (no LLMs), and unit tests against saved real responses (`fixtures/`).
 - **Data** (`data/`): `days/YYYY-MM-DD.json` for today plus 13 days, and `meta.json` with theaters and
   each source's status. A GitHub Action rewrites these daily and commits them.
-- **Site** (`index.html`, `site/`): Vite and plain TypeScript, built to static files in `dist/`.
-  Vercel redeploys on every push, including the daily data commit.
+- **Site** (`index.html`, `site/`): Vite and plain TypeScript, built to static files in `dist/` and
+  published on GitHub Pages: **https://craigjson.github.io/seattle-movies/**
 
 See [`SOURCES.md`](SOURCES.md) for how each theater is read and why.
 
@@ -41,7 +41,7 @@ Actions tab ("Run workflow"):
    second per host, uses a User-Agent with a contact URL, and fetches each page once.
 3. A source that errors keeps its previous screenings and is marked `error`. A source that is usually
    busy but suddenly returns zero keeps its previous screenings and is marked `empty`.
-4. Commits `data/` if anything changed. Vercel sees the push and redeploys.
+4. Commits `data/` if anything changed, then calls `pages.yml` to rebuild and publish the site.
 5. On any problem it opens an issue labelled **scrape-alert**, or comments on the open one. When a
    later run is clean it closes that issue. Turn on GitHub notifications for the repo to get these
    by email.
@@ -50,21 +50,22 @@ GitHub pauses scheduled workflows on public repos after 60 days without reposito
 daily data commits normally keep it active, but if the site stops updating, check the Actions tab
 for a "workflow disabled" banner and re-enable it.
 
-## Deploy on Vercel
+## Deploy (GitHub Pages)
 
-1. Push this repo to GitHub (already done for `craigjson/seattle-movies`).
-2. In Vercel: **Add New → Project → Import** `seattle-movies`. The settings come from `vercel.json`
-   (framework Vite, `npm run build`, output `dist`), so accept the defaults and click **Deploy**.
-3. That's it. Every push to `main` redeploys, including the daily data commit.
-   `vercel.json` serves `/data/*.json` with `must-revalidate` so visitors always get the latest times.
+The site is published by `.github/workflows/pages.yml`, which builds `dist/` and deploys it to GitHub
+Pages. It runs on every push to `main`, from the daily scrape, and on demand ("Run workflow").
+Pages is set to **Source: GitHub Actions** (Settings → Pages).
 
-CLI alternative: `npx vercel login`, then `npx vercel link` and `npx vercel --prod` from the repo root.
-Connect the Git repository in the project settings so the daily commits trigger deploys.
+- Built with relative URLs (`base: './'`), so it works under `/seattle-movies/` or on a custom domain.
+- To use a custom domain, add it in Settings → Pages and point a DNS CNAME at `craigjson.github.io`.
+- Pages lets browsers and its CDN cache files for up to 10 minutes. The site requests data with
+  `cache: 'no-cache'`, so returning visitors revalidate and get the new times right after a deploy.
 
 ## Sharing a night
 
 The site opens on the next Monday (or tonight, on a Monday), showing only showtimes after 5 pm. To
-send friends a specific day, pick it and copy the URL, for example `https://<your-site>/#2026-12-14`.
+send friends a specific day, pick it and copy the URL, for example
+`https://craigjson.github.io/seattle-movies/#2026-12-14`.
 
 ## Adding a theater
 

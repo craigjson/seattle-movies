@@ -85,3 +85,11 @@ jobs:
           if [ -n "$ISSUE" ]; then
             gh issue close "$ISSUE" --comment "All sources healthy again on $(date +%F)."
           fi
+
+  deploy:
+    needs: scrape
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

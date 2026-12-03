@@ -35,7 +35,7 @@ const dateLabel = (d: string, opts: Intl.DateTimeFormatOptions) =>
 function loadDay(d: string): Promise<DayFile> {
   let p = dayCache.get(d);
   if (!p) {
-    p = fetch(`/data/days/${d}.json`, { cache: 'no-cache' }).then((r) => {
+    p = fetch(`data/days/${d}.json`, { cache: 'no-cache' }).then((r) => {
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       return r.json() as Promise<DayFile>;
     });
@@ -218,7 +218,7 @@ $('#theme').addEventListener('click', () => {
 window.addEventListener('hashchange', route);
 applyTheme();
 
-fetch('/data/meta.json', { cache: 'no-cache' })
+fetch('data/meta.json', { cache: 'no-cache' })
   .then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json() as Promise<Meta>; })
   .then((m) => {
     meta = m;

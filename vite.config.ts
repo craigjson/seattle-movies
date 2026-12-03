@@ -16,6 +16,8 @@ function copyData(): Plugin {
 }
 
 export default defineConfig({
+  // Relative asset URLs so the site works under a sub-path (GitHub Pages: /seattle-movies/).
+  base: './',
   publicDir: false,
   plugins: [copyData()],
   build: { outDir: 'dist', emptyOutDir: true, target: 'es2022' },
