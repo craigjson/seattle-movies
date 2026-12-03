@@ -1,0 +1,117 @@
+/* VOICE: a neighborhood paper's film page — quick, warm, practical.
+   IDEA: the theater marquee + the printed weekly listings column.
+   COLOUR and TYPE: velvet red band, marquee-bulb yellow accent, plain white page;
+   Big Shoulders Display for marquee lettering, Figtree for text. (Carried over from reference/index.html.) */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#140b0d);--ink:light-dark(#1b1214,#f3eaeb);--mute:light-dark(#6b5a5d,#b9a6a9);
+  --red:light-dark(#9b1426,#6a0d1a);--red-ink:#fff6f0;--bulb:#ffd04a;--line:light-dark(#eadfe0,#33222a);
+  --chip:light-dark(#f7ecee,#26161b);--pill:light-dark(#1b1214,#f3eaeb);--pill-ink:light-dark(#fff,#140b0d);
+  --link-hover:light-dark(#fbf3f4,#1f1216)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.skip{position:absolute;left:12px;top:-60px;z-index:10;background:var(--bulb);color:#1b1214;padding:10px 14px;border-radius:8px;font-weight:700}
+.skip:focus{top:12px}
+
+/* Marquee band */
+header{background:var(--red);color:var(--red-ink);position:relative;padding-bottom:clamp(34px,5vw,64px)}
+header::after{content:"";position:absolute;left:0;right:0;bottom:12px;height:12px;
+  background:radial-gradient(circle at 6px 6px,var(--bulb) 0 4px,rgba(255,208,74,.25) 5px 6px,transparent 7px) 0 0/22px 12px repeat-x}
+@media(prefers-reduced-motion:no-preference){header::after{animation:chase 1.6s steps(2) infinite}}
+@keyframes chase{50%{background-position:11px 0}}
+.mast{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 32px;align-items:end}
+.kick{font-weight:700;font-size:15px;letter-spacing:.02em;opacity:.85;margin:0 0 6px}
+h1{font:800 clamp(44px,9vw,96px)/.92 "Big Shoulders Display",Impact,sans-serif;margin:0;text-wrap:balance}
+.big{text-align:right}
+.big b{display:block;font:800 clamp(52px,9vw,104px)/.9 "Big Shoulders Display",Impact,sans-serif;color:var(--bulb)}
+.big span{font-weight:600}
+.status{margin:14px 0 0;font-size:15px;max-width:75ch;opacity:.95}
+.status em{font-style:normal;background:rgba(0,0,0,.22);padding:2px 8px;border-radius:99px;margin-right:6px;font-weight:700;white-space:nowrap}
+
+/* Day picker */
+.days{margin:22px -4px 0;overflow-x:auto;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.days-row{display:flex;gap:6px;padding:4px;width:max-content}
+.days a{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:56px;min-height:56px;padding:4px 8px;
+  border-radius:12px;text-decoration:none;background:rgba(0,0,0,.18);color:var(--red-ink);line-height:1.05;position:relative}
+.days a small{font:600 12px Figtree,sans-serif;text-transform:uppercase;letter-spacing:.06em;opacity:.85}
+.days a b{font:800 24px "Big Shoulders Display",Impact,sans-serif}
+.days a.mon::after{content:"";position:absolute;top:5px;right:6px;width:7px;height:7px;border-radius:50%;background:var(--bulb);box-shadow:0 0 6px var(--bulb)}
+.days a:hover{background:rgba(0,0,0,.3)}
+.days a[aria-current=date]{background:var(--bulb);color:#1b1214}
+.days a[aria-current=date].mon::after{background:#1b1214;box-shadow:none}
+
+/* Control strip */
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.seg{display:inline-flex;background:var(--chip);border-radius:99px;padding:3px}
+.seg button,.kinds button,.theme{font:600 15px Figtree,sans-serif;border:0;background:none;color:var(--ink);min-height:44px;padding:0 14px;border-radius:99px;cursor:pointer}
+.seg button{min-height:38px}
+.seg button[aria-pressed=true]{background:var(--pill);color:var(--pill-ink)}
+.kinds{display:flex;flex-wrap:wrap;gap:6px}
+.kinds button{background:var(--chip)}
+.kinds button[aria-pressed=true]{background:var(--bulb);color:#1b1214}
+.theme{background:var(--chip);margin-left:auto}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--bulb);outline-offset:2px}
+header a:focus-visible{outline-color:#fff}
+input[type=search],select{font:16px Figtree,sans-serif;min-height:44px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:0 12px}
+input[type=search]{flex:1 1 180px;max-width:320px}
+
+/* Listings */
+.main{padding-top:8px}
+#list:focus{outline:none}
+.film{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:10px 32px;padding:22px 0;border-bottom:1px solid var(--line)}
+.film h2,.th h2{font:800 clamp(26px,3.2vw,34px)/1.05 "Big Shoulders Display",Impact,sans-serif;margin:0;text-wrap:balance}
+.meta{color:var(--mute);margin:6px 0 0;font-size:15px}
+.tag{display:inline-block;font-size:13px;font-weight:700;background:var(--chip);border-radius:6px;padding:1px 8px;margin:6px 6px 0 0;white-space:nowrap}
+.tag.hot{background:var(--bulb);color:#1b1214}
+.where{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.where li{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:0 16px;align-items:baseline}
+.where .vn{font-weight:700;text-decoration:none;line-height:1.25;padding:4px 0}
+.where .vn small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.where .vn:hover{text-decoration:underline}
+.via{font-size:12px;font-weight:600;color:var(--mute);white-space:nowrap}
+.times{display:flex;flex-wrap:wrap;gap:0 6px;align-items:baseline;margin-left:-8px}
+/* Each showtime is a link to the theater's ticket page; padded to a 44px tap target. */
+.t{display:inline-flex;align-items:baseline;min-height:44px;padding:6px 8px 0;border-radius:8px;text-decoration:none;
+  font:800 30px/1 "Big Shoulders Display",Impact,sans-serif;white-space:nowrap;font-variant-numeric:tabular-nums}
+.t:hover{background:var(--link-hover)}
+.t small{font:700 14px Figtree,sans-serif;margin-left:2px}
+.t i{font:600 13px Figtree,sans-serif;font-style:normal;color:var(--mute);margin-left:5px}
+.t.early{color:var(--mute);font-size:22px}
+.note{grid-column:2;color:var(--mute);font-size:14px;margin:-2px 0 0}
+.th{padding:22px 0;border-bottom:1px solid var(--line)}
+.thh{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin-bottom:8px}
+.thh h2 a{text-decoration:none}
+.thh h2 a:hover{text-decoration:underline}
+.th .hood{color:var(--mute)}
+.th ul{list-style:none;margin:0;padding:0}
+.th li{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:0 16px;padding:4px 0;align-items:baseline}
+.th li b{font-weight:700}
+.pend{color:var(--mute);font-style:italic;margin:0}
+.empty{padding:48px 0;font-size:18px;color:var(--mute)}
+
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+footer h2{font:800 26px/1.1 "Big Shoulders Display",Impact,sans-serif;color:var(--ink);margin:0 0 10px}
+footer p{max-width:80ch}
+footer strong{color:var(--ink)}
+footer ul{columns:2 320px;padding-left:18px;margin:0 0 16px}
+footer li{break-inside:avoid;margin-bottom:6px}
+.st-ok{color:inherit}.st-empty,.st-error{color:var(--ink);font-weight:700}
+
+@media(max-width:760px){.film{grid-template-columns:minmax(0,1fr)}.th li{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.mast{grid-template-columns:minmax(0,1fr)}.big{text-align:left}
+  .where li{grid-template-columns:minmax(0,1fr)}.note{grid-column:1}.t{font-size:27px}
+  /* Compact controls on phones: not sticky, chips scroll sideways, search row shares the line. */
+  .bar{position:static}
+  .bar .wrap{gap:8px}
+  .seg button{padding:0 11px}
+  .kinds{flex-wrap:nowrap;overflow-x:auto;width:calc(100% + 32px);margin:0 -16px;padding:2px 16px;scrollbar-width:none}
+  .kinds::-webkit-scrollbar{display:none}
+  .kinds button{white-space:nowrap;flex:none}
+  input[type=search]{order:5;flex:1 1 140px;max-width:none}
+  #sort{order:6;flex:0 1 auto;width:8.5em}
+  .theme{order:7;margin-left:0;padding:0 12px}
+  .theme #themelbl{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}

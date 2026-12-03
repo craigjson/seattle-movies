@@ -1,0 +1,376 @@
+{
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-03T01:35:13.328Z",
+ "screenings": [
+  {
+   "id": "28bd7ffdfda4",
+   "theaterId": "pacsci-imax",
+   "title": "Blue Whales: Return of the Giants",
+   "normTitle": "blue whales return of the giants",
+   "start": "2026-12-10T12:45:00-08:00",
+   "formats": [
+    "2D",
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/79929/82970",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "818f665fde7f",
+   "theaterId": "crest",
+   "title": "Wild Horse Nine",
+   "normTitle": "wild horse nine",
+   "start": "2026-12-10T13:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/7963569f-14b0-5b24-8405-15f80a9a74c1",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "d6a13684f8c1",
+   "theaterId": "crest",
+   "title": "Ray Gunn",
+   "normTitle": "ray gunn",
+   "start": "2026-12-10T13:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/e5e0f922-e6cc-5c1a-925a-f323892a8e22",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "91ac347ce68d",
+   "theaterId": "crest",
+   "title": "Focker In-Law",
+   "normTitle": "focker in law",
+   "start": "2026-12-10T13:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/ca369c07-954e-5195-ac87-f9f337ac3043",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "3fefd43cded3",
+   "theaterId": "pacsci-imax",
+   "title": "Deep Sky",
+   "normTitle": "deep sky",
+   "start": "2026-12-10T14:15:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/81005/82959",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "c66bf9871612",
+   "theaterId": "crest",
+   "title": "In Waves",
+   "normTitle": "in waves",
+   "start": "2026-12-10T14:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/c1217db3-db71-5087-ad09-0563afdaa1f0",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "2596971471f0",
+   "theaterId": "siff-uptown",
+   "title": "Minotaur",
+   "normTitle": "minotaur",
+   "start": "2026-12-10T15:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-10",
+   "source": "siff",
+   "info": "Andrey Zvyagintsev · 2026 · 141 min"
+  },
+  {
+   "id": "4e0f5a0adc5f",
+   "theaterId": "pacsci-imax",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "normTitle": "hunger games sunrise on the reaping",
+   "start": "2026-12-10T16:00:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/82335/83009",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "90a98b96a95a",
+   "theaterId": "siff-downtown",
+   "title": "Elsinore",
+   "normTitle": "elsinore",
+   "start": "2026-12-10T16:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-10",
+   "source": "siff",
+   "info": "Simon Stone · 2026 · 111 min"
+  },
+  {
+   "id": "0da00f6cb146",
+   "theaterId": "siff-uptown",
+   "title": "Wild Horse Nine",
+   "normTitle": "wild horse nine",
+   "start": "2026-12-10T16:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/wild-horse-nine",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-10",
+   "source": "siff",
+   "info": "Martin McDonagh · 2026 · 118 min"
+  },
+  {
+   "id": "9ce45226528f",
+   "theaterId": "crest",
+   "title": "La Bola Negra",
+   "normTitle": "la bola negra",
+   "start": "2026-12-10T16:10:00-08:00",
+   "formats": [
+    "subtitled"
+   ],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/d10ccb2b-1100-5a31-a79c-8466876bb948",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "b1a503234a59",
+   "theaterId": "crest",
+   "title": "Ray Gunn",
+   "normTitle": "ray gunn",
+   "start": "2026-12-10T16:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/7d3dc1de-d953-54fc-b239-813320b40b97",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "fc889024050c",
+   "theaterId": "beacon",
+   "title": "Paris Pick-Up",
+   "normTitle": "paris pick up",
+   "start": "2026-12-10T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/paris-pick-up?showtime=7PI3G56SOSAEUJ7VAN6B4KHA",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
+  },
+  {
+   "id": "f4fdd9033afe",
+   "theaterId": "crest",
+   "title": "Wild Horse Nine",
+   "normTitle": "wild horse nine",
+   "start": "2026-12-10T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/68415700-abc1-515a-88a6-b5d703e5f5c1",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "600c8ed4b792",
+   "theaterId": "siff-uptown",
+   "title": "Club Kid",
+   "normTitle": "club kid",
+   "start": "2026-12-10T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-10",
+   "source": "siff",
+   "info": "Jordan Firstman · 2026 · 122 min"
+  },
+  {
+   "id": "4c1cb747c180",
+   "theaterId": "tasveer",
+   "title": "Josephine",
+   "normTitle": "josephine",
+   "start": "2026-12-10T16:35:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "f4b337f700b8",
+   "theaterId": "crest",
+   "title": "Focker In-Law",
+   "normTitle": "focker in law",
+   "start": "2026-12-10T16:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/d4a38f82-8f37-5ff7-9c2b-e2acf6a960c9",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "075846ac30e2",
+   "theaterId": "tasveer",
+   "title": "Wild Horse Nine",
+   "normTitle": "wild horse nine",
+   "start": "2026-12-10T16:55:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "06f74f130bdc",
+   "theaterId": "crest",
+   "title": "La Bola Negra",
+   "normTitle": "la bola negra",
+   "start": "2026-12-10T19:00:00-08:00",
+   "formats": [
+    "subtitled"
+   ],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/78d1fdd5-b3ee-5a17-af68-7f7678f93c02",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "74f8b19125fe",
+   "theaterId": "nwff",
+   "title": "Can't Stop The Music",
+   "normTitle": "cant stop the music",
+   "start": "2026-12-10T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://nwfilmforum.org/films/cant-stop-the-music/",
+   "sourceUrl": "https://nwfilmforum.org/calendar/?start=2026-12-06",
+   "source": "nwff"
+  },
+  {
+   "id": "281ac0e1f809",
+   "theaterId": "siff-downtown",
+   "title": "Elsinore",
+   "normTitle": "elsinore",
+   "start": "2026-12-10T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-10",
+   "source": "siff",
+   "info": "Simon Stone · 2026 · 111 min"
+  },
+  {
+   "id": "db4226ab36d7",
+   "theaterId": "tasveer",
+   "title": "Josephine",
+   "normTitle": "josephine",
+   "start": "2026-12-10T19:05:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "bad832c69bb4",
+   "theaterId": "crest",
+   "title": "Wild Horse Nine",
+   "normTitle": "wild horse nine",
+   "start": "2026-12-10T19:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/2ea82a95-8ac6-5c9f-8187-a8dd2a2098d6",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "0c3ba87231b1",
+   "theaterId": "siff-uptown",
+   "title": "Paper Tiger",
+   "normTitle": "paper tiger",
+   "start": "2026-12-10T19:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/paper-tiger",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-10",
+   "source": "siff",
+   "info": "James Gray · 2026 · 114 min"
+  },
+  {
+   "id": "0e5a3e25d0f8",
+   "theaterId": "crest",
+   "title": "Focker In-Law",
+   "normTitle": "focker in law",
+   "start": "2026-12-10T19:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/dfa32138-51b6-502e-9d12-f68b05921ba5",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "132478c0b1c7",
+   "theaterId": "beacon",
+   "title": "Perinbaba",
+   "normTitle": "perinbaba",
+   "start": "2026-12-10T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/perinbaba?showtime=F3YNSLYFDXA7UB4NRXE5A3FY",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
+  },
+  {
+   "id": "b16fad5c0e0e",
+   "theaterId": "crest",
+   "title": "Ray Gunn",
+   "normTitle": "ray gunn",
+   "start": "2026-12-10T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/b18a842f-f94f-5471-8acc-3636bf0aa36e",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "e4a922b0501c",
+   "theaterId": "siff-uptown",
+   "title": "Club Kid",
+   "normTitle": "club kid",
+   "start": "2026-12-10T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-10",
+   "source": "siff",
+   "info": "Jordan Firstman · 2026 · 122 min"
+  },
+  {
+   "id": "931b2f245be1",
+   "theaterId": "grand-illusion",
+   "title": "Hundreds of Beavers",
+   "normTitle": "hundreds of beavers",
+   "start": "2026-12-10T20:00:00-08:00",
+   "formats": [],
+   "tags": [
+    "Grand Illusion pop-up"
+   ],
+   "ticketUrl": "https://central-cinema.com/movie/hundreds-of-beavers-with-the-grand-illusion-northwoods-christmas-edition/",
+   "sourceUrl": "https://grandillusioncinema.org/film/hundreds-of-beavers-at-central-cinema/",
+   "source": "grand-illusion",
+   "info": "Mike Cheslik · 2024 · 108 min",
+   "note": "At Central Cinema"
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "generatedAt": "2026-12-03T01:35:13.328Z",
+ "days": [
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-12",
+  "2026-12-13",
+  "2026-12-14",
+  "2026-12-15"
+ ],
+ "theaters": [
+  {
+   "id": "siff-uptown",
+   "name": "SIFF Cinema Uptown",
+   "hood": "Lower Queen Anne",
+   "kind": "rep",
+   "url": "https://www.siff.net/cinema/cinema-venues/siff-cinema-uptown"
+  },
+  {
+   "id": "siff-downtown",
+   "name": "SIFF Cinema Downtown",
+   "hood": "Belltown",
+   "kind": "rep",
+   "url": "https://www.siff.net/cinema/cinema-venues/siff-cinema-downtown"
+  },
+  {
+   "id": "siff-film-center",
+   "name": "SIFF Film Center",
+   "hood": "Seattle Center",
+   "kind": "rep",
+   "url": "https://www.siff.net/cinema/cinema-venues/siff-film-center"
+  },
+  {
+   "id": "nwff",
+   "name": "Northwest Film Forum",
+   "hood": "Capitol Hill",
+   "kind": "rep",
+   "url": "https://nwfilmforum.org/calendar/"
+  },
+  {
+   "id": "beacon",
+   "name": "The Beacon",
+   "hood": "Columbia City",
+   "kind": "rep",
+   "url": "https://thebeacon.film/calendar"
+  },
+  {
+   "id": "tasveer",
+   "name": "Tasveer Film Center",
+   "hood": "Columbia City",
+   "kind": "rep",
+   "url": "https://filmcenter.tasveer.org/home"
+  },
+  {
+   "id": "grand-illusion",
+   "name": "Grand Illusion pop-up",
+   "hood": "Partner venues",
+   "kind": "rep",
+   "url": "https://grandillusioncinema.org/calendar/"
+  },
+  {
+   "id": "majestic-bay",
+   "name": "Majestic Bay",
+   "hood": "Ballard",
+   "kind": "hood",
+   "url": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8"
+  },
+  {
+   "id": "admiral",
+   "name": "Admiral Theater",
+   "hood": "West Seattle",
+   "kind": "hood",
+   "url": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater"
+  },
+  {
+   "id": "crest",
+   "name": "Crest Cinema Center",
+   "hood": "Shoreline",
+   "kind": "hood",
+   "url": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/"
+  },
+  {
+   "id": "amc-pacific-place",
+   "name": "AMC Pacific Place 11",
+   "hood": "Downtown",
+   "kind": "plex",
+   "url": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes"
+  },
+  {
+   "id": "amc-oak-tree",
+   "name": "AMC Oak Tree 6",
+   "hood": "North Seattle",
+   "kind": "plex",
+   "url": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes"
+  },
+  {
+   "id": "regal-meridian",
+   "name": "Regal Meridian",
+   "hood": "Downtown",
+   "kind": "plex",
+   "url": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931"
+  },
+  {
+   "id": "regal-thornton",
+   "name": "Regal Thornton Place",
+   "hood": "Northgate",
+   "kind": "plex",
+   "url": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937"
+  },
+  {
+   "id": "pacsci-imax",
+   "name": "Pacific Science Center IMAX",
+   "hood": "Seattle Center",
+   "kind": "plex",
+   "url": "https://my.pacificsciencecenter.org/events?k=imax"
+  }
+ ],
+ "sources": [
+  {
+   "id": "siff",
+   "name": "SIFF calendar",
+   "url": "https://www.siff.net/calendar",
+   "theaterIds": [
+    "siff-uptown",
+    "siff-downtown",
+    "siff-film-center"
+   ],
+   "lastRun": "2026-12-03T01:32:51.685Z",
+   "status": "ok",
+   "lastSuccess": "2026-12-03T01:32:51.685Z",
+   "count": 103
+  },
+  {
+   "id": "nwff",
+   "name": "Northwest Film Forum calendar",
+   "url": "https://nwfilmforum.org/calendar/",
+   "theaterIds": [
+    "nwff"
+   ],
+   "lastRun": "2026-12-03T01:32:51.685Z",
+   "status": "ok",
+   "lastSuccess": "2026-12-03T01:32:51.685Z",
+   "count": 28
+  },
+  {
+   "id": "beacon",
+   "name": "The Beacon calendar",
+   "url": "https://thebeacon.film/calendar",
+   "theaterIds": [
+    "beacon"
+   ],
+   "lastRun": "2026-12-03T01:32:51.685Z",
+   "status": "ok",
+   "lastSuccess": "2026-12-03T01:32:51.685Z",
+   "count": 27
+  },
+  {
+   "id": "grand-illusion",
+   "name": "Grand Illusion calendar",
+   "url": "https://grandillusioncinema.org/calendar/",
+   "theaterIds": [
+    "grand-illusion"
+   ],
+   "lastRun": "2026-12-03T01:32:51.685Z",
+   "status": "ok",
+   "lastSuccess": "2026-12-03T01:32:51.685Z",
+   "count": 12
+  },
+  {
+   "id": "tasveer",
+   "name": "Tasveer Film Center film pages",
+   "url": "https://filmcenter.tasveer.org/home",
+   "theaterIds": [
+    "tasveer"
+   ],
+   "lastRun": "2026-12-03T01:32:51.686Z",
+   "status": "ok",
+   "lastSuccess": "2026-12-03T01:32:51.686Z",
+   "count": 18
+  },
+  {
+   "id": "majestic-bay",
+   "name": "Majestic Bay (Veezi)",
+   "url": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "theaterIds": [
+    "majestic-bay"
+   ],
+   "lastRun": "2026-12-03T01:32:51.686Z",
+   "status": "ok",
+   "lastSuccess": "2026-12-03T01:32:51.686Z",
+   "count": 50
+  },
+  {
+   "id": "crest",
+   "name": "Landmark Crest (Landmark Theatres)",
+   "url": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "theaterIds": [
+    "crest"
+   ],
+   "lastRun": "2026-12-03T01:32:51.686Z",
+   "status": "ok",
+   "lastSuccess": "2026-12-03T01:32:51.686Z",
+   "count": 111
+  },
+  {
+   "id": "pacsci",
+   "name": "Pacific Science Center IMAX",
+   "url": "https://my.pacificsciencecenter.org/events?k=imax",
+   "theaterIds": [
+    "pacsci-imax"
+   ],
+   "lastRun": "2026-12-03T01:32:51.686Z",
+   "status": "ok",
+   "lastSuccess": "2026-12-03T01:32:51.686Z",
+   "count": 38
+  },
+  {
+   "id": "cinemaclock-admiral",
+   "name": "Admiral Theater via CinemaClock",
+   "url": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "theaterIds": [
+    "admiral"
+   ],
+   "lastRun": "2026-12-03T01:35:05.901Z",
+   "secondHand": true,
+   "status": "ok",
+   "lastSuccess": "2026-12-03T01:35:05.901Z",
+   "count": 71
+  },
+  {
+   "id": "cinemaclock-amc-pacific-place",
+   "name": "AMC Pacific Place 11 via CinemaClock",
+   "url": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "theaterIds": [
+    "amc-pacific-place"
+   ],
+   "lastRun": "2026-12-03T01:35:05.902Z",
+   "secondHand": true,
+   "status": "ok",
+   "lastSuccess": "2026-12-03T01:35:05.902Z",
+   "count": 246
+  },
+  {
+   "id": "cinemaclock-amc-oak-tree",
+   "name": "AMC Oak Tree 6 via CinemaClock",
+   "url": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "theaterIds": [
+    "amc-oak-tree"
+   ],
+   "lastRun": "2026-12-03T01:35:05.902Z",
+   "secondHand": true,
+   "status": "ok",
+   "lastSuccess": "2026-12-03T01:35:05.902Z",
+   "count": 125
+  },
+  {
+   "id": "cinemaclock-regal-meridian",
+   "name": "Regal Meridian via CinemaClock",
+   "url": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "theaterIds": [
+    "regal-meridian"
+   ],
+   "lastRun": "2026-12-03T01:35:05.902Z",
+   "secondHand": true,
+   "status": "ok",
+   "lastSuccess": "2026-12-03T01:35:05.902Z",
+   "count": 124
+  },
+  {
+   "id": "cinemaclock-regal-thornton",
+   "name": "Regal Thornton Place via CinemaClock",
+   "url": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "theaterIds": [
+    "regal-thornton"
+   ],
+   "lastRun": "2026-12-03T01:35:05.902Z",
+   "secondHand": true,
+   "status": "ok",
+   "lastSuccess": "2026-12-03T01:35:05.902Z",
+   "count": 120
+  },
+  {
+   "id": "cinemaclock-tasveer",
+   "name": "Tasveer Film Center via CinemaClock",
+   "url": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "theaterIds": [
+    "tasveer"
+   ],
+   "lastRun": "2026-12-03T01:35:05.902Z",
+   "secondHand": true,
+   "status": "ok",
+   "lastSuccess": "2026-12-03T01:35:05.902Z",
+   "count": 42
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-03T01:35:13.328Z",
+ "screenings": [
+  {
+   "id": "1c0c6272e4d4",
+   "theaterId": "siff-downtown",
+   "title": "Singin’ In the Rain",
+   "normTitle": "singin in the rain",
+   "start": "2026-12-13T11:00:00-08:00",
+   "formats": [],
+   "tags": [
+    "Community Screening"
+   ],
+   "ticketUrl": "https://www.siff.net/programs-and-events/community-screenings/singin-in-the-rain-cs",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-13",
+   "source": "siff",
+   "info": "Stanley Donen, Gene Kelly · 1952 · 103 min"
+  },
+  {
+   "id": "11362e723379",
+   "theaterId": "pacsci-imax",
+   "title": "Blue Whales: Return of the Giants",
+   "normTitle": "blue whales return of the giants",
+   "start": "2026-12-13T12:45:00-08:00",
+   "formats": [
+    "2D",
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/79929/82973",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "63a5ce685430",
+   "theaterId": "siff-film-center",
+   "title": "Rex: A Dinosaur’s Story – New Restoration",
+   "normTitle": "rex a dinosaurs story new restoration",
+   "start": "2026-12-13T13:00:00-08:00",
+   "formats": [],
+   "tags": [
+    "Grand Illusion pop-up"
+   ],
+   "ticketUrl": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=668782~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+   "sourceUrl": "https://grandillusioncinema.org/film/rex-a-dinosaurs-story-new-restoration/",
+   "source": "grand-illusion",
+   "info": "Haruki Kadokawa · 1993 · 106 min"
+  },
+  {
+   "id": "8ef3f68f889e",
+   "theaterId": "beacon",
+   "title": "Bluebeard's Eighth Wife",
+   "normTitle": "bluebeards eighth wife",
+   "start": "2026-12-13T14:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/bluebeard-s-eighth-wife?showtime=LY4ZLUIMF6LPKLTODVS2MMLR",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
+  },
+  {
+   "id": "7490af3bf111",
+   "theaterId": "siff-downtown",
+   "title": "The Godfather",
+   "normTitle": "godfather",
+   "start": "2026-12-13T14:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-13",
+   "source": "siff",
+   "info": "Francis Ford Coppola · 1972 · 175 min"
+  },
+  {
+   "id": "59168c7fa067",
+   "theaterId": "pacsci-imax",
+   "title": "Deep Sky",
+   "normTitle": "deep sky",
+   "start": "2026-12-13T14:15:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/81005/82962",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "de161321c01b",
+   "theaterId": "nwff",
+   "title": "The Apple",
+   "normTitle": "apple",
+   "start": "2026-12-13T15:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://nwfilmforum.org/films/the-apple/",
+   "sourceUrl": "https://nwfilmforum.org/calendar/?start=2026-12-13",
+   "source": "nwff"
+  },
+  {
+   "id": "07f463bd3375",
+   "theaterId": "nwff",
+   "title": "Xanadu",
+   "normTitle": "xanadu",
+   "start": "2026-12-13T15:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://nwfilmforum.org/films/xanadu/",
+   "sourceUrl": "https://nwfilmforum.org/calendar/?start=2026-12-13",
+   "source": "nwff"
+  },
+  {
+   "id": "b3744ce07086",
+   "theaterId": "pacsci-imax",
+   "title": "Project Hail Mary",
+   "normTitle": "project hail mary",
+   "start": "2026-12-13T16:00:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/82838/82843",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "8eb0b28f9dfb",
+   "theaterId": "siff-film-center",
+   "title": "Nirvanna the Band the Show the Movie",
+   "normTitle": "nirvanna the band the show the movie",
+   "start": "2026-12-13T16:00:00-08:00",
+   "formats": [
+    "35mm"
+   ],
+   "tags": [
+    "Grand Illusion pop-up"
+   ],
+   "ticketUrl": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=669018~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+   "sourceUrl": "https://grandillusioncinema.org/film/nirvanna-the-band-the-show-the-movie-the-35mm-print/",
+   "source": "grand-illusion",
+   "info": "Matt Johnson · 2026 · 100 min"
+  },
+  {
+   "id": "6f13fdcd1727",
+   "theaterId": "crest",
+   "title": "Ink",
+   "normTitle": "ink",
+   "start": "2026-12-13T16:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/a4338740-c088-5855-a03a-edad6ea61e5a",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "8e0742a40a4f",
+   "theaterId": "beacon",
+   "title": "2046",
+   "normTitle": "2046",
+   "start": "2026-12-13T17:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/2046?showtime=BY27YNNOLBB24M5AGUWHKXNI",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
+  },
+  {
+   "id": "f79c74e18800",
+   "theaterId": "siff-downtown",
+   "title": "The Godfather Part II",
+   "normTitle": "godfather part ii",
+   "start": "2026-12-13T18:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather-part-ii",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-13",
+   "source": "siff",
+   "info": "Francis Ford Coppola · 1974 · 200 min"
+  },
+  {
+   "id": "d5a7a0ee99c0",
+   "theaterId": "nwff",
+   "title": "Tr*nny Jackass",
+   "normTitle": "tr nny jackass",
+   "start": "2026-12-13T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://nwfilmforum.org/films/trnny-jackass/",
+   "sourceUrl": "https://nwfilmforum.org/calendar/?start=2026-12-13",
+   "source": "nwff"
+  },
+  {
+   "id": "aec393d587d3",
+   "theaterId": "siff-film-center",
+   "title": "Jawbreaker: A Film About Anti Cimex",
+   "normTitle": "jawbreaker a film about anti cimex",
+   "start": "2026-12-13T19:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/jawbreaker-a-film-about-anti-cimex",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-13",
+   "source": "siff",
+   "info": "Tomas Haglund and Oskar Sjödin · 2025 · 145 min"
+  },
+  {
+   "id": "d5807e3d309b",
+   "theaterId": "pacsci-imax",
+   "title": "Project Hail Mary",
+   "normTitle": "project hail mary",
+   "start": "2026-12-13T19:30:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/82838/82845",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Movie Monday Seattle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a neighborhood paper's film page — quick, warm, practical.
+   IDEA: the theater marquee + the printed weekly listings column.
+   PICTURE: the listings themselves, with big hanging showtimes, under a bulb-lit marquee band.
+   COLOUR and TYPE: velvet red band, marquee-bulb yellow accent, plain white page; Big Shoulders Display for marquee lettering, Figtree for text.
+   LAYOUT: marquee band, sticky control strip, film rows (title left, theaters + times right), sources at the foot. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#140b0d);--ink:light-dark(#1b1214,#f3eaeb);--mute:light-dark(#6b5a5d,#b9a6a9);
+  --red:light-dark(#9b1426,#6a0d1a);--red-ink:#fff6f0;--bulb:#ffd04a;--line:light-dark(#eadfe0,#33222a);
+  --chip:light-dark(#f7ecee,#26161b);--pill:light-dark(#1b1214,#f3eaeb);--pill-ink:light-dark(#fff,#140b0d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--red);color:var(--red-ink);position:relative;padding-bottom:clamp(34px,5vw,64px)}
+header::after{content:"";position:absolute;left:0;right:0;bottom:12px;height:12px;
+  background:radial-gradient(circle at 6px 6px,var(--bulb) 0 4px,rgba(255,208,74,.25) 5px 6px,transparent 7px) 0 0/22px 12px repeat-x}
+@media(prefers-reduced-motion:no-preference){header::after{animation:chase 1.6s steps(2) infinite}}
+@keyframes chase{50%{background-position:11px 0}}
+.mast{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 32px;align-items:end}
+.kick{font-weight:700;font-size:15px;letter-spacing:.02em;opacity:.85;margin:0 0 6px}
+h1{font:800 clamp(44px,9vw,96px)/.92 "Big Shoulders Display",Impact,sans-serif;margin:0;text-wrap:balance}
+.big{text-align:right}
+.big b{display:block;font:800 clamp(52px,9vw,104px)/.9 "Big Shoulders Display",Impact,sans-serif;color:var(--bulb)}
+.big span{font-weight:600}
+.status{margin:14px 0 0;font-size:15px;max-width:70ch;opacity:.92}
+.status em{font-style:normal;background:rgba(0,0,0,.22);padding:2px 8px;border-radius:99px;margin-right:6px;font-weight:700;white-space:nowrap}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.seg{display:inline-flex;background:var(--chip);border-radius:99px;padding:3px}
+.seg button,.kinds button{font:600 15px Figtree,sans-serif;border:0;background:none;color:var(--ink);min-height:40px;padding:0 14px;border-radius:99px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--pill);color:var(--pill-ink)}
+.kinds{display:flex;flex-wrap:wrap;gap:6px}
+.kinds button{background:var(--chip)}
+.kinds button[aria-pressed=true]{background:var(--bulb);color:#1b1214}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--bulb);outline-offset:2px}
+input[type=search],select{font:16px Figtree,sans-serif;min-height:44px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:0 12px}
+input[type=search]{flex:1 1 180px;max-width:320px}
+main{padding-top:8px}
+.film{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:10px 32px;padding:22px 0;border-bottom:1px solid var(--line)}
+.film h3,.th h3{font:800 clamp(26px,3.2vw,34px)/1.05 "Big Shoulders Display",Impact,sans-serif;margin:0;text-wrap:balance}
+.meta{color:var(--mute);margin:6px 0 0;font-size:15px}
+.tag{display:inline-block;font-size:13px;font-weight:700;background:var(--chip);border-radius:6px;padding:1px 8px;margin:6px 6px 0 0;white-space:nowrap}
+.tag.hot{background:var(--bulb);color:#1b1214}
+.where{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.where li{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:4px 16px;align-items:baseline}
+.where .vn{font-weight:700;text-decoration:none;line-height:1.25}
+.where .vn small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.where .vn:hover{text-decoration:underline}
+.times{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline}
+.t{font:800 30px/1 "Big Shoulders Display",Impact,sans-serif;white-space:nowrap;font-variant-numeric:tabular-nums}
+.t small{font:700 14px Figtree,sans-serif;margin-left:2px}
+.t i{font:600 13px Figtree,sans-serif;font-style:normal;color:var(--mute);margin-left:4px}
+.t.early{color:var(--mute);font-size:22px}
+.note{grid-column:2;color:var(--mute);font-size:14px;margin:-2px 0 0}
+.th{padding:22px 0;border-bottom:1px solid var(--line)}
+.thh{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin-bottom:8px}
+.th .hood{color:var(--mute)}
+.th ul{list-style:none;margin:0;padding:0}
+.th li{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:4px 16px;padding:6px 0;align-items:baseline}
+.th li b{font-weight:700}
+.pend{color:var(--mute);font-style:italic}
+.empty{padding:48px 0;font-size:18px;color:var(--mute)}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+footer h2{font:800 26px/1.1 "Big Shoulders Display",Impact,sans-serif;color:var(--ink);margin:0 0 10px}
+footer ul{columns:2 300px;padding-left:18px;margin:0 0 16px}
+footer li{break-inside:avoid;margin-bottom:4px}
+@media(max-width:760px){.film{grid-template-columns:minmax(0,1fr)}.th li{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.mast{grid-template-columns:minmax(0,1fr)}.big{text-align:left}
+  .where li{grid-template-columns:minmax(0,1fr)}.note{grid-column:1}.t{font-size:27px}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <div class="mast">
+      <div>
+        <p class="kick">Movie Monday · Seattle showtimes</p>
+        <h1 id="day">Loading this week…</h1>
+      </div>
+      <div class="big" aria-live="polite"><b id="count">–</b><span id="countlbl">films</span></div>
+    </div>
+    <p class="status" id="status"></p>
+  </div>
+</header>
+
+<nav class="bar" aria-label="Filters">
+  <div class="wrap">
+    <div class="seg" role="group" aria-label="Time of day">
+      <button id="eve1" data-eve="1">After 5 pm</button><button id="eve0" data-eve="0">All day</button>
+    </div>
+    <div class="seg" role="group" aria-label="View">
+      <button id="vfilm" data-view="film">By film</button><button id="vth" data-view="theater">By theater</button>
+    </div>
+    <div class="kinds" role="group" aria-label="Theater type">
+      <button data-kind="all">All theaters</button><button data-kind="rep">Rep &amp; arthouse</button><button data-kind="hood">Neighborhood</button><button data-kind="plex">Multiplex</button>
+    </div>
+    <select id="sort" aria-label="Sort films"><option value="az">A–Z</option><option value="early">Earliest first</option><option value="wide">Most theaters</option></select>
+    <input id="q" type="search" placeholder="Search film or theater" aria-label="Search film or theater">
+  </div>
+</nav>
+
+<main class="band" style="padding-top:8px"><div class="wrap" id="list"><p class="empty">Loading showtimes…</p></div></main>
+
+<footer class="band">
+  <div class="wrap">
+    <h2>Where this comes from</h2>
+    <p>Pulled automatically from each theater's own calendar or a listings mirror. Times can change, so tap a theater before you head out.</p>
+    <ul id="sources"></ul>
+    <p id="updated"></p>
+  </div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const CUT=17*60;
+const KIND={rep:'Rep & arthouse',hood:'Neighborhood',plex:'Multiplex'};
+const st={eve:true,view:'film',kind:'all',sort:'az',q:''};
+try{Object.assign(st,JSON.parse(localStorage.getItem('mm-prefs')||'{}'));st.q=''}catch(e){}
+const save=()=>{try{const{q,...p}=st;localStorage.setItem('mm-prefs',JSON.stringify(p))}catch(e){}};
+let D=null,TH={};
+
+const mins=t=>{const[h,m]=String(t).split(':').map(Number);return h*60+(m||0)};
+const clock=t=>{let[h,m]=String(t).split(':').map(Number);const ap=h>=12?'pm':'am';h=h%12||12;return `${h}:${String(m||0).padStart(2,'0')}<small>${ap}</small>`};
+const key=s=>String(s).toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const timeHTML=x=>`<span class="t${mins(x.t)<CUT?' early':''}">${clock(esc(x.t))}${x.f?`<i>${esc(x.f)}</i>`:''}</span>`;
+const tagHTML=t=>`<span class="tag${/free|35mm|70mm|secret/i.test(t)?' hot':''}">${esc(t)}</span>`;
+
+function rows(){
+  const q=st.q.trim().toLowerCase();
+  return D.showings.map(s=>{
+    const th=TH[s.venue];
+    const times=[...(s.times||[])].filter(x=>!st.eve||mins(x.t)>=CUT).sort((a,b)=>mins(a.t)-mins(b.t));
+    return {...s,th,times};
+  }).filter(s=>s.th&&s.times.length&&(st.kind==='all'||s.th.kind===st.kind)&&
+    (!q||[s.film,s.th.name,s.th.hood,...(s.tags||[])].join(' ').toLowerCase().includes(q)));
+}
+
+function byFilm(rs){
+  const g=new Map();
+  for(const r of rs){const k=key(r.film);if(!g.has(k))g.set(k,{film:r.film,info:'',tags:new Set(),list:[]});
+    const f=g.get(k);f.list.push(r);if(r.info&&!f.info)f.info=r.info;(r.tags||[]).forEach(t=>f.tags.add(t))}
+  const films=[...g.values()];
+  films.forEach(f=>{f.first=Math.min(...f.list.map(r=>mins(r.times[0].t)));f.list.sort((a,b)=>mins(a.times[0].t)-mins(b.times[0].t))});
+  const by={az:(a,b)=>a.film.localeCompare(b.film),early:(a,b)=>a.first-b.first||a.film.localeCompare(b.film),
+    wide:(a,b)=>b.list.length-a.list.length||a.film.localeCompare(b.film)}[st.sort]||((a,b)=>0);
+  return films.sort(by);
+}
+
+function renderFilms(rs){
+  const films=byFilm(rs);
+  return films.map(f=>`<article class="film">
+    <div><h3>${esc(f.film)}</h3>${f.info?`<p class="meta">${esc(f.info)}</p>`:''}<div>${[...f.tags].map(tagHTML).join('')}</div></div>
+    <ul class="where">${f.list.map(r=>`<li>
+      <a class="vn" href="${esc(r.link||r.th.url)}" target="_blank" rel="noopener">${esc(r.th.name)}<small>${esc(r.th.hood)}</small></a>
+      <span class="times">${r.times.map(timeHTML).join('')}</span>
+      ${r.note?`<p class="note">${esc(r.note)}</p>`:''}</li>`).join('')}</ul>
+  </article>`).join('');
+}
+
+function renderTheaters(rs){
+  const vis=D.theaters.filter(t=>st.kind==='all'||t.kind===st.kind);
+  return vis.map(t=>{
+    const mine=rs.filter(r=>r.venue===t.id).sort((a,b)=>mins(a.times[0].t)-mins(b.times[0].t));
+    if(st.q&&!mine.length)return '';
+    let body;
+    if(t.status==='pending'||t.status==='error')body=`<p class="pend">${esc(t.note||'Monday times not posted yet')}</p>`;
+    else if(!mine.length)body=`<p class="pend">Nothing ${st.eve?'after 5 pm':'listed'} this Monday.</p>`;
+    else body=`<ul>${mine.map(r=>`<li><div><b>${esc(r.film)}</b>${(r.tags||[]).map(tagHTML).join('')}${r.note?`<div class="meta">${esc(r.note)}</div>`:''}</div><span class="times">${r.times.map(timeHTML).join('')}</span></li>`).join('')}</ul>`;
+    return `<section class="th"><div class="thh"><h3><a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.name)}</a></h3><span class="hood">${esc(t.hood)} · ${esc(KIND[t.kind]||'')}</span></div>${body}</section>`;
+  }).join('');
+}
+
+function render(){
+  if(!D)return;
+  $$('[data-eve]').forEach(b=>b.setAttribute('aria-pressed',String((b.dataset.eve==='1')===st.eve)));
+  $$('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===st.view)));
+  $$('[data-kind]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.kind===st.kind)));
+  $('#sort').value=st.sort;$('#sort').hidden=st.view!=='film';
+  const rs=rows();
+  const nf=new Set(rs.map(r=>key(r.film))).size, nt=new Set(rs.map(r=>r.venue)).size;
+  $('#count').textContent=nf;
+  $('#countlbl').textContent=`${nf===1?'film':'films'} ${st.eve?'after 5 pm':'all day'} · ${nt} ${nt===1?'theater':'theaters'}`;
+  const html=st.view==='film'?renderFilms(rs):renderTheaters(rs);
+  $('#list').innerHTML=html||`<p class="empty">Nothing matches. Try “All day”, another theater type, or clear the search.</p>`;
+}
+
+function boot(d){
+  D=d;TH=Object.fromEntries(D.theaters.map(t=>[t.id,t]));
+  const [y,m,dd]=D.date.split('-').map(Number);
+  const day=new Date(y,m-1,dd);
+  $('#day').textContent=day.toLocaleDateString('en-US',{weekday:'long',month:'short',day:'numeric'});
+  document.title=`Movie Monday · ${day.toLocaleDateString('en-US',{month:'short',day:'numeric'})}`;
+  const pend=D.theaters.filter(t=>t.status==='pending'||t.status==='error').length;
+  $('#status').innerHTML=`<em>${D.status==='final'?'Final list':'Early look'}</em>${esc(D.note||'')}`;
+  $('#updated').textContent=`Last updated ${D.updated_label||''}${pend?` · ${pend} theater${pend>1?'s':''} still pending`:''}.`;
+  const label={ok:'listed',none:'nothing Monday',pending:'pending',error:'couldn’t read'};
+  $('#sources').innerHTML=D.theaters.map(t=>`<li><a href="${esc(t.src||t.url)}" target="_blank" rel="noopener">${esc(t.name)}</a> — ${esc(label[t.status]||t.status)}</li>`).join('')+
+    (D.extra_sources||[]).map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a></li>`).join('');
+  render();
+}
+
+$$('[data-eve]').forEach(b=>b.addEventListener('click',()=>{st.eve=b.dataset.eve==='1';save();render()}));
+$$('[data-view]').forEach(b=>b.addEventListener('click',()=>{st.view=b.dataset.view;save();render()}));
+$$('[data-kind]').forEach(b=>b.addEventListener('click',()=>{st.kind=b.dataset.kind;save();render()}));
+$('#sort').addEventListener('change',e=>{st.sort=e.target.value;save();render()});
+$('#q').addEventListener('input',e=>{st.q=e.target.value;render()});
+
+fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(boot)
+  .catch(()=>{$('#day').textContent='Couldn’t load showtimes';$('#list').innerHTML='<p class="empty">The showtimes file didn’t load. Reload the page in a moment.</p>'});
+}
+</script>
+</body>
+</html>

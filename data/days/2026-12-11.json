@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-03T01:35:13.328Z",
+ "screenings": [
+  {
+   "id": "23ae27f78d73",
+   "theaterId": "pacsci-imax",
+   "title": "Blue Whales: Return of the Giants",
+   "normTitle": "blue whales return of the giants",
+   "start": "2026-12-11T12:45:00-08:00",
+   "formats": [
+    "2D",
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/79929/82971",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "cdaa18a1a763",
+   "theaterId": "pacsci-imax",
+   "title": "Deep Sky",
+   "normTitle": "deep sky",
+   "start": "2026-12-11T14:15:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/81005/82960",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "1184cdc8ae72",
+   "theaterId": "pacsci-imax",
+   "title": "Project Hail Mary",
+   "normTitle": "project hail mary",
+   "start": "2026-12-11T16:00:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/82838/82840",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "9231087db134",
+   "theaterId": "crest",
+   "title": "Ink",
+   "normTitle": "ink",
+   "start": "2026-12-11T16:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/acc68a6e-0c78-5640-bd5d-6ec3bf8e75c0",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "df75233d0f87",
+   "theaterId": "nwff",
+   "title": "The Annual NWFF Holiday Party!",
+   "normTitle": "annual nwff holiday party",
+   "start": "2026-12-11T18:00:00-08:00",
+   "formats": [],
+   "tags": [
+    "Event",
+    "Open Arthouse"
+   ],
+   "ticketUrl": "https://nwfilmforum.org/events/open-arthouse-the-annual-nwff-holiday-party/",
+   "sourceUrl": "https://nwfilmforum.org/calendar/?start=2026-12-06",
+   "source": "nwff"
+  },
+  {
+   "id": "628c30038c8a",
+   "theaterId": "siff-downtown",
+   "title": "The Godfather",
+   "normTitle": "godfather",
+   "start": "2026-12-11T18:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-11",
+   "source": "siff",
+   "info": "Francis Ford Coppola · 1972 · 175 min"
+  },
+  {
+   "id": "ffe76e1a9183",
+   "theaterId": "beacon",
+   "title": "Walker",
+   "normTitle": "walker",
+   "start": "2026-12-11T19:00:00-08:00",
+   "formats": [],
+   "tags": [
+    "Seattle Against War"
+   ],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/seattle-against-war-presents-walker?showtime=SOTTJMATYOFHZTUWUILH57RV",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
+  },
+  {
+   "id": "e2b517764ef5",
+   "theaterId": "siff-film-center",
+   "title": "Nirvanna the Band the Show Season 1",
+   "normTitle": "nirvanna the band the show season 1",
+   "start": "2026-12-11T19:00:00-08:00",
+   "formats": [],
+   "tags": [
+    "Grand Illusion pop-up"
+   ],
+   "ticketUrl": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=668961~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+   "sourceUrl": "https://grandillusioncinema.org/film/nirvanna-the-band-the-show-season-1/",
+   "source": "grand-illusion",
+   "info": "Matt Johnson · 2017 · 184 min"
+  },
+  {
+   "id": "5a1c4257f7e9",
+   "theaterId": "pacsci-imax",
+   "title": "Project Hail Mary",
+   "normTitle": "project hail mary",
+   "start": "2026-12-11T19:30:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/82838/82841",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "f0dec383010f",
+   "theaterId": "beacon",
+   "title": "Goodbye, 20th Century!",
+   "normTitle": "goodbye 20th century",
+   "start": "2026-12-11T22:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/goodbye-20th-century?showtime=EVYGP4P5GRENOTHSR32XWCTI",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
+  }
+ ]
+}

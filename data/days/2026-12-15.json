@@ -1,0 +1,92 @@
+{
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-03T01:35:13.328Z",
+ "screenings": [
+  {
+   "id": "08f694a28663",
+   "theaterId": "beacon",
+   "title": "2046",
+   "normTitle": "2046",
+   "start": "2026-12-15T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/2046?showtime=DVLVTX53HKC4QBJBOBM4QKSG",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
+  },
+  {
+   "id": "1277aaf8424d",
+   "theaterId": "siff-downtown",
+   "title": "The Death of Michael Corleone",
+   "normTitle": "death of michael corleone",
+   "start": "2026-12-15T18:00:00-08:00",
+   "formats": [],
+   "tags": [
+    "The Godfather Coda"
+   ],
+   "ticketUrl": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather-coda-the-death-of-michael-corleone",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-15",
+   "source": "siff",
+   "info": "Francis Ford Coppola · 1990 · 158 min"
+  },
+  {
+   "id": "22da114bf698",
+   "theaterId": "siff-uptown",
+   "title": "Cameron Winter at Carnegie Hall",
+   "normTitle": "cameron winter at carnegie hall",
+   "start": "2026-12-15T18:00:00-08:00",
+   "formats": [
+    "35mm"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/cameron-winter-at-carnegie-hall",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-15",
+   "source": "siff",
+   "info": "Paul Thomas Anderson · 2026 · 72 min"
+  },
+  {
+   "id": "98dc9b69017d",
+   "theaterId": "siff-film-center",
+   "title": "Miami Vice: The Director’s Final Cut",
+   "normTitle": "miami vice the directors final cut",
+   "start": "2026-12-15T19:00:00-08:00",
+   "formats": [
+    "4K restoration"
+   ],
+   "tags": [
+    "Grand Illusion pop-up"
+   ],
+   "ticketUrl": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=668870~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+   "sourceUrl": "https://grandillusioncinema.org/film/miami-vice-the-directors-final-cut-new-4k-restoration/",
+   "source": "grand-illusion",
+   "info": "Michael Mann · 2006/2026 · 133 min · 4K DCP"
+  },
+  {
+   "id": "aef93a146c83",
+   "theaterId": "beacon",
+   "title": "Morvern Callar",
+   "normTitle": "morvern callar",
+   "start": "2026-12-15T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/morvern-callar?showtime=3MEMTWRLIYWPJPGIEAT725F6",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
+  },
+  {
+   "id": "bb4704a566e1",
+   "theaterId": "siff-uptown",
+   "title": "Cameron Winter at Carnegie Hall",
+   "normTitle": "cameron winter at carnegie hall",
+   "start": "2026-12-15T20:30:00-08:00",
+   "formats": [
+    "35mm"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/cameron-winter-at-carnegie-hall",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-15",
+   "source": "siff",
+   "info": "Paul Thomas Anderson · 2026 · 72 min"
+  }
+ ]
+}

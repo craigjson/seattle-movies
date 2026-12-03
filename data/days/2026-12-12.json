@@ -1,0 +1,221 @@
+{
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-03T01:35:13.328Z",
+ "screenings": [
+  {
+   "id": "c2fc1f1726b8",
+   "theaterId": "siff-downtown",
+   "title": "The Godfather",
+   "normTitle": "godfather",
+   "start": "2026-12-12T11:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-12",
+   "source": "siff",
+   "info": "Francis Ford Coppola · 1972 · 175 min"
+  },
+  {
+   "id": "4da12e735423",
+   "theaterId": "siff-film-center",
+   "title": "Nirvanna the Band the Show Season 2",
+   "normTitle": "nirvanna the band the show season 2",
+   "start": "2026-12-12T12:00:00-08:00",
+   "formats": [],
+   "tags": [
+    "Grand Illusion pop-up"
+   ],
+   "ticketUrl": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=668964~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+   "sourceUrl": "https://grandillusioncinema.org/film/nirvanna-the-band-the-show-season-2/",
+   "source": "grand-illusion",
+   "info": "Matt Johnson · 2017 · 176 min"
+  },
+  {
+   "id": "b494f5f1000c",
+   "theaterId": "pacsci-imax",
+   "title": "Blue Whales: Return of the Giants",
+   "normTitle": "blue whales return of the giants",
+   "start": "2026-12-12T12:45:00-08:00",
+   "formats": [
+    "2D",
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/79929/82972",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "1164e913687c",
+   "theaterId": "nwff",
+   "title": "Xanadu",
+   "normTitle": "xanadu",
+   "start": "2026-12-12T14:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://nwfilmforum.org/films/xanadu/",
+   "sourceUrl": "https://nwfilmforum.org/calendar/?start=2026-12-13",
+   "source": "nwff"
+  },
+  {
+   "id": "5c472bd93aff",
+   "theaterId": "siff-uptown",
+   "title": "The Muppet Christmas Carol",
+   "normTitle": "muppet christmas carol",
+   "start": "2026-12-12T14:00:00-08:00",
+   "formats": [],
+   "tags": [
+    "Holiday Favorites"
+   ],
+   "ticketUrl": "https://www.siff.net/programs-and-events/holiday-favorites/the-muppet-christmas-carol",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-12",
+   "source": "siff",
+   "info": "Brian Henson · 1992 · 85 min"
+  },
+  {
+   "id": "d2fa956a56ad",
+   "theaterId": "pacsci-imax",
+   "title": "Deep Sky",
+   "normTitle": "deep sky",
+   "start": "2026-12-12T14:15:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/81005/82961",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "1d79b031fb37",
+   "theaterId": "nwff",
+   "title": "Castration Movie ⅗ Year of the Hyaena",
+   "normTitle": "castration movie 3 5 year of the hyaena",
+   "start": "2026-12-12T15:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://nwfilmforum.org/films/castration-movie-year-of-the-hyaena/",
+   "sourceUrl": "https://nwfilmforum.org/calendar/?start=2026-12-13",
+   "source": "nwff"
+  },
+  {
+   "id": "bdb254ca95cf",
+   "theaterId": "siff-downtown",
+   "title": "The Godfather Part II",
+   "normTitle": "godfather part ii",
+   "start": "2026-12-12T15:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather-part-ii",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-12",
+   "source": "siff",
+   "info": "Francis Ford Coppola · 1974 · 200 min"
+  },
+  {
+   "id": "18a577e9cb03",
+   "theaterId": "pacsci-imax",
+   "title": "Project Hail Mary",
+   "normTitle": "project hail mary",
+   "start": "2026-12-12T16:00:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/82838/82842",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "6314a3aa3bf3",
+   "theaterId": "siff-film-center",
+   "title": "Rex: A Dinosaur’s Story – New Restoration",
+   "normTitle": "rex a dinosaurs story new restoration",
+   "start": "2026-12-12T16:00:00-08:00",
+   "formats": [],
+   "tags": [
+    "Grand Illusion pop-up"
+   ],
+   "ticketUrl": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=668782~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+   "sourceUrl": "https://grandillusioncinema.org/film/rex-a-dinosaurs-story-new-restoration/",
+   "source": "grand-illusion",
+   "info": "Haruki Kadokawa · 1993 · 106 min"
+  },
+  {
+   "id": "72ea683ec4b9",
+   "theaterId": "nwff",
+   "title": "Can't Stop The Music",
+   "normTitle": "cant stop the music",
+   "start": "2026-12-12T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://nwfilmforum.org/films/cant-stop-the-music/",
+   "sourceUrl": "https://nwfilmforum.org/calendar/?start=2026-12-13",
+   "source": "nwff"
+  },
+  {
+   "id": "01d8c90c54a7",
+   "theaterId": "crest",
+   "title": "Ink",
+   "normTitle": "ink",
+   "start": "2026-12-12T16:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/b03b325f-875e-5c9c-af77-4d4da346e541",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "5e2852c7d909",
+   "theaterId": "beacon",
+   "title": "Goodbye, 20th Century!",
+   "normTitle": "goodbye 20th century",
+   "start": "2026-12-12T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/goodbye-20th-century?showtime=YAJLRGV6NNZS2XLIIKRUC5DX",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
+  },
+  {
+   "id": "001cdd9b3958",
+   "theaterId": "nwff",
+   "title": "The Apple",
+   "normTitle": "apple",
+   "start": "2026-12-12T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://nwfilmforum.org/films/the-apple/",
+   "sourceUrl": "https://nwfilmforum.org/calendar/?start=2026-12-13",
+   "source": "nwff"
+  },
+  {
+   "id": "c60d0f12b1d0",
+   "theaterId": "pacsci-imax",
+   "title": "Project Hail Mary",
+   "normTitle": "project hail mary",
+   "start": "2026-12-12T19:30:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/82838/82844",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "f1b0212a7faf",
+   "theaterId": "siff-downtown",
+   "title": "The Death of Michael Corleone",
+   "normTitle": "death of michael corleone",
+   "start": "2026-12-12T19:30:00-08:00",
+   "formats": [],
+   "tags": [
+    "The Godfather Coda"
+   ],
+   "ticketUrl": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather-coda-the-death-of-michael-corleone",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-12",
+   "source": "siff",
+   "info": "Francis Ford Coppola · 1990 · 158 min"
+  }
+ ]
+}

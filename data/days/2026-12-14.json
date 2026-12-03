@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-03T01:35:13.328Z",
+ "screenings": [
+  {
+   "id": "26e59e22f85c",
+   "theaterId": "beacon",
+   "title": "Bluebeard's Eighth Wife",
+   "normTitle": "bluebeards eighth wife",
+   "start": "2026-12-14T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/bluebeard-s-eighth-wife?showtime=TJZ7FKNUBURX5PEXYQ5FNWNO",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
+  },
+  {
+   "id": "d4eadeb8a71b",
+   "theaterId": "siff-downtown",
+   "title": "The Godfather Part II",
+   "normTitle": "godfather part ii",
+   "start": "2026-12-14T18:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather-part-ii",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-14",
+   "source": "siff",
+   "info": "Francis Ford Coppola · 1974 · 200 min"
+  },
+  {
+   "id": "e2110954a74b",
+   "theaterId": "siff-uptown",
+   "title": "The Muppet Christmas Carol",
+   "normTitle": "muppet christmas carol",
+   "start": "2026-12-14T18:30:00-08:00",
+   "formats": [],
+   "tags": [
+    "Holiday Favorites"
+   ],
+   "ticketUrl": "https://www.siff.net/programs-and-events/holiday-favorites/the-muppet-christmas-carol",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-14",
+   "source": "siff",
+   "info": "Brian Henson · 1992 · 85 min"
+  },
+  {
+   "id": "4088799dd9e6",
+   "theaterId": "siff-film-center",
+   "title": "Nirvanna the Band the Show the Movie",
+   "normTitle": "nirvanna the band the show the movie",
+   "start": "2026-12-14T19:15:00-08:00",
+   "formats": [
+    "35mm"
+   ],
+   "tags": [
+    "Grand Illusion pop-up"
+   ],
+   "ticketUrl": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=669018~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+   "sourceUrl": "https://grandillusioncinema.org/film/nirvanna-the-band-the-show-the-movie-the-35mm-print/",
+   "source": "grand-illusion",
+   "info": "Matt Johnson · 2026 · 100 min"
+  },
+  {
+   "id": "3e43714f0c95",
+   "theaterId": "beacon",
+   "title": "Hardware",
+   "normTitle": "hardware",
+   "start": "2026-12-14T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/hardware?showtime=RMCR6GDBK4APRKVZNQCUYNDX",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <script data-test-id="js-enabled-script">
+    function ios() {
+      let userAgent = window.navigator.userAgent.toLowerCase()
+      let safari = /safari/.test(userAgent)
+      let ios = /iphone|ipod|ipad/.test(userAgent) || (/macintosh/.test(userAgent) && window.navigator.maxTouchPoints > 0)
+
+      return ios && !safari
+    }
+
+    const loadingMessage = [
+      'Popping the popcorn',
+      'Starting the projectors',
+      'Contacting Hollywood',
+      'Negotiating Distribution Deals',
+      'Splicing the Film',
+      'Sweeping the Auditorium'
+    ]
+    function showDelayLoadMessage(attempt = 1) {
+      const loadDelayMessageElement = document.getElementById('indy-load-delay-message')
+
+      if (!loadDelayMessageElement) return
+
+      if (attempt === 1) {
+        loadDelayMessageElement.style.display = "block"
+      } else {
+        loadDelayMessageElement.children[0].textContent = loadingMessage[(attempt - 2) % loadingMessage.length]
+      }
+
+      setTimeout(() => {
+        showDelayLoadMessage(attempt + 1)
+      }, 5000)
+    }
+    setTimeout(() => {
+      showDelayLoadMessage()
+    }, 7500)
+  </script>
+  <script data-test-id="splash-image-script">
+    const splashImageEl = document.getElementById('splash-image')
+    const qAppEl = document.getElementById('q-app-splash-screen')
+
+    if (splashImageEl && qAppEl && localStorage.splashImageUrl && localStorage.splashBackgroundColor) {
+      splashImageEl.src = localStorage.splashImageUrl
+
+      splashImageEl.onload = function () {
+        if (splashImageEl.naturalWidth > 0 && splashImageEl.naturalHeight > 0) {
+          rendered()
+          return
+        }
+        const interval = setInterval(() => {
+          if (splashImageEl.naturalWidth > 0 && splashImageEl.naturalHeight > 0) {
+            clearInterval(interval);
+            rendered();
+          }
+        }, 5);
+      }
+      function rendered() {
+        qAppEl.style.backgroundColor = localStorage.splashBackgroundColor
+      }
+    }
+  </script>
+  <script type="application/ld+json" data-test-id="schema-org-data">
+    {"@context":"https://schema.org","@type":"MovieTheater","@id":"https://filmcenter.tasveer.org/#movietheater","name":"Tasveer | Tasveer","brand":"Tasveer","description":"The home for South Asian Cinema","address":{"@type":"PostalAddress","streetAddress":"4812 Rainier Ave. S","addressLocality":"Seattle","postalCode":"98118","addressRegion":"Washington","addressCountry":"US"},"telephone":"(206) 970-FILM","email":"info@tasveer.org","geo":{"@type":"GeoCoordinates","latitude":47.558988,"longitude":-122.285412},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"08:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"08:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Tuesday","opens":"08:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Wednesday","opens":"08:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"08:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"08:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"23:00"}],"screenCount":3,"logo":"https://indy-systems.imgix.net/635uyc2a5rdlf7hdadgjip0d80j0?w=400&fm=png&auto=format","url":"https://filmcenter.tasveer.org/"}
+  </script>
+  <title>Tasveer | Tasveer | Josephine (2026, US, English)</title>
+  <link rel="canonical" href="https://filmcenter.tasveer.org/movie/josephine/">
+  <meta charset=utf-8>
+  <meta name="description" content="Winner of the Grand Jury and Audience Prizes at the 2026 Sundance Film Festival, JOSEPHINE follows the psychological fallout after eight-year-old Josephine (Reeves) witnesses a brutal crime in Golden Gate Park. As she acts out, her parents (Tatum and Chan) struggle with helping their daughter cope, while facing the moral responsibility of demanding justice in a world that’s lost its innocence.
+
+Starring Channing Tatum, Gemma Chan, Mason Reeves">
+  <meta property="og:description" content="Winner of the Grand Jury and Audience Prizes at the 2026 Sundance Film Festival, JOSEPHINE follows the psychological fallout after eight-year-old Josephine (Reeves) witnesses a brutal crime in Golden Gate Park. As she acts out, her parents (Tatum and Chan) struggle with helping their daughter cope, while facing the moral responsibility of demanding justice in a world that’s lost its innocence.
+
+Starring Channing Tatum, Gemma Chan, Mason Reeves">
+  <meta name="twitter:description" content="Winner of the Grand Jury and Audience Prizes at the 2026 Sundance Film Festival, JOSEPHINE follows the psychological fallout after eight-year-old Josephine (Reeves) witnesses a brutal crime in Golden Gate Park. As she acts out, her parents (Tatum and Chan) struggle with helping their daughter cope, while facing the moral responsibility of demanding justice in a world that’s lost its innocence.
+
+Starring Channing Tatum, Gemma Chan, Mason Reeves">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="msapplication-tap-highlight" content="no">
+  <meta name="viewport"
+    content="user-scalable=no,initial-scale=1,maximum-scale=1,minimum-scale=1,width=device-width,viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="twitter:title" content="Josephine (2026, US, English)"><meta name="twitter:site" content="@tasveerorg"><meta name="twitter:url" content="https://filmcenter.tasveer.org/movie/josephine/"><meta name="twitter:card" content="summary"><meta property="og:title" content="Josephine (2026, US, English)"><meta property="og:site_name" content="Tasveer"><meta property="og:type" content="website"><meta name="description" content="Winner of the Grand Jury and Audience Prizes at the 2026 Sundance Film Festival, JOSEPHINE follows the psychological fallout after eight-year-old Josephine (Reeves) witnesses a brutal crime in Golden Gate Park. As she acts out, her parents (Tatum and Chan) struggle with helping their daughter cope, while facing the moral responsibility of demanding justice in a world that’s lost its innocence.
+
+Starring Channing Tatum, Gemma Chan, Mason Reeves"><meta property="og:url" content="https://filmcenter.tasveer.org/movie/josephine/"><meta property="og:description" content="Winner of the Grand Jury and Audience Prizes at the 2026 Sundance Film Festival, JOSEPHINE follows the psychological fallout after eight-year-old Josephine (Reeves) witnesses a brutal crime in Golden Gate Park. As she acts out, her parents (Tatum and Chan) struggle with helping their daughter cope, while facing the moral responsibility of demanding justice in a world that’s lost its innocence.
+
+Starring Channing Tatum, Gemma Chan, Mason Reeves"><meta name="twitter:description" content="Winner of the Grand Jury and Audience Prizes at the 2026 Sundance Film Festival, JOSEPHINE follows the psychological fallout after eight-year-old Josephine (Reeves) witnesses a brutal crime in Golden Gate Park. As she acts out, her parents (Tatum and Chan) struggle with helping their daughter cope, while facing the moral responsibility of demanding justice in a world that’s lost its innocence.
+
+Starring Channing Tatum, Gemma Chan, Mason Reeves"><meta name="image" content="https://indy-systems.imgix.net/i9spqgj43e1pw7gmrqanpzpo5erp?fit=crop&w=1000&height=500&fm=jpeg&auto=format"><meta name="twitter:image" content="https://indy-systems.imgix.net/i9spqgj43e1pw7gmrqanpzpo5erp?fit=crop&w=1000&height=500&fm=jpeg&auto=format"><meta property="og:image" content="https://indy-systems.imgix.net/i9spqgj43e1pw7gmrqanpzpo5erp?fit=crop&w=1000&height=500&fm=jpeg&auto=format"><script type="application/ld+json" data-test-id="schema-org-data">{"@context":"https://schema.org","@graph":[{"@context":"https://schema.org","@type":"Movie","@id":"https://filmcenter.tasveer.org/movie/josephine/#movie","name":"Josephine (2026, US, English)","description":"Winner of the Grand Jury and Audience Prizes at the 2026 Sundance Film Festival, JOSEPHINE follows the psychological fallout after eight-year-old Josephine (Reeves) witnesses a brutal crime in Golden Gate Park. As she acts out, her parents (Tatum and Chan) struggle with helping their daughter cope, while facing the moral responsibility of demanding justice in a world that’s lost its innocence.","genre":"Drama","duration":"PT1H59M","contentRating":"R","dateCreated":"2026-12-04","keywords":"","sameAs":"https://filmcenter.tasveer.org/movie/josephine/","actor":[{"@type":"Person","name":"Channing Tatum"},{"@type":"Person","name":"Gemma Chan"},{"@type":"Person","name":"Mason Reeves"}],"director":[{"@type":"Person","name":"Beth de Araújo"}],"producer":[{"@type":"Person","name":"Channing Tatum"},{"@type":"Person","name":"Gemma Chan"},{"@type":"Person","name":"Beth de Araújo"},{"@type":"Person","name":"Josh Peters"},{"@type":"Person","name":"David Kaplan"},{"@type":"Person","name":"Joshua Beirne-Golden"},{"@type":"Person","name":"Mark H. Rapaport"},{"@type":"Person","name":"Marina Stabile"},{"@type":"Person","name":"Robina Riccitiello"},{"@type":"Person","name":"Crystine Zhang"},{"@type":"Person","name":"Jordan Rapaport"}],"thumbnailUrl":"https://indy-systems.imgix.net/i9spqgj43e1pw7gmrqanpzpo5erp?fit=crop\u0026w=1000\u0026h=500\u0026fm=jpeg\u0026auto=format","image":"https://indy-systems.imgix.net/i9spqgj43e1pw7gmrqanpzpo5erp?fit=crop\u0026w=1000\u0026h=500\u0026fm=jpeg\u0026auto=format","trailer":{"@type":"VideoObject","@id":"https://www.youtube.com/embed/K32NPBLpqZI","name":"Josephine (2026, US, English)","description":"Winner of the Grand Jury and Audience Prizes at the 2026 Sundance Film Festival, JOSEPHINE follows the psychological fallout after eight-year-old Josephine (Reeves) witnesses a brutal crime in Golden Gate Park. As she acts out, her parents (Tatum and Chan) struggle with helping their daughter cope, while facing the moral responsibility of demanding justice in a world that’s lost its innocence.","thumbnail":"https://i.ytimg.com/vi_webp/K32NPBLpqZI/maxresdefault.webp","thumbnailUrl":"https://i.ytimg.com/vi_webp/K32NPBLpqZI/maxresdefault.webp","embedUrl":"https://www.youtube.com/embed/K32NPBLpqZI"}},{"@context":"https://schema.org","@type":"MovieTheater","@id":"https://filmcenter.tasveer.org/#movietheater","name":"Tasveer | Tasveer","brand":"Tasveer","description":"The home for South Asian Cinema","address":{"@type":"PostalAddress","streetAddress":"4812 Rainier Ave. S","addressLocality":"Seattle","postalCode":"98118","addressRegion":"Washington","addressCountry":"US"},"telephone":"(206) 970-FILM","email":"info@tasveer.org","geo":{"@type":"GeoCoordinates","latitude":47.558988,"longitude":-122.285412},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"08:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"08:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Tuesday","opens":"08:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Wednesday","opens":"08:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"08:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"08:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"23:00"}],"screenCount":3,"logo":"https://indy-systems.imgix.net/635uyc2a5rdlf7hdadgjip0d80j0?w=400\u0026fm=png\u0026auto=format","url":"https://filmcenter.tasveer.org/"},{"@type":"ScreeningEvent","@id":"https://filmcenter.tasveer.org/checkout/showing/josephine/4438591/#screening","name":"Josephine (2026, US, English)","startDate":"2026-12-04T16:55:00-08:00","endDate":"2026-12-04T19:04:00-08:00","url":"https://filmcenter.tasveer.org/checkout/showing/josephine/4438591/","workPresented":{"@id":"https://filmcenter.tasveer.org/movie/josephine/#movie"},"location":{"@id":"https://filmcenter.tasveer.org/#movietheater"},"offers":{"@type":"Offer","url":"https://filmcenter.tasveer.org/checkout/showing/josephine/4438591/","availability":"https://schema.org/InStock"}},{"@type":"ScreeningEvent","@id":"https://filmcenter.tasveer.org/checkout/showing/josephine/4438589/#screening","name":"Josephine (2026, US, English)","startDate":"2026-12-04T19:20:00-08:00","endDate":"2026-12-04T21:29:00-08:00","url":"https://filmcenter.tasveer.org/checkout/showing/josephine/4438589/","workPresented":{"@id":"https://filmcenter.tasveer.org/movie/josephine/#movie"},"location":{"@id":"https://filmcenter.tasveer.org/#movietheater"},"offers":{"@type":"Offer","url":"https://filmcenter.tasveer.org/checkout/showing/josephine/4438589/","availability":"https://schema.org/InStock"}}]}</script>
+  <link rel=icon type=image/png sizes=128x128
+    href="https://indy-systems.imgix.net/6mih4mulh6u7rt60pva433gh7k73?fm=png&w=128&h=128&fit=fill&fill=solid&auto=format">
+  <link rel=icon type=image/png sizes=96x96
+    href="https://indy-systems.imgix.net/6mih4mulh6u7rt60pva433gh7k73?fm=png&w=96&h=96&fit=fill&fill=solid&auto=format">
+  <link rel=icon type=image/png sizes=32x32
+    href="https://indy-systems.imgix.net/6mih4mulh6u7rt60pva433gh7k73?fm=png&w=32&h=32&fit=fill&fill=solid&auto=format">
+  <link rel=icon type=image/png sizes=16x16
+    href="https://indy-systems.imgix.net/6mih4mulh6u7rt60pva433gh7k73?fm=png&w=16&h=16&fit=fill&fill=solid&auto=format">
+  <link href="/fontawesome/css/fontawesome.min.css" rel="stylesheet">
+  <link href="/fontawesome/css/light.min.css" rel="stylesheet">
+  <link href="/fontawesome/css/solid.min.css" rel="stylesheet">
+  <link href="/fontawesome/css/brands.min.css" rel="stylesheet">
+  <link rel=icon type=image/ico href="https://indy-systems.imgix.net/jqz99ic1bp1ndy8zi2lum582iv6s?fm=png&w=32&h=32&fit=fill&fill=solid&auto=format">
+  <link rel="shortcut icon" href="https://indy-systems.imgix.net/6mih4mulh6u7rt60pva433gh7k73?fm=png&w=128&h=128&fit=fill&fill=solid&auto=format">
+  <link rel=apple-touch-icon
+    href="https://indy-systems.imgix.net/axvntgj2gz4ugba6yl7rpm4sjv6v?fm=png&w=128&h=128&fit=fill&fill=solid&pad=9&fill-color=d15410&bg=d15410&auto=format">
+  <link rel=apple-touch-startup-image
+    media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2)"
+    href="https://indy-systems.imgix.net/7p3h149hc8jnoqahmwjodyw4bjjc?fm=png&w=828&h=1792&fit=fillmax&fill=solid&pad=60&fill-color=820d1b&bg=820d1b&auto=format">
+  <link rel=apple-touch-startup-image
+    media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3)"
+    href="https://indy-systems.imgix.net/7p3h149hc8jnoqahmwjodyw4bjjc?fm=png&w=1125&h=2436&fit=fillmax&fill=solid&pad=60&fill-color=820d1b&bg=820d1b&auto=format">
+  <link rel=apple-touch-startup-image
+    media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3)"
+    href="https://indy-systems.imgix.net/7p3h149hc8jnoqahmwjodyw4bjjc?fm=png&w=1242&h=2688&fit=fillmax&fill=solid&pad=60&fill-color=820d1b&bg=820d1b&auto=format">
+  <link rel=apple-touch-startup-image
+    media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2)"
+    href="https://indy-systems.imgix.net/7p3h149hc8jnoqahmwjodyw4bjjc?fm=png&w=750&h=1334&fit=fillmax&fill=solid&pad=60&fill-color=d15410&bg=d15410&auto=format">
+  <link rel=apple-touch-startup-image
+    media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3)"
+    href="https://indy-systems.imgix.net/7p3h149hc8jnoqahmwjodyw4bjjc?fm=png&w=1242&h=2208&fit=fillmax&fill=solid&pad=60&fill-color=d15410&bg=d15410&auto=format">
+  <link rel=apple-touch-startup-image
+    media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2)"
+    href="https://indy-systems.imgix.net/7p3h149hc8jnoqahmwjodyw4bjjc?fm=png&w=640&h=1136&fit=fillmax&fill=solid&pad=60&fill-color=d15410&bg=d15410&auto=format">
+  <link rel=apple-touch-startup-image
+    media="(device-width: 768px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2)"
+    href="https://indy-systems.imgix.net/7p3h149hc8jnoqahmwjodyw4bjjc?fm=png&w=1536&h=2048&fit=fillmax&fill=solid&pad=60&fill-color=d15410&bg=d15410&auto=format">
+  <link rel=apple-touch-startup-image
+    media="(device-width: 834px) and (device-height: 1112px) and (-webkit-device-pixel-ratio: 2)"
+    href="https://indy-systems.imgix.net/7p3h149hc8jnoqahmwjodyw4bjjc?fm=png&w=1668&h=2224&fit=fillmax&fill=solid&pad=60&fill-color=d15410&bg=d15410&auto=format">
+  <link rel=apple-touch-startup-image
+    media="(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2)"
+    href="https://indy-systems.imgix.net/7p3h149hc8jnoqahmwjodyw4bjjc?fm=png&w=1668&h=2388&fit=fillmax&fill=solid&pad=60&fill-color=d15410&bg=d15410&auto=format">
+  <link rel=apple-touch-startup-image
+    media="(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2)"
+    href="https://indy-systems.imgix.net/7p3h149hc8jnoqahmwjodyw4bjjc?fm=png&w=2048&h=2732&fit=fillmax&fill=solid&pad=60&fill-color=d15410&bg=d15410&auto=format">
+  <link rel=stylesheet href=https://use.typekit.net/hwu0dkh.css>
+  <style>
+    @font-face {
+      font-family: "bebas-neue";
+      src: url("/fonts/BebasNeue-Regular.ttf") format("opentype");
+      font-display: auto;
+      font-style: normal;
+      font-weight: 400;
+      letter-spacing: 0.05em;
+    }
+
+    body {
+      font-family: brandon-grotesque, sans-serif;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    .text-h1,
+    .text-h2,
+    .text-h3,
+    .text-h4,
+    .text-h5,
+    .text-h6 {
+      font-family: bebas-neue, sans-serif;
+      font-style: normal;
+      font-weight: 400;
+      letter-spacing: 0.05em;
+    }
+
+    .q-header .menu .q-btn {
+      font-family: bebas-neue, sans-serif;
+      font-size: calc(1em + 0.5vmin);
+      font-style: normal;
+      font-weight: 400;
+      letter-spacing: 0.05em;
+    }
+  </style>
+  <link href=/css/ rel=stylesheet>
+  <link href=/css/app.190a1481.css rel=stylesheet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body style="background-color: #f9fafb;">
+  
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2WQ7PSXPJ4"></script>
+<script>
+ window.dataLayer = window.dataLayer || [];
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Date());
+
+ gtag('config', 'G-2WQ7PSXPJ4');
+</script>
+  <div id="q-app">
+    <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; overflow: hidden; z-index: -1000;">
+      <div itemscope itemtype="https://schema.org/Movie"><h1 itemprop="name">Josephine (2026, US, English)</h1><span itemprop="description">Winner of the Grand Jury and Audience Prizes at the 2026 Sundance Film Festival, JOSEPHINE follows the psychological fallout after eight-year-old Josephine (Reeves) witnesses a brutal crime in Golden Gate Park. As she acts out, her parents (Tatum and Chan) struggle with helping their daughter cope, while facing the moral responsibility of demanding justice in a world that’s lost its innocence.</span><span itemprop="genre">Drama</span><span itemprop="duration">PT1H59M</span><span itemprop="contentRating">R</span><span itemprop="dateCreated">2026-12-04</span><span itemprop="countryOfOrigin">US</span><span itemprop="originalLanguage">en</span><div itemprop="actor" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Channing Tatum</span></div><div itemprop="actor" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Gemma Chan</span></div><div itemprop="actor" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Mason Reeves</span></div><div itemprop="director" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Beth de Araújo</span></div><div itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Beth de Araújo</span></div><div itemprop="producer" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Channing Tatum</span></div><div itemprop="producer" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Gemma Chan</span></div><div itemprop="producer" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Beth de Araújo</span></div><div itemprop="producer" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Josh Peters</span></div><div itemprop="producer" itemscope itemtype="https://schema.org/Person"><span itemprop="name">David Kaplan</span></div><div itemprop="producer" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Joshua Beirne-Golden</span></div><div itemprop="producer" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Mark H. Rapaport</span></div><div itemprop="producer" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Marina Stabile</span></div><div itemprop="producer" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Robina Riccitiello</span></div><div itemprop="producer" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Crystine Zhang</span></div><div itemprop="producer" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Jordan Rapaport</span></div><a itemprop="thumbnailUrl" href="https://indy-systems.imgix.net/i9spqgj43e1pw7gmrqanpzpo5erp?fit=crop&w=1000&h=500&fm=jpeg&auto=format">Josephine (2026, US, English)"</a><a itemprop="image" href="https://indy-systems.imgix.net/i9spqgj43e1pw7gmrqanpzpo5erp?fit=crop&w=1000&h=500&fm=jpeg&auto=format">Josephine (2026, US, English)"</a></div><h1>Showtimes</h1><h2>Tasveer</h2><h3>Friday, December 4, 2026</h3><ul><li><a href="https://filmcenter.tasveer.org/checkout/showing/josephine/4438591/">4:55 pm</a></li><li><a href="https://filmcenter.tasveer.org/checkout/showing/josephine/4438589/">7:20 pm</a></li></ul>
+    </div>
+    <div
+      id="q-app-splash-screen"
+      class="q-app-splash-screen"
+      style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-color: #820d1b;">
+      <div style="height: 100%; width: 100%;">
+        <div style="text-align: center;">
+          <div
+            style="width: 90%; max-width: 600px; position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);">
+            <img alt="Tasveer Film Center"
+              src="https://indy-systems.imgix.net/7p3h149hc8jnoqahmwjodyw4bjjc?w=1200&auto=format"
+              style="width: 100%" id="splash-image">
+          </div>
+        </div>
+        <div id="indy-load-delay-message"
+          style="position: absolute; bottom: 30px; left: 0; right: 0; text-align: center; display: none;">
+          <span
+            style="padding: 10px 20px; background-color: #00000066; color: white; font-size: large; font-weight: bold; border-radius: 10px;">
+            Loading...
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src=/js/vendor.f6d4900e.js></script>
+  <script src=/js/app.2e1becbc.js></script>
+</body>
+</html>
