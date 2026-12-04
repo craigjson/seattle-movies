@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-16",
+ "generatedAt": "2026-12-04T08:08:08.193Z",
+ "screenings": [
+  {
+   "id": "77efd2e243af",
+   "theaterId": "pacsci-imax",
+   "title": "Blue Whales: Return of the Giants",
+   "normTitle": "blue whales return of the giants",
+   "start": "2026-12-16T12:45:00-08:00",
+   "formats": [
+    "2D",
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/79929/82974",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "673a6fb8b719",
+   "theaterId": "pacsci-imax",
+   "title": "Deep Sky",
+   "normTitle": "deep sky",
+   "start": "2026-12-16T14:15:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/81005/82963",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "633e471f7488",
+   "theaterId": "beacon",
+   "title": "Hardware",
+   "normTitle": "hardware",
+   "start": "2026-12-16T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/hardware?showtime=TUAL4UPQMBJPM2U4RVX3LY2W",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
+  },
+  {
+   "id": "02d7ea4ee286",
+   "theaterId": "siff-uptown",
+   "title": "Cameron Winter at Carnegie Hall",
+   "normTitle": "cameron winter at carnegie hall",
+   "start": "2026-12-16T18:00:00-08:00",
+   "formats": [
+    "35mm"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/cameron-winter-at-carnegie-hall",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-16",
+   "source": "siff",
+   "info": "Paul Thomas Anderson · 2026 · 72 min"
+  },
+  {
+   "id": "711a90b1385b",
+   "theaterId": "majestic-bay",
+   "title": "Elf: Buddy's Sing and Cheer Along",
+   "normTitle": "elf buddys sing and cheer along",
+   "start": "2026-12-16T19:00:00-08:00",
+   "formats": [],
+   "tags": [
+    "Retro"
+   ],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36932?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "02d5c08ac670",
+   "theaterId": "siff-film-center",
+   "title": "Fargo",
+   "normTitle": "fargo",
+   "start": "2026-12-16T19:15:00-08:00",
+   "formats": [
+    "35mm"
+   ],
+   "tags": [
+    "Grand Illusion pop-up"
+   ],
+   "ticketUrl": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=671021~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+   "sourceUrl": "https://grandillusioncinema.org/film/fargo-in-35mm/",
+   "source": "grand-illusion",
+   "info": "Joel Coen · 1996 · 98 min"
+  },
+  {
+   "id": "96b02287ad9e",
+   "theaterId": "beacon",
+   "title": "Morvern Callar",
+   "normTitle": "morvern callar",
+   "start": "2026-12-16T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/morvern-callar?showtime=DPTF7EXBAVNFIZ3F4SSDOSOD",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
+  },
+  {
+   "id": "ab9762d5f396",
+   "theaterId": "tasveer",
+   "title": "Hundreds of Beavers",
+   "normTitle": "hundreds of beavers",
+   "start": "2026-12-16T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "5394b25dbfd3",
+   "theaterId": "siff-uptown",
+   "title": "Cameron Winter at Carnegie Hall",
+   "normTitle": "cameron winter at carnegie hall",
+   "start": "2026-12-16T20:30:00-08:00",
+   "formats": [
+    "35mm"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/cameron-winter-at-carnegie-hall",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-16",
+   "source": "siff",
+   "info": "Paul Thomas Anderson · 2026 · 72 min"
+  }
+ ]
+}
