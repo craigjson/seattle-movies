@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generatedAt": "2026-12-04T08:08:08.193Z",
+ "generatedAt": "2026-12-04T21:05:41.513Z",
  "screenings": [
   {
    "id": "5bdf0454c8ce",
@@ -400,6 +400,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "d85b3993ec28",
+   "theaterId": "tasveer",
+   "title": "Club Kid",
+   "normTitle": "club kid",
+   "start": "2026-12-06T13:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/club-kid-2026-usa-english/4438716/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/",
+   "source": "tasveer"
+  },
+  {
    "id": "54a102a1f75b",
    "theaterId": "amc-pacific-place",
    "title": "Josephine",
@@ -455,9 +467,9 @@
    "start": "2026-12-06T13:30:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/wild-horse-nine-2/4438715/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/wild-horse-nine-2/",
+   "source": "tasveer"
   },
   {
    "id": "d4fae2f1e248",
@@ -491,9 +503,9 @@
    "start": "2026-12-06T13:40:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/josephine/4438719/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/josephine/",
+   "source": "tasveer"
   },
   {
    "id": "4286e23bf713",
@@ -1099,9 +1111,9 @@
    "start": "2026-12-06T16:00:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/josephine/4438718/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/josephine/",
+   "source": "tasveer"
   },
   {
    "id": "fba97989a99b",
@@ -1137,9 +1149,9 @@
    "start": "2026-12-06T16:10:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/wild-horse-nine-2/4438714/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/wild-horse-nine-2/",
+   "source": "tasveer"
   },
   {
    "id": "cfb3d696e664",
@@ -1203,6 +1215,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-06",
    "source": "siff",
    "info": "David Pablos · 2025 · 93 min"
+  },
+  {
+   "id": "84185165a9c2",
+   "theaterId": "tasveer",
+   "title": "Club Kid",
+   "normTitle": "club kid",
+   "start": "2026-12-06T16:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/club-kid-2026-usa-english/4438717/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/",
+   "source": "tasveer"
   },
   {
    "id": "7fadd3cdec68",
@@ -2102,6 +2126,18 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "9c037e54d9b7",
+   "theaterId": "amc-pacific-place",
+   "title": "Vrushakarma",
+   "normTitle": "vrushakarma",
+   "start": "2026-12-06T21:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "cbd0e10c7e80",
    "theaterId": "amc-pacific-place",
    "title": "The Hunger Games: Sunrise on the Reaping",
@@ -2126,18 +2162,6 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "ce224499d055",
-   "theaterId": "amc-pacific-place",
-   "title": "I Play Rocky",
-   "normTitle": "i play rocky",
-   "start": "2026-12-06T21:25:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "6548fc4e32c3",
@@ -2200,10 +2224,10 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
-   "id": "d1dc4daab629",
+   "id": "32d4bd7dff03",
    "theaterId": "amc-pacific-place",
-   "title": "Wildwood",
-   "normTitle": "wildwood",
+   "title": "Violent Night 2",
+   "normTitle": "violent night 2",
    "start": "2026-12-06T21:40:00-08:00",
    "formats": [],
    "tags": [],
@@ -2274,6 +2298,18 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "2841ab5e45af",
+   "theaterId": "amc-pacific-place",
+   "title": "Wildwood",
+   "normTitle": "wildwood",
+   "start": "2026-12-06T21:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "72962e8589df",
    "theaterId": "regal-meridian",
    "title": "The Hunger Games: Sunrise on the Reaping",
@@ -2324,10 +2360,10 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
-   "id": "40f99d4bb9f1",
+   "id": "67d036b73ac0",
    "theaterId": "amc-pacific-place",
-   "title": "Violent Night 2",
-   "normTitle": "violent night 2",
+   "title": "I Play Rocky",
+   "normTitle": "i play rocky",
    "start": "2026-12-06T22:00:00-08:00",
    "formats": [],
    "tags": [],

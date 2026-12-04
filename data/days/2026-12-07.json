@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generatedAt": "2026-12-04T08:08:08.193Z",
+ "generatedAt": "2026-12-04T21:05:41.513Z",
  "screenings": [
   {
    "id": "b1809f0aedb6",
@@ -1695,10 +1695,10 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
-   "id": "cadd2240a325",
+   "id": "46bac8074b6e",
    "theaterId": "amc-pacific-place",
-   "title": "Behemoth!",
-   "normTitle": "behemoth",
+   "title": "Vrushakarma",
+   "normTitle": "vrushakarma",
    "start": "2026-12-07T21:15:00-08:00",
    "formats": [],
    "tags": [],
@@ -1810,6 +1810,18 @@
    "title": "Violent Night 2",
    "normTitle": "violent night 2",
    "start": "2026-12-07T21:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "9cc78f839a11",
+   "theaterId": "amc-pacific-place",
+   "title": "Behemoth!",
+   "normTitle": "behemoth",
+   "start": "2026-12-07T21:50:00-08:00",
    "formats": [],
    "tags": [],
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",

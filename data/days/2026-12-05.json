@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generatedAt": "2026-12-04T08:08:08.193Z",
+ "generatedAt": "2026-12-04T21:05:41.513Z",
  "screenings": [
   {
    "id": "2db39aae9687",
@@ -2277,10 +2277,10 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
-   "id": "7d7c04924ded",
+   "id": "9256cfd69e92",
    "theaterId": "amc-pacific-place",
-   "title": "Behemoth!",
-   "normTitle": "behemoth",
+   "title": "Vrushakarma",
+   "normTitle": "vrushakarma",
    "start": "2026-12-05T21:15:00-08:00",
    "formats": [],
    "tags": [],
@@ -2337,10 +2337,10 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
-   "id": "0ac8014a4494",
+   "id": "74c3bf0e3050",
    "theaterId": "amc-pacific-place",
-   "title": "Wildwood",
-   "normTitle": "wildwood",
+   "title": "Behemoth!",
+   "normTitle": "behemoth",
    "start": "2026-12-05T21:30:00-08:00",
    "formats": [],
    "tags": [],
@@ -2481,10 +2481,10 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
-   "id": "61cb7f1bfcf2",
+   "id": "09873277b311",
    "theaterId": "amc-pacific-place",
-   "title": "Elsinore",
-   "normTitle": "elsinore",
+   "title": "Violent Night 2",
+   "normTitle": "violent night 2",
    "start": "2026-12-05T22:00:00-08:00",
    "formats": [],
    "tags": [],
@@ -2531,10 +2531,10 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
-   "id": "fce4f7a847d6",
+   "id": "ac03fae76132",
    "theaterId": "amc-pacific-place",
-   "title": "Violent Night 2",
-   "normTitle": "violent night 2",
+   "title": "Wildwood",
+   "normTitle": "wildwood",
    "start": "2026-12-05T22:10:00-08:00",
    "formats": [],
    "tags": [],

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generatedAt": "2026-12-04T08:08:08.193Z",
+ "generatedAt": "2026-12-04T21:05:41.513Z",
  "screenings": [
   {
    "id": "78258873c3d3",
@@ -370,6 +370,18 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
+   "id": "ac889aaa1a18",
+   "theaterId": "amc-pacific-place",
+   "title": "You Can See Everything",
+   "normTitle": "you can see everything",
+   "start": "2026-12-09T14:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "582499dbed4c",
    "theaterId": "regal-meridian",
    "title": "Spider-Man: Brand New Day",
@@ -479,18 +491,6 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
    "source": "cinemaclock-amc-oak-tree"
-  },
-  {
-   "id": "67b08026958e",
-   "theaterId": "amc-pacific-place",
-   "title": "Wildwood",
-   "normTitle": "wildwood",
-   "start": "2026-12-09T15:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "9dd806d3b829",
@@ -1710,18 +1710,6 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
-   "id": "b0e4d42da064",
-   "theaterId": "amc-pacific-place",
-   "title": "You Can See Everything",
-   "normTitle": "you can see everything",
-   "start": "2026-12-09T20:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
    "id": "e5cc77ff0a56",
    "theaterId": "regal-meridian",
    "title": "Wicker",
@@ -1770,6 +1758,18 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
    "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "095590f9cf11",
+   "theaterId": "amc-pacific-place",
+   "title": "Vrushakarma",
+   "normTitle": "vrushakarma",
+   "start": "2026-12-09T20:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "e6cc4a6fff01",

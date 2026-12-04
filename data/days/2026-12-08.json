@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generatedAt": "2026-12-04T08:08:08.193Z",
+ "generatedAt": "2026-12-04T21:05:41.513Z",
  "screenings": [
   {
    "id": "3ad16b81620e",
@@ -317,18 +317,6 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
-   "id": "610f363c8886",
-   "theaterId": "amc-pacific-place",
-   "title": "You Can See Everything",
-   "normTitle": "you can see everything",
-   "start": "2026-12-08T14:20:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
    "id": "4f3770ce1bfb",
    "theaterId": "regal-meridian",
    "title": "Spider-Man: Brand New Day",
@@ -339,6 +327,18 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "aa863ff41231",
+   "theaterId": "amc-pacific-place",
+   "title": "Vrushakarma",
+   "normTitle": "vrushakarma",
+   "start": "2026-12-08T14:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "c602fa133265",

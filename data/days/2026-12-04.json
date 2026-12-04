@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generatedAt": "2026-12-04T08:08:08.193Z",
+ "generatedAt": "2026-12-04T21:05:41.513Z",
  "screenings": [
   {
    "id": "7912382085ab",
@@ -1772,10 +1772,10 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
-   "id": "d1eb68d145bb",
+   "id": "edbe80a97236",
    "theaterId": "amc-pacific-place",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
+   "title": "Vrushakarma",
+   "normTitle": "vrushakarma",
    "start": "2026-12-04T20:30:00-08:00",
    "formats": [],
    "tags": [],
