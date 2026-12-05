@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generatedAt": "2026-12-04T21:05:41.513Z",
+ "generatedAt": "2026-12-05T20:48:10.090Z",
  "screenings": [
   {
    "id": "2db39aae9687",
@@ -29,42 +29,6 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
-   "id": "421605be6764",
-   "theaterId": "amc-pacific-place",
-   "title": "I Play Rocky",
-   "normTitle": "i play rocky",
-   "start": "2026-12-05T09:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
-   "id": "800d472cde24",
-   "theaterId": "amc-pacific-place",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-05T09:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
-   "id": "aa2f18e6fe5e",
-   "theaterId": "amc-pacific-place",
-   "title": "The Metropolitan Opera: Samson et Dalila",
-   "normTitle": "metropolitan opera samson et dalila",
-   "start": "2026-12-05T09:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
    "id": "4b5858e9eca3",
    "theaterId": "amc-oak-tree",
    "title": "The Hunger Games: Sunrise on the Reaping",
@@ -75,18 +39,6 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
    "source": "cinemaclock-amc-oak-tree"
-  },
-  {
-   "id": "a1fd31d683e9",
-   "theaterId": "amc-pacific-place",
-   "title": "Behemoth!",
-   "normTitle": "behemoth",
-   "start": "2026-12-05T09:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "4e1bb490e9fe",
@@ -101,18 +53,6 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
-   "id": "cd92aa095142",
-   "theaterId": "amc-pacific-place",
-   "title": "Wildwood",
-   "normTitle": "wildwood",
-   "start": "2026-12-05T09:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
    "id": "18b29f41ebc0",
    "theaterId": "amc-oak-tree",
    "title": "Focker-in-Law",
@@ -123,30 +63,6 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
    "source": "cinemaclock-amc-oak-tree"
-  },
-  {
-   "id": "9ac51d0fa681",
-   "theaterId": "amc-pacific-place",
-   "title": "Hexed",
-   "normTitle": "hexed",
-   "start": "2026-12-05T10:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
-   "id": "e665cd35725f",
-   "theaterId": "amc-pacific-place",
-   "title": "Focker-in-Law",
-   "normTitle": "focker in law",
-   "start": "2026-12-05T10:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "d706bf0e5c91",
@@ -161,30 +77,6 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
-   "id": "49a16b5d3e94",
-   "theaterId": "amc-pacific-place",
-   "title": "Elsinore",
-   "normTitle": "elsinore",
-   "start": "2026-12-05T10:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
-   "id": "6050b64b5ed3",
-   "theaterId": "amc-pacific-place",
-   "title": "Violent Night 2",
-   "normTitle": "violent night 2",
-   "start": "2026-12-05T10:45:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
    "id": "0a0b7d106966",
    "theaterId": "admiral",
    "title": "It's a Wonderful Life",
@@ -195,18 +87,6 @@
    "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
    "source": "cinemaclock-admiral"
-  },
-  {
-   "id": "0135108302c7",
-   "theaterId": "amc-pacific-place",
-   "title": "Josephine",
-   "normTitle": "josephine",
-   "start": "2026-12-05T11:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "5b3f6200fcd8",
@@ -311,18 +191,6 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
-   "id": "1173b3532616",
-   "theaterId": "majestic-bay",
-   "title": "Wildwood",
-   "normTitle": "wildwood",
-   "start": "2026-12-05T12:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36901?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
-  },
-  {
    "id": "6eb5840e7b47",
    "theaterId": "siff-uptown",
    "title": "Wild Horse Nine",
@@ -358,18 +226,6 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
-  },
-  {
-   "id": "ccb45b4d62fb",
-   "theaterId": "majestic-bay",
-   "title": "Hexed",
-   "normTitle": "hexed",
-   "start": "2026-12-05T12:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36900?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
   },
   {
    "id": "2bab8095903a",
@@ -1569,18 +1425,6 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
-   "id": "b43b99599fee",
-   "theaterId": "regal-meridian",
-   "title": "I Play Rocky",
-   "normTitle": "i play rocky",
-   "start": "2026-12-05T18:10:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
    "id": "6ac44738e456",
    "theaterId": "amc-pacific-place",
    "title": "Behemoth!",
@@ -1805,9 +1649,10 @@
    "start": "2026-12-05T19:00:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://thebeacon.film/calendar/movie/raise-the-red-lantern?showtime=BJENFKUF3LSKWWVMQ6VZPYJR",
+   "ticketUrl": "https://thebeacon.film/calendar/movie/raise-the-red-lantern",
    "sourceUrl": "https://thebeacon.film/calendar",
-   "source": "beacon"
+   "source": "beacon",
+   "note": "Sold out"
   },
   {
    "id": "c73b65afd6a2",

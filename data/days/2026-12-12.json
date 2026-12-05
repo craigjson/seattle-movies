@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "generatedAt": "2026-12-04T21:05:41.513Z",
+ "generatedAt": "2026-12-05T20:48:10.090Z",
  "screenings": [
   {
    "id": "c2fc1f1726b8",
@@ -216,6 +216,20 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-12",
    "source": "siff",
    "info": "Francis Ford Coppola · 1990 · 158 min"
+  },
+  {
+   "id": "b0d44aaf78e7",
+   "theaterId": "beacon",
+   "title": "Marquis",
+   "normTitle": "marquis",
+   "start": "2026-12-12T22:00:00-08:00",
+   "formats": [],
+   "tags": [
+    "Secs Fest"
+   ],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/secs-fest-presents-marquis?showtime=YI4WY65SMEK5ID7J7AAVEKRQ",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
   }
  ]
 }

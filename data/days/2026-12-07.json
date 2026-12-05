@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generatedAt": "2026-12-04T21:05:41.513Z",
+ "generatedAt": "2026-12-05T20:48:10.090Z",
  "screenings": [
   {
    "id": "b1809f0aedb6",
@@ -759,9 +759,9 @@
    "start": "2026-12-07T16:25:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/wild-horse-nine-2/4438768/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/wild-horse-nine-2/",
+   "source": "tasveer"
   },
   {
    "id": "691ffbb2eb12",
@@ -810,6 +810,18 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
    "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "005c8e79ca8e",
+   "theaterId": "tasveer",
+   "title": "Club Kid",
+   "normTitle": "club kid",
+   "start": "2026-12-07T16:35:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/club-kid-2026-usa-english/4438766/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/",
+   "source": "tasveer"
   },
   {
    "id": "27719670be53",
@@ -867,9 +879,9 @@
    "start": "2026-12-07T16:55:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/josephine/4438765/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/josephine/",
+   "source": "tasveer"
   },
   {
    "id": "0ec683a70bd3",
@@ -1328,9 +1340,9 @@
    "start": "2026-12-07T19:05:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/wild-horse-nine-2/4438769/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/wild-horse-nine-2/",
+   "source": "tasveer"
   },
   {
    "id": "be4be28198fe",
@@ -1413,9 +1425,9 @@
    "start": "2026-12-07T19:20:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/josephine/4438767/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/josephine/",
+   "source": "tasveer"
   },
   {
    "id": "637d6c8a2105",
@@ -1505,6 +1517,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-07",
    "source": "siff",
    "info": "Martin McDonagh · 2026 · 118 min"
+  },
+  {
+   "id": "13ca2d3aac03",
+   "theaterId": "tasveer",
+   "title": "Club Kid",
+   "normTitle": "club kid",
+   "start": "2026-12-07T19:35:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/club-kid-2026-usa-english/4438764/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/",
+   "source": "tasveer"
   },
   {
    "id": "a3b7b2d7e4c0",
