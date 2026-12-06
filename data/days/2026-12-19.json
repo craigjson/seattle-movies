@@ -1,0 +1,357 @@
+{
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-06T20:48:33.067Z",
+ "screenings": [
+  {
+   "id": "d94a44cac774",
+   "theaterId": "majestic-bay",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-19T10:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36683?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "e005d2ce9946",
+   "theaterId": "majestic-bay",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-19T10:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36686?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "3a31ff8a7f47",
+   "theaterId": "pacsci-imax",
+   "title": "Deep Sky",
+   "normTitle": "deep sky",
+   "start": "2026-12-19T10:45:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/81005/83014",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "69826005f809",
+   "theaterId": "siff-uptown",
+   "title": "All of a Sudden",
+   "normTitle": "all of a sudden",
+   "start": "2026-12-19T11:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-19",
+   "source": "siff",
+   "info": "Ryusuke Hamaguchi · 2026 · 196 min"
+  },
+  {
+   "id": "49ac439332d7",
+   "theaterId": "siff-downtown",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-19T12:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/dune-part-three",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-19",
+   "source": "siff",
+   "info": "Denis Villeneuve · 2026 · 150 min"
+  },
+  {
+   "id": "f199094b623e",
+   "theaterId": "pacsci-imax",
+   "title": "Dune: Part 3",
+   "normTitle": "dune part 3",
+   "start": "2026-12-19T12:40:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/80814/80820",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci",
+   "note": "Sold out"
+  },
+  {
+   "id": "9915e8926c8b",
+   "theaterId": "majestic-bay",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-19T14:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36684?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "daeb9782648b",
+   "theaterId": "majestic-bay",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-19T14:35:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36687?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "68689718ebff",
+   "theaterId": "siff-film-center",
+   "title": "It's a Wonderful Life",
+   "normTitle": "its a wonderful life",
+   "start": "2026-12-19T15:30:00-08:00",
+   "formats": [
+    "35mm"
+   ],
+   "tags": [
+    "Grand Illusion pop-up"
+   ],
+   "ticketUrl": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=162640~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+   "sourceUrl": "https://grandillusioncinema.org/film/its-a-wonderful-life/",
+   "source": "grand-illusion",
+   "info": "Frank Capra · 1946 · 130 min"
+  },
+  {
+   "id": "20e206743868",
+   "theaterId": "siff-uptown",
+   "title": "All of a Sudden",
+   "normTitle": "all of a sudden",
+   "start": "2026-12-19T15:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-19",
+   "source": "siff",
+   "info": "Ryusuke Hamaguchi · 2026 · 196 min"
+  },
+  {
+   "id": "68d5dff62eb5",
+   "theaterId": "pacsci-imax",
+   "title": "Dune: Part 3",
+   "normTitle": "dune part 3",
+   "start": "2026-12-19T15:45:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/80814/80822",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci",
+   "note": "Sold out"
+  },
+  {
+   "id": "ca4505a900d5",
+   "theaterId": "siff-downtown",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-19T15:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/dune-part-three",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-19",
+   "source": "siff",
+   "info": "Denis Villeneuve · 2026 · 150 min"
+  },
+  {
+   "id": "ab3076cede50",
+   "theaterId": "tasveer",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-19T15:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "547c6037ff73",
+   "theaterId": "tasveer",
+   "title": "Tutu",
+   "normTitle": "tutu",
+   "start": "2026-12-19T16:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "0c7a16712c3a",
+   "theaterId": "majestic-bay",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-19T18:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36685?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "c98886acc910",
+   "theaterId": "majestic-bay",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-19T18:35:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36688?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "fbe443dcc627",
+   "theaterId": "beacon",
+   "title": "Meet Me in St. Louis",
+   "normTitle": "meet me in st louis",
+   "start": "2026-12-19T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/meet-me-in-st-louis?showtime=6CNJGEUNVXFPRNLQYQOOQWCJ",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
+  },
+  {
+   "id": "2276445efdfb",
+   "theaterId": "siff-film-center",
+   "title": "It's a Wonderful Life",
+   "normTitle": "its a wonderful life",
+   "start": "2026-12-19T19:00:00-08:00",
+   "formats": [
+    "35mm"
+   ],
+   "tags": [
+    "Grand Illusion pop-up"
+   ],
+   "ticketUrl": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=162640~db6ae971-a7a0-4ce7-8336-1f487b58723c&",
+   "sourceUrl": "https://grandillusioncinema.org/film/its-a-wonderful-life/",
+   "source": "grand-illusion",
+   "info": "Frank Capra · 1946 · 130 min"
+  },
+  {
+   "id": "faf552b22eb2",
+   "theaterId": "siff-uptown",
+   "title": "All of a Sudden",
+   "normTitle": "all of a sudden",
+   "start": "2026-12-19T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-19",
+   "source": "siff",
+   "info": "Ryusuke Hamaguchi · 2026 · 196 min"
+  },
+  {
+   "id": "3f0b137dc69b",
+   "theaterId": "tasveer",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-19T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "a50e0d7f5ae2",
+   "theaterId": "pacsci-imax",
+   "title": "Dune: Part 3",
+   "normTitle": "dune part 3",
+   "start": "2026-12-19T19:30:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/80814/80838",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "91eb02622ba6",
+   "theaterId": "siff-downtown",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-19T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/dune-part-three",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-19",
+   "source": "siff",
+   "info": "Denis Villeneuve · 2026 · 150 min"
+  },
+  {
+   "id": "d7da55ecd2e8",
+   "theaterId": "siff-uptown",
+   "title": "Christmas Pop-Up",
+   "normTitle": "christmas pop up",
+   "start": "2026-12-19T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/christmas-pop-up",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-19",
+   "source": "siff",
+   "info": "Molly Muse · 2026 · film: 93 minutes / event: 3 hours"
+  },
+  {
+   "id": "3a7e23e086af",
+   "theaterId": "tasveer",
+   "title": "Tutu",
+   "normTitle": "tutu",
+   "start": "2026-12-19T19:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "011a2aa3df54",
+   "theaterId": "beacon",
+   "title": "Vhs über Alles Presents",
+   "normTitle": "vhs uber alles presents",
+   "start": "2026-12-19T22:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/vhs-ber-alles-presents?showtime=2IXCOYFPVTAF6EY33UEJKB6F",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
+  },
+  {
+   "id": "5e337ff3bb63",
+   "theaterId": "majestic-bay",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-19T22:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36711?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "bbd26893f7ad",
+   "theaterId": "majestic-bay",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-19T22:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36712?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  }
+ ]
+}

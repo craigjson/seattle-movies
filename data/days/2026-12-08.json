@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generatedAt": "2026-12-05T20:48:10.090Z",
+ "generatedAt": "2026-12-06T20:48:33.067Z",
  "screenings": [
   {
    "id": "3ad16b81620e",
@@ -813,9 +813,9 @@
    "start": "2026-12-08T16:25:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/wild-horse-nine-2/4438770/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/wild-horse-nine-2/",
+   "source": "tasveer"
   },
   {
    "id": "771fc42eff76",
@@ -873,9 +873,9 @@
    "start": "2026-12-08T16:35:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/josephine/4438773/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/josephine/",
+   "source": "tasveer"
   },
   {
    "id": "ff174e2a5348",
@@ -912,6 +912,18 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "6aacf85e4fe6",
+   "theaterId": "tasveer",
+   "title": "Club Kid",
+   "normTitle": "club kid",
+   "start": "2026-12-08T16:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/club-kid-2026-usa-english/4438774/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/",
+   "source": "tasveer"
   },
   {
    "id": "2c4b06f6d9e2",
@@ -1404,9 +1416,9 @@
    "start": "2026-12-08T19:05:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/wild-horse-nine-2/4438771/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/wild-horse-nine-2/",
+   "source": "tasveer"
   },
   {
    "id": "5cd5bd29f424",
@@ -1480,6 +1492,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-08",
    "source": "siff",
    "info": "Andrey Zvyagintsev · 2026 · 141 min"
+  },
+  {
+   "id": "705351a02dc0",
+   "theaterId": "tasveer",
+   "title": "Club Kid",
+   "normTitle": "club kid",
+   "start": "2026-12-08T19:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/club-kid-2026-usa-english/4438772/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/",
+   "source": "tasveer"
   },
   {
    "id": "46319151823f",
@@ -1574,9 +1598,9 @@
    "start": "2026-12-08T19:30:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/once-upon-a-time-in-harlem/4438762/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/once-upon-a-time-in-harlem/",
+   "source": "tasveer"
   },
   {
    "id": "4ff4f07c15f0",

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generatedAt": "2026-12-05T20:48:10.090Z",
+ "generatedAt": "2026-12-06T20:48:33.067Z",
  "screenings": [
   {
    "id": "b1809f0aedb6",
@@ -1645,11 +1645,11 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
-   "id": "59cef871d36c",
+   "id": "c465b6a322d7",
    "theaterId": "regal-meridian",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-07T20:20:00-08:00",
+   "title": "Romeo + Juliet",
+   "normTitle": "romeo juliet",
+   "start": "2026-12-07T20:30:00-08:00",
    "formats": [],
    "tags": [],
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",

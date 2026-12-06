@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generatedAt": "2026-12-05T20:48:10.090Z",
+ "generatedAt": "2026-12-06T20:48:33.067Z",
  "screenings": [
   {
    "id": "dfca5af9e8e9",
@@ -96,6 +96,30 @@
    "info": "Denis Villeneuve · 2026 · 150 min"
   },
   {
+   "id": "77acd296b39c",
+   "theaterId": "tasveer",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-18T16:05:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "3158faf3564a",
+   "theaterId": "tasveer",
+   "title": "Tutu",
+   "normTitle": "tutu",
+   "start": "2026-12-18T16:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
    "id": "ff72fff531bf",
    "theaterId": "majestic-bay",
    "title": "Avengers: Doomsday",
@@ -162,6 +186,18 @@
    "info": "Frank Capra · 1946 · 130 min"
   },
   {
+   "id": "13e9e32bba41",
+   "theaterId": "tasveer",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-18T19:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
    "id": "834c38d96813",
    "theaterId": "pacsci-imax",
    "title": "Dune: Part 3",
@@ -188,6 +224,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-18",
    "source": "siff",
    "info": "Denis Villeneuve · 2026 · 150 min"
+  },
+  {
+   "id": "4799dd9f2d32",
+   "theaterId": "tasveer",
+   "title": "Tutu",
+   "normTitle": "tutu",
+   "start": "2026-12-18T19:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "7560e08a2d4d",
