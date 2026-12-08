@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generatedAt": "2026-12-08T02:27:28.813Z",
+ "generatedAt": "2026-12-08T23:42:51.060Z",
  "screenings": [
   {
    "id": "946d16ffcb86",
@@ -28,6 +28,42 @@
    "ticketUrl": "https://my.pacificsciencecenter.org/79929/82971",
    "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
    "source": "pacsci"
+  },
+  {
+   "id": "61d12747060d",
+   "theaterId": "amc-pacific-place",
+   "title": "Behemoth!",
+   "normTitle": "behemoth",
+   "start": "2026-12-11T13:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "e49c9688592a",
+   "theaterId": "amc-pacific-place",
+   "title": "Hexed",
+   "normTitle": "hexed",
+   "start": "2026-12-11T13:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "76b74f28c7bd",
+   "theaterId": "amc-pacific-place",
+   "title": "Josephine",
+   "normTitle": "josephine",
+   "start": "2026-12-11T13:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "411d1943be21",
@@ -81,6 +117,18 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "4774d86cd376",
+   "theaterId": "amc-pacific-place",
+   "title": "George Michael: The Faith Tour",
+   "normTitle": "george michael the faith tour",
+   "start": "2026-12-11T13:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "ce96586771e4",
    "theaterId": "crest",
    "title": "Focker In-Law",
@@ -91,6 +139,18 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/2eb7b31e-0126-5364-8336-8ac3dd9e8371",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
+  },
+  {
+   "id": "ec9ef7f027ef",
+   "theaterId": "amc-pacific-place",
+   "title": "Focker-in-Law",
+   "normTitle": "focker in law",
+   "start": "2026-12-11T13:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "812eab90c50a",
@@ -115,6 +175,18 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
    "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "4b90b58412f3",
+   "theaterId": "amc-pacific-place",
+   "title": "Wildwood",
+   "normTitle": "wildwood",
+   "start": "2026-12-11T14:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "49a6eb004476",
@@ -167,6 +239,18 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "677eea230e94",
+   "theaterId": "amc-pacific-place",
+   "title": "I Play Rocky",
+   "normTitle": "i play rocky",
+   "start": "2026-12-11T15:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "ec9a5cb6932e",
    "theaterId": "regal-meridian",
    "title": "George Michael: The Faith Tour",
@@ -191,6 +275,30 @@
    "source": "majestic-bay"
   },
   {
+   "id": "888209478e2a",
+   "theaterId": "amc-pacific-place",
+   "title": "Focker-in-Law",
+   "normTitle": "focker in law",
+   "start": "2026-12-11T15:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "981833e9a408",
+   "theaterId": "amc-pacific-place",
+   "title": "Josephine",
+   "normTitle": "josephine",
+   "start": "2026-12-11T15:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "2bf9fab1e590",
    "theaterId": "majestic-bay",
    "title": "Wildwood",
@@ -207,6 +315,18 @@
    "theaterId": "amc-pacific-place",
    "title": "Behemoth!",
    "normTitle": "behemoth",
+   "start": "2026-12-11T16:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "282359f104b6",
+   "theaterId": "amc-pacific-place",
+   "title": "Hexed",
+   "normTitle": "hexed",
    "start": "2026-12-11T16:00:00-08:00",
    "formats": [],
    "tags": [],
@@ -255,6 +375,19 @@
    "source": "pacsci"
   },
   {
+   "id": "41be0bcc86f6",
+   "theaterId": "siff-uptown",
+   "title": "Elsinore",
+   "normTitle": "elsinore",
+   "start": "2026-12-11T16:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-11",
+   "source": "siff",
+   "info": "Simon Stone · 2026 · 111 min"
+  },
+  {
    "id": "d9c372b23ead",
    "theaterId": "amc-pacific-place",
    "title": "Zero A.D.: The Birth of Christ",
@@ -279,6 +412,31 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "55ce45d92ba3",
+   "theaterId": "siff-uptown",
+   "title": "Behemoth!",
+   "normTitle": "behemoth",
+   "start": "2026-12-11T16:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-11",
+   "source": "siff",
+   "info": "Tony Gilroy · 2026 · 127 min"
+  },
+  {
+   "id": "eb594229af5c",
+   "theaterId": "amc-pacific-place",
+   "title": "Violent Night 2",
+   "normTitle": "violent night 2",
+   "start": "2026-12-11T16:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "c8da301d11db",
    "theaterId": "crest",
    "title": "Wild Horse Nine",
@@ -291,6 +449,19 @@
    "source": "crest"
   },
   {
+   "id": "9813e9a60c05",
+   "theaterId": "siff-uptown",
+   "title": "Minotaur",
+   "normTitle": "minotaur",
+   "start": "2026-12-11T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-11",
+   "source": "siff",
+   "info": "Andrey Zvyagintsev · 2026 · 141 min"
+  },
+  {
    "id": "a070f2b968b4",
    "theaterId": "crest",
    "title": "Focker In-Law",
@@ -301,18 +472,6 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/5755b855-d667-5a0c-b714-83c97a090ff2",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
-  },
-  {
-   "id": "0a7a9a54ca84",
-   "theaterId": "amc-pacific-place",
-   "title": "Violent Night 2",
-   "normTitle": "violent night 2",
-   "start": "2026-12-11T16:50:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "9231087db134",
@@ -337,6 +496,66 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
    "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "f3263da465d0",
+   "theaterId": "amc-pacific-place",
+   "title": "Elsinore",
+   "normTitle": "elsinore",
+   "start": "2026-12-11T17:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "e974124b1cb9",
+   "theaterId": "tasveer",
+   "title": "Elsinore",
+   "normTitle": "elsinore",
+   "start": "2026-12-11T17:05:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "d25c1d2eb9e2",
+   "theaterId": "amc-pacific-place",
+   "title": "Wildwood",
+   "normTitle": "wildwood",
+   "start": "2026-12-11T17:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "00c5a1f88a02",
+   "theaterId": "tasveer",
+   "title": "Soul Patrol",
+   "normTitle": "soul patrol",
+   "start": "2026-12-11T17:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "47084b95f466",
+   "theaterId": "amc-pacific-place",
+   "title": "Josephine",
+   "normTitle": "josephine",
+   "start": "2026-12-11T18:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "df75233d0f87",
@@ -391,6 +610,30 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "2d026e0aafdd",
+   "theaterId": "amc-pacific-place",
+   "title": "Focker-in-Law",
+   "normTitle": "focker in law",
+   "start": "2026-12-11T18:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "539cecb7dc52",
+   "theaterId": "tasveer",
+   "title": "Ramayana: Rise of a Legend",
+   "normTitle": "ramayana rise of a legend",
+   "start": "2026-12-11T18:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
    "id": "3484e7c3f665",
    "theaterId": "amc-pacific-place",
    "title": "The Hunger Games: Sunrise on the Reaping",
@@ -413,6 +656,18 @@
    "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36950?siteToken=qnxpcc571jey8whdwrczs2c7g8",
    "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
    "source": "majestic-bay"
+  },
+  {
+   "id": "69e74f0d275c",
+   "theaterId": "amc-pacific-place",
+   "title": "Wildwood",
+   "normTitle": "wildwood",
+   "start": "2026-12-11T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "ffe76e1a9183",
@@ -470,6 +725,31 @@
    "info": "Matt Johnson · 2017 · 184 min"
   },
   {
+   "id": "67c6e567ba99",
+   "theaterId": "siff-uptown",
+   "title": "Elsinore",
+   "normTitle": "elsinore",
+   "start": "2026-12-11T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-11",
+   "source": "siff",
+   "info": "Simon Stone · 2026 · 111 min"
+  },
+  {
+   "id": "999a1a9892da",
+   "theaterId": "amc-pacific-place",
+   "title": "Behemoth!",
+   "normTitle": "behemoth",
+   "start": "2026-12-11T19:05:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "67775e2e19b7",
    "theaterId": "crest",
    "title": "Focker In-Law",
@@ -492,6 +772,18 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
    "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "4936bd9b6fd8",
+   "theaterId": "amc-pacific-place",
+   "title": "Hexed",
+   "normTitle": "hexed",
+   "start": "2026-12-11T19:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "713f36966e3b",
@@ -544,11 +836,61 @@
    "source": "pacsci"
   },
   {
-   "id": "591ebc95bfbf",
+   "id": "9d1d94065526",
+   "theaterId": "siff-uptown",
+   "title": "Behemoth!",
+   "normTitle": "behemoth",
+   "start": "2026-12-11T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-11",
+   "source": "siff",
+   "info": "Tony Gilroy · 2026 · 127 min"
+  },
+  {
+   "id": "4ff310b7896d",
    "theaterId": "amc-pacific-place",
    "title": "Violent Night 2",
    "normTitle": "violent night 2",
-   "start": "2026-12-11T19:40:00-08:00",
+   "start": "2026-12-11T19:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "b2835932b450",
+   "theaterId": "siff-uptown",
+   "title": "Club Kid",
+   "normTitle": "club kid",
+   "start": "2026-12-11T19:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-11",
+   "source": "siff",
+   "info": "Jordan Firstman · 2026 · 122 min"
+  },
+  {
+   "id": "11044a5692a6",
+   "theaterId": "tasveer",
+   "title": "Elsinore",
+   "normTitle": "elsinore",
+   "start": "2026-12-11T19:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "7f9a11e19a13",
+   "theaterId": "amc-pacific-place",
+   "title": "The Odyssey",
+   "normTitle": "odyssey",
+   "start": "2026-12-11T20:00:00-08:00",
    "formats": [],
    "tags": [],
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
@@ -570,6 +912,42 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "c798fb79de85",
+   "theaterId": "amc-pacific-place",
+   "title": "Project Hail Mary",
+   "normTitle": "project hail mary",
+   "start": "2026-12-11T20:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "d8131a86b9f2",
+   "theaterId": "amc-pacific-place",
+   "title": "George Michael: The Faith Tour",
+   "normTitle": "george michael the faith tour",
+   "start": "2026-12-11T20:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "85257a37f8ef",
+   "theaterId": "amc-pacific-place",
+   "title": "Josephine",
+   "normTitle": "josephine",
+   "start": "2026-12-11T21:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "1c01e664ab88",
    "theaterId": "regal-meridian",
    "title": "Godzilla Minus Zero",
@@ -587,6 +965,18 @@
    "title": "The Hunger Games: Sunrise on the Reaping",
    "normTitle": "hunger games sunrise on the reaping",
    "start": "2026-12-11T21:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "024bf9578628",
+   "theaterId": "amc-pacific-place",
+   "title": "Hexed",
+   "normTitle": "hexed",
+   "start": "2026-12-11T22:00:00-08:00",
    "formats": [],
    "tags": [],
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
@@ -616,6 +1006,42 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "0e471f8ed401",
+   "theaterId": "amc-pacific-place",
+   "title": "Behemoth!",
+   "normTitle": "behemoth",
+   "start": "2026-12-11T22:05:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "590d7461e8ae",
+   "theaterId": "amc-pacific-place",
+   "title": "Wildwood",
+   "normTitle": "wildwood",
+   "start": "2026-12-11T22:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "49dbb47f758d",
+   "theaterId": "amc-pacific-place",
+   "title": "Focker-in-Law",
+   "normTitle": "focker in law",
+   "start": "2026-12-11T22:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "d06ee6bd9217",

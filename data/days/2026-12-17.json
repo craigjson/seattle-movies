@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generatedAt": "2026-12-08T02:27:28.813Z",
+ "generatedAt": "2026-12-08T23:42:51.060Z",
  "screenings": [
   {
    "id": "91d358eee036",
@@ -79,6 +79,32 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-17",
    "source": "siff",
    "info": "Denis Villeneuve · 2026 · 150 min"
+  },
+  {
+   "id": "45512b4f186d",
+   "theaterId": "siff-uptown",
+   "title": "Elsinore",
+   "normTitle": "elsinore",
+   "start": "2026-12-17T15:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-17",
+   "source": "siff",
+   "info": "Simon Stone · 2026 · 111 min"
+  },
+  {
+   "id": "4f7eafaa18c2",
+   "theaterId": "siff-uptown",
+   "title": "Minotaur",
+   "normTitle": "minotaur",
+   "start": "2026-12-17T16:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-17",
+   "source": "siff",
+   "info": "Andrey Zvyagintsev · 2026 · 141 min"
   },
   {
    "id": "c1c87b21677a",
@@ -212,6 +238,19 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-17",
    "source": "siff",
    "info": "Denis Villeneuve · 2026 · 150 min"
+  },
+  {
+   "id": "7faf5a8a21a7",
+   "theaterId": "siff-uptown",
+   "title": "Behemoth!",
+   "normTitle": "behemoth",
+   "start": "2026-12-17T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-17",
+   "source": "siff",
+   "info": "Tony Gilroy · 2026 · 127 min"
   },
   {
    "id": "4887f146b338",

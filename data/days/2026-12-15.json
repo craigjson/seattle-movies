@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generatedAt": "2026-12-08T02:27:28.813Z",
+ "generatedAt": "2026-12-08T23:42:51.060Z",
  "screenings": [
   {
    "id": "9ed4fd226614",
@@ -101,6 +101,19 @@
    "source": "majestic-bay"
   },
   {
+   "id": "f8ecd19080ce",
+   "theaterId": "siff-uptown",
+   "title": "Club Kid",
+   "normTitle": "club kid",
+   "start": "2026-12-15T16:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-15",
+   "source": "siff",
+   "info": "Jordan Firstman · 2026 · 122 min"
+  },
+  {
    "id": "08f694a28663",
    "theaterId": "beacon",
    "title": "2046",
@@ -125,6 +138,19 @@
    "source": "crest"
   },
   {
+   "id": "8a6279178bba",
+   "theaterId": "siff-uptown",
+   "title": "Elsinore",
+   "normTitle": "elsinore",
+   "start": "2026-12-15T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-15",
+   "source": "siff",
+   "info": "Simon Stone · 2026 · 111 min"
+  },
+  {
    "id": "008b5d076817",
    "theaterId": "crest",
    "title": "Focker In-Law",
@@ -147,6 +173,30 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/14c8926f-3329-5509-ba5a-a7c3423c4860",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
+  },
+  {
+   "id": "e820c298836f",
+   "theaterId": "tasveer",
+   "title": "Elsinore",
+   "normTitle": "elsinore",
+   "start": "2026-12-15T17:05:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "ea078a4bc145",
+   "theaterId": "tasveer",
+   "title": "Soul Patrol",
+   "normTitle": "soul patrol",
+   "start": "2026-12-15T17:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "1277aaf8424d",
@@ -177,6 +227,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-15",
    "source": "siff",
    "info": "Paul Thomas Anderson · 2026 · 72 min"
+  },
+  {
+   "id": "95d88834bf8d",
+   "theaterId": "tasveer",
+   "title": "Ramayana: Rise of a Legend",
+   "normTitle": "ramayana rise of a legend",
+   "start": "2026-12-15T18:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "5baa9cf68722",
@@ -232,6 +294,19 @@
    "sourceUrl": "https://grandillusioncinema.org/film/miami-vice-the-directors-final-cut-new-4k-restoration/",
    "source": "grand-illusion",
    "info": "Michael Mann · 2006/2026 · 133 min · 4K DCP"
+  },
+  {
+   "id": "d94324bfa3ad",
+   "theaterId": "siff-uptown",
+   "title": "Minotaur",
+   "normTitle": "minotaur",
+   "start": "2026-12-15T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-15",
+   "source": "siff",
+   "info": "Andrey Zvyagintsev · 2026 · 141 min"
   },
   {
    "id": "d2dc151689f5",
@@ -292,6 +367,31 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/f7636072-678e-532a-892e-e36acb876885",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
+  },
+  {
+   "id": "46e169f7f575",
+   "theaterId": "siff-uptown",
+   "title": "Behemoth!",
+   "normTitle": "behemoth",
+   "start": "2026-12-15T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-15",
+   "source": "siff",
+   "info": "Tony Gilroy · 2026 · 127 min"
+  },
+  {
+   "id": "e4fa2bcfd9dc",
+   "theaterId": "tasveer",
+   "title": "Elsinore",
+   "normTitle": "elsinore",
+   "start": "2026-12-15T19:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "bb4704a566e1",

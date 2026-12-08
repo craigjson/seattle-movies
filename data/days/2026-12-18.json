@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generatedAt": "2026-12-08T02:27:28.813Z",
+ "generatedAt": "2026-12-08T23:42:51.060Z",
  "screenings": [
   {
    "id": "dfca5af9e8e9",
@@ -97,6 +97,19 @@
    "info": "Denis Villeneuve · 2026 · 150 min"
   },
   {
+   "id": "94b2f5f9b55f",
+   "theaterId": "siff-uptown",
+   "title": "Behemoth!",
+   "normTitle": "behemoth",
+   "start": "2026-12-18T15:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-18",
+   "source": "siff",
+   "info": "Tony Gilroy · 2026 · 127 min"
+  },
+  {
    "id": "77acd296b39c",
    "theaterId": "tasveer",
    "title": "Avengers: Doomsday",
@@ -107,6 +120,19 @@
    "ticketUrl": "https://filmcenter.tasveer.org/home",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
    "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "fc5a696d0431",
+   "theaterId": "siff-uptown",
+   "title": "Minotaur",
+   "normTitle": "minotaur",
+   "start": "2026-12-18T16:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-18",
+   "source": "siff",
+   "info": "Andrey Zvyagintsev · 2026 · 141 min"
   },
   {
    "id": "3158faf3564a",
@@ -227,6 +253,19 @@
    "info": "Denis Villeneuve · 2026 · 150 min"
   },
   {
+   "id": "1ae1a35b917f",
+   "theaterId": "siff-uptown",
+   "title": "Elsinore",
+   "normTitle": "elsinore",
+   "start": "2026-12-18T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-18",
+   "source": "siff",
+   "info": "Simon Stone · 2026 · 111 min"
+  },
+  {
    "id": "4799dd9f2d32",
    "theaterId": "tasveer",
    "title": "Tutu",
@@ -237,6 +276,19 @@
    "ticketUrl": "https://filmcenter.tasveer.org/home",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
    "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "086d714bcb91",
+   "theaterId": "siff-uptown",
+   "title": "Behemoth!",
+   "normTitle": "behemoth",
+   "start": "2026-12-18T19:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-18",
+   "source": "siff",
+   "info": "Tony Gilroy · 2026 · 127 min"
   },
   {
    "id": "7560e08a2d4d",

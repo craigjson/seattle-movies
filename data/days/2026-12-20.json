@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generatedAt": "2026-12-08T02:27:28.813Z",
+ "generatedAt": "2026-12-08T23:42:51.060Z",
  "screenings": [
   {
    "id": "2639009ee64d",
@@ -67,6 +67,19 @@
    "info": "Denis Villeneuve · 2026 · 150 min"
   },
   {
+   "id": "2a859ede41d3",
+   "theaterId": "siff-uptown",
+   "title": "Behemoth!",
+   "normTitle": "behemoth",
+   "start": "2026-12-20T12:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-20",
+   "source": "siff",
+   "info": "Tony Gilroy · 2026 · 127 min"
+  },
+  {
    "id": "d23a822c5716",
    "theaterId": "pacsci-imax",
    "title": "Dune: Part 3",
@@ -97,6 +110,19 @@
    "source": "grand-illusion",
    "info": "Sion Sono · 2008 · 237 min · 4K DCP",
    "note": "At The Egyptian Theater"
+  },
+  {
+   "id": "57e6ba17ab83",
+   "theaterId": "siff-uptown",
+   "title": "Elsinore",
+   "normTitle": "elsinore",
+   "start": "2026-12-20T13:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-20",
+   "source": "siff",
+   "info": "Simon Stone · 2026 · 111 min"
   },
   {
    "id": "61e584235f43",
@@ -216,6 +242,32 @@
    "info": "Denis Villeneuve · 2026 · 150 min"
   },
   {
+   "id": "6920b11788bd",
+   "theaterId": "siff-uptown",
+   "title": "Behemoth!",
+   "normTitle": "behemoth",
+   "start": "2026-12-20T15:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-20",
+   "source": "siff",
+   "info": "Tony Gilroy · 2026 · 127 min"
+  },
+  {
+   "id": "c375b1b76c61",
+   "theaterId": "siff-uptown",
+   "title": "Elsinore",
+   "normTitle": "elsinore",
+   "start": "2026-12-20T16:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-20",
+   "source": "siff",
+   "info": "Simon Stone · 2026 · 111 min"
+  },
+  {
    "id": "9b9848a97ac9",
    "theaterId": "tasveer",
    "title": "Avengers: Doomsday",
@@ -306,6 +358,19 @@
    "info": "Ryusuke Hamaguchi · 2026 · 196 min"
   },
   {
+   "id": "1bc61f353f84",
+   "theaterId": "siff-uptown",
+   "title": "Minotaur",
+   "normTitle": "minotaur",
+   "start": "2026-12-20T19:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-20",
+   "source": "siff",
+   "info": "Andrey Zvyagintsev · 2026 · 141 min"
+  },
+  {
    "id": "da7362ead298",
    "theaterId": "pacsci-imax",
    "title": "Dune: Part 3",
@@ -331,6 +396,19 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-20",
    "source": "siff",
    "info": "Denis Villeneuve · 2026 · 150 min"
+  },
+  {
+   "id": "dceb3a2faf9b",
+   "theaterId": "siff-uptown",
+   "title": "Behemoth!",
+   "normTitle": "behemoth",
+   "start": "2026-12-20T19:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-20",
+   "source": "siff",
+   "info": "Tony Gilroy · 2026 · 127 min"
   },
   {
    "id": "892ec88d164a",

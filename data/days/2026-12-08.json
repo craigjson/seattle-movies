@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generatedAt": "2026-12-08T02:27:28.813Z",
+ "generatedAt": "2026-12-08T23:42:51.060Z",
  "screenings": [
   {
    "id": "3ad16b81620e",
@@ -92,18 +92,6 @@
    "title": "Elsinore",
    "normTitle": "elsinore",
    "start": "2026-12-08T13:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "1aca80ce7b32",
-   "theaterId": "regal-meridian",
-   "title": "Paper Tiger",
-   "normTitle": "paper tiger",
-   "start": "2026-12-08T13:05:00-08:00",
    "formats": [],
    "tags": [],
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
@@ -416,18 +404,6 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
-   "id": "40f64983bff4",
-   "theaterId": "regal-meridian",
-   "title": "I Play Rocky",
-   "normTitle": "i play rocky",
-   "start": "2026-12-08T15:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
    "id": "5d502031b936",
    "theaterId": "regal-thornton",
    "title": "Hexed",
@@ -512,16 +488,16 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
-   "id": "eaa39e9a2848",
-   "theaterId": "majestic-bay",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
+   "id": "4004359a5ff8",
+   "theaterId": "regal-meridian",
+   "title": "I Play Rocky",
+   "normTitle": "i play rocky",
    "start": "2026-12-08T15:30:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36919?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "fd73547b29ac",
@@ -595,18 +571,6 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
    "source": "cinemaclock-regal-thornton"
-  },
-  {
-   "id": "1c17a25fe2a7",
-   "theaterId": "regal-meridian",
-   "title": "Paper Tiger",
-   "normTitle": "paper tiger",
-   "start": "2026-12-08T15:55:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "5c190c4572df",
@@ -1100,18 +1064,6 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
-  },
-  {
-   "id": "53e4bbdefcfc",
-   "theaterId": "regal-meridian",
-   "title": "I Play Rocky",
-   "normTitle": "i play rocky",
-   "start": "2026-12-08T18:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "615e044b3352",
@@ -1808,18 +1760,6 @@
    "title": "You Can See Everything",
    "normTitle": "you can see everything",
    "start": "2026-12-08T21:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "94e6edbc412e",
-   "theaterId": "regal-meridian",
-   "title": "I Play Rocky",
-   "normTitle": "i play rocky",
-   "start": "2026-12-08T21:20:00-08:00",
    "formats": [],
    "tags": [],
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",

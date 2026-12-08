@@ -1,7 +1,6 @@
 {
- "generatedAt": "2026-12-08T02:27:28.813Z",
+ "generatedAt": "2026-12-08T23:42:51.060Z",
  "days": [
-  "2026-12-07",
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
@@ -14,7 +13,8 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "theaters": [
   {
@@ -133,10 +133,10 @@
     "siff-downtown",
     "siff-film-center"
    ],
-   "lastRun": "2026-12-08T02:25:36.238Z",
+   "lastRun": "2026-12-08T23:40:57.473Z",
    "status": "ok",
-   "lastSuccess": "2026-12-08T02:25:36.238Z",
-   "count": 68
+   "lastSuccess": "2026-12-08T23:40:57.473Z",
+   "count": 123
   },
   {
    "id": "nwff",
@@ -145,10 +145,10 @@
    "theaterIds": [
     "nwff"
    ],
-   "lastRun": "2026-12-08T02:25:36.239Z",
+   "lastRun": "2026-12-08T23:40:57.473Z",
    "status": "ok",
-   "lastSuccess": "2026-12-08T02:25:36.239Z",
-   "count": 15
+   "lastSuccess": "2026-12-08T23:40:57.473Z",
+   "count": 13
   },
   {
    "id": "beacon",
@@ -157,10 +157,10 @@
    "theaterIds": [
     "beacon"
    ],
-   "lastRun": "2026-12-08T02:25:36.239Z",
+   "lastRun": "2026-12-08T23:40:57.474Z",
    "status": "ok",
-   "lastSuccess": "2026-12-08T02:25:36.239Z",
-   "count": 27
+   "lastSuccess": "2026-12-08T23:40:57.474Z",
+   "count": 28
   },
   {
    "id": "grand-illusion",
@@ -169,10 +169,10 @@
    "theaterIds": [
     "grand-illusion"
    ],
-   "lastRun": "2026-12-08T02:25:36.239Z",
+   "lastRun": "2026-12-08T23:40:57.474Z",
    "status": "ok",
-   "lastSuccess": "2026-12-08T02:25:36.239Z",
-   "count": 19
+   "lastSuccess": "2026-12-08T23:40:57.474Z",
+   "count": 18
   },
   {
    "id": "tasveer",
@@ -181,9 +181,9 @@
    "theaterIds": [
     "tasveer"
    ],
-   "lastRun": "2026-12-08T02:25:36.239Z",
+   "lastRun": "2026-12-08T23:40:57.474Z",
    "status": "ok",
-   "lastSuccess": "2026-12-08T02:25:36.239Z",
+   "lastSuccess": "2026-12-08T23:40:57.474Z",
    "count": 18
   },
   {
@@ -193,10 +193,10 @@
    "theaterIds": [
     "majestic-bay"
    ],
-   "lastRun": "2026-12-08T02:25:36.239Z",
+   "lastRun": "2026-12-08T23:40:57.474Z",
    "status": "ok",
-   "lastSuccess": "2026-12-08T02:25:36.239Z",
-   "count": 89
+   "lastSuccess": "2026-12-08T23:40:57.474Z",
+   "count": 93
   },
   {
    "id": "crest",
@@ -205,10 +205,10 @@
    "theaterIds": [
     "crest"
    ],
-   "lastRun": "2026-12-08T02:25:36.239Z",
+   "lastRun": "2026-12-08T23:40:57.474Z",
    "status": "ok",
-   "lastSuccess": "2026-12-08T02:25:36.239Z",
-   "count": 123
+   "lastSuccess": "2026-12-08T23:40:57.474Z",
+   "count": 111
   },
   {
    "id": "pacsci",
@@ -217,10 +217,10 @@
    "theaterIds": [
     "pacsci-imax"
    ],
-   "lastRun": "2026-12-08T02:25:36.239Z",
+   "lastRun": "2026-12-08T23:40:57.475Z",
    "status": "ok",
-   "lastSuccess": "2026-12-08T02:25:36.239Z",
-   "count": 37
+   "lastSuccess": "2026-12-08T23:40:57.475Z",
+   "count": 41
   },
   {
    "id": "cinemaclock-admiral",
@@ -229,11 +229,11 @@
    "theaterIds": [
     "admiral"
    ],
-   "lastRun": "2026-12-08T02:25:36.240Z",
+   "lastRun": "2026-12-08T23:40:57.475Z",
    "secondHand": true,
    "status": "ok",
-   "lastSuccess": "2026-12-08T02:25:36.240Z",
-   "count": 33
+   "lastSuccess": "2026-12-08T23:40:57.475Z",
+   "count": 25
   },
   {
    "id": "cinemaclock-amc-pacific-place",
@@ -242,11 +242,11 @@
    "theaterIds": [
     "amc-pacific-place"
    ],
-   "lastRun": "2026-12-08T02:25:36.240Z",
+   "lastRun": "2026-12-08T23:40:57.475Z",
    "secondHand": true,
    "status": "ok",
-   "lastSuccess": "2026-12-08T02:25:36.240Z",
-   "count": 146
+   "lastSuccess": "2026-12-08T23:40:57.475Z",
+   "count": 238
   },
   {
    "id": "cinemaclock-amc-oak-tree",
@@ -255,11 +255,11 @@
    "theaterIds": [
     "amc-oak-tree"
    ],
-   "lastRun": "2026-12-08T02:25:36.240Z",
+   "lastRun": "2026-12-08T23:40:57.475Z",
    "secondHand": true,
    "status": "ok",
-   "lastSuccess": "2026-12-08T02:25:36.240Z",
-   "count": 47
+   "lastSuccess": "2026-12-08T23:40:57.475Z",
+   "count": 40
   },
   {
    "id": "cinemaclock-regal-meridian",
@@ -268,11 +268,11 @@
    "theaterIds": [
     "regal-meridian"
    ],
-   "lastRun": "2026-12-08T02:25:36.240Z",
+   "lastRun": "2026-12-08T23:40:57.475Z",
    "secondHand": true,
    "status": "ok",
-   "lastSuccess": "2026-12-08T02:25:36.240Z",
-   "count": 192
+   "lastSuccess": "2026-12-08T23:40:57.475Z",
+   "count": 183
   },
   {
    "id": "cinemaclock-regal-thornton",
@@ -281,11 +281,11 @@
    "theaterIds": [
     "regal-thornton"
    ],
-   "lastRun": "2026-12-08T02:25:36.240Z",
+   "lastRun": "2026-12-08T23:40:57.475Z",
    "secondHand": true,
    "status": "ok",
-   "lastSuccess": "2026-12-08T02:25:36.240Z",
-   "count": 77
+   "lastSuccess": "2026-12-08T23:40:57.475Z",
+   "count": 122
   },
   {
    "id": "cinemaclock-tasveer",
@@ -294,11 +294,11 @@
    "theaterIds": [
     "tasveer"
    ],
-   "lastRun": "2026-12-08T02:25:36.240Z",
+   "lastRun": "2026-12-08T23:40:57.475Z",
    "secondHand": true,
    "status": "ok",
-   "lastSuccess": "2026-12-08T02:25:36.240Z",
-   "count": 28
+   "lastSuccess": "2026-12-08T23:40:57.475Z",
+   "count": 51
   }
  ]
 }

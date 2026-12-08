@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generatedAt": "2026-12-08T02:27:28.813Z",
+ "generatedAt": "2026-12-08T23:42:51.060Z",
  "screenings": [
   {
    "id": "77efd2e243af",
@@ -130,6 +130,19 @@
    "source": "crest"
   },
   {
+   "id": "0370809c2889",
+   "theaterId": "siff-uptown",
+   "title": "Minotaur",
+   "normTitle": "minotaur",
+   "start": "2026-12-16T16:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-16",
+   "source": "siff",
+   "info": "Andrey Zvyagintsev · 2026 · 141 min"
+  },
+  {
    "id": "633e471f7488",
    "theaterId": "beacon",
    "title": "Hardware",
@@ -154,6 +167,19 @@
    "source": "crest"
   },
   {
+   "id": "41c624a3043b",
+   "theaterId": "siff-uptown",
+   "title": "Elsinore",
+   "normTitle": "elsinore",
+   "start": "2026-12-16T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-16",
+   "source": "siff",
+   "info": "Simon Stone · 2026 · 111 min"
+  },
+  {
    "id": "eae76a00fec6",
    "theaterId": "crest",
    "title": "Focker In-Law",
@@ -176,6 +202,31 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/e66cba5b-9a0a-5fcd-beb9-092499c089f6",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
+  },
+  {
+   "id": "2cbc098991c3",
+   "theaterId": "tasveer",
+   "title": "Elsinore",
+   "normTitle": "elsinore",
+   "start": "2026-12-16T17:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "ec547054f217",
+   "theaterId": "siff-downtown",
+   "title": "The Godfather",
+   "normTitle": "godfather",
+   "start": "2026-12-16T18:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-16",
+   "source": "siff",
+   "info": "Francis Ford Coppola · 1972 · 175 min"
   },
   {
    "id": "02d7ea4ee286",
@@ -215,6 +266,18 @@
    "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36987?siteToken=qnxpcc571jey8whdwrczs2c7g8",
    "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
    "source": "majestic-bay"
+  },
+  {
+   "id": "ac6ede1a7833",
+   "theaterId": "tasveer",
+   "title": "Ramayana: Rise of a Legend",
+   "normTitle": "ramayana rise of a legend",
+   "start": "2026-12-16T18:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "834238e7afc8",
@@ -310,11 +373,49 @@
    "source": "crest"
   },
   {
+   "id": "c251a6588640",
+   "theaterId": "siff-uptown",
+   "title": "Behemoth!",
+   "normTitle": "behemoth",
+   "start": "2026-12-16T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-16",
+   "source": "siff",
+   "info": "Tony Gilroy · 2026 · 127 min"
+  },
+  {
    "id": "ab9762d5f396",
    "theaterId": "tasveer",
    "title": "Hundreds of Beavers",
    "normTitle": "hundreds of beavers",
    "start": "2026-12-16T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "e943d6749f74",
+   "theaterId": "siff-uptown",
+   "title": "Club Kid",
+   "normTitle": "club kid",
+   "start": "2026-12-16T19:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-16",
+   "source": "siff",
+   "info": "Jordan Firstman · 2026 · 122 min"
+  },
+  {
+   "id": "1fcd76089d11",
+   "theaterId": "tasveer",
+   "title": "Soul Patrol",
+   "normTitle": "soul patrol",
+   "start": "2026-12-16T20:00:00-08:00",
    "formats": [],
    "tags": [],
    "ticketUrl": "https://filmcenter.tasveer.org/home",
