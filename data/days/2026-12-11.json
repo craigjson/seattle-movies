@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generatedAt": "2026-12-06T20:48:33.067Z",
+ "generatedAt": "2026-12-08T02:27:28.813Z",
  "screenings": [
   {
    "id": "946d16ffcb86",
@@ -81,6 +81,30 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "ce96586771e4",
+   "theaterId": "crest",
+   "title": "Focker In-Law",
+   "normTitle": "focker in law",
+   "start": "2026-12-11T13:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/2eb7b31e-0126-5364-8336-8ac3dd9e8371",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "812eab90c50a",
+   "theaterId": "crest",
+   "title": "Ink",
+   "normTitle": "ink",
+   "start": "2026-12-11T13:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/fc0f8de9-2a49-5e31-8e59-b5e37e789fa1",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
    "id": "c8ebb72f8ee3",
    "theaterId": "amc-oak-tree",
    "title": "Zero A.D.: The Birth of Christ",
@@ -91,6 +115,30 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
    "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "49a6eb004476",
+   "theaterId": "crest",
+   "title": "Wild Horse Nine",
+   "normTitle": "wild horse nine",
+   "start": "2026-12-11T14:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/5374f87e-21f4-5c3c-be60-acfc916def9e",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "d9b9bc09abf5",
+   "theaterId": "crest",
+   "title": "Ray Gunn",
+   "normTitle": "ray gunn",
+   "start": "2026-12-11T14:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/6ad4d3f2-f858-5f45-8d01-44195e0a9203",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "cdaa18a1a763",
@@ -131,6 +179,30 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "8f88a9b0d547",
+   "theaterId": "majestic-bay",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "normTitle": "hunger games sunrise on the reaping",
+   "start": "2026-12-11T15:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36951?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "2bf9fab1e590",
+   "theaterId": "majestic-bay",
+   "title": "Wildwood",
+   "normTitle": "wildwood",
+   "start": "2026-12-11T15:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36949?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
    "id": "ce1ffcd96b11",
    "theaterId": "amc-pacific-place",
    "title": "Behemoth!",
@@ -141,6 +213,32 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "76187e503423",
+   "theaterId": "crest",
+   "title": "La Bola Negra",
+   "normTitle": "la bola negra",
+   "start": "2026-12-11T16:00:00-08:00",
+   "formats": [
+    "subtitled"
+   ],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/0c0984fb-a699-5a4a-9d72-0d83a2d00d8f",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "3e0d2c61dc61",
+   "theaterId": "majestic-bay",
+   "title": "I Play Rocky",
+   "normTitle": "i play rocky",
+   "start": "2026-12-11T16:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36953?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
   },
   {
    "id": "1184cdc8ae72",
@@ -179,6 +277,30 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "c8da301d11db",
+   "theaterId": "crest",
+   "title": "Wild Horse Nine",
+   "normTitle": "wild horse nine",
+   "start": "2026-12-11T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/26451add-513c-51b2-8ab4-30609eeaeeee",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "a070f2b968b4",
+   "theaterId": "crest",
+   "title": "Focker In-Law",
+   "normTitle": "focker in law",
+   "start": "2026-12-11T16:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/5755b855-d667-5a0c-b714-83c97a090ff2",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "0a7a9a54ca84",
@@ -281,6 +403,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "d7e7d0a086ba",
+   "theaterId": "majestic-bay",
+   "title": "You Can See Everything",
+   "normTitle": "you can see everything",
+   "start": "2026-12-11T18:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36950?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
    "id": "ffe76e1a9183",
    "theaterId": "beacon",
    "title": "Walker",
@@ -293,6 +427,32 @@
    "ticketUrl": "https://thebeacon.film/calendar/movie/seattle-against-war-presents-walker?showtime=SOTTJMATYOFHZTUWUILH57RV",
    "sourceUrl": "https://thebeacon.film/calendar",
    "source": "beacon"
+  },
+  {
+   "id": "bc8a94e9f4ff",
+   "theaterId": "crest",
+   "title": "La Bola Negra",
+   "normTitle": "la bola negra",
+   "start": "2026-12-11T19:00:00-08:00",
+   "formats": [
+    "subtitled"
+   ],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/69b6a04a-9905-5a34-8991-3f3f2ac816e0",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "e3cd9d6a9b9c",
+   "theaterId": "majestic-bay",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "normTitle": "hunger games sunrise on the reaping",
+   "start": "2026-12-11T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36952?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
   },
   {
    "id": "e2b517764ef5",
@@ -310,6 +470,18 @@
    "info": "Matt Johnson · 2017 · 184 min"
   },
   {
+   "id": "67775e2e19b7",
+   "theaterId": "crest",
+   "title": "Focker In-Law",
+   "normTitle": "focker in law",
+   "start": "2026-12-11T19:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/71b78a69-0c29-5e7b-8c0c-884d51ff696c",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
    "id": "93cadb05b966",
    "theaterId": "amc-oak-tree",
    "title": "Zero A.D.: The Birth of Christ",
@@ -320,6 +492,42 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
    "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "713f36966e3b",
+   "theaterId": "majestic-bay",
+   "title": "I Play Rocky",
+   "normTitle": "i play rocky",
+   "start": "2026-12-11T19:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36954?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "2e4acb042a81",
+   "theaterId": "crest",
+   "title": "Wild Horse Nine",
+   "normTitle": "wild horse nine",
+   "start": "2026-12-11T19:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/0b962161-f211-57e0-ad32-9e83c3107b3e",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "87411b0d04ce",
+   "theaterId": "crest",
+   "title": "Ink",
+   "normTitle": "ink",
+   "start": "2026-12-11T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/c28acdd1-fa11-5801-b228-38c9abcc0a36",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "5a1c4257f7e9",

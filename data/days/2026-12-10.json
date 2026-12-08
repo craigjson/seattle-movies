@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generatedAt": "2026-12-06T20:48:33.067Z",
+ "generatedAt": "2026-12-08T02:27:28.813Z",
  "screenings": [
   {
    "id": "13fcb0a8babd",
@@ -207,7 +207,7 @@
    "start": "2026-12-10T14:30:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/c1217db3-db71-5087-ad09-0563afdaa1f0",
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/2dd16d07-d62d-50c5-be7c-b1471ba4477c",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
   },
@@ -224,18 +224,6 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
-   "id": "7fd3df0dd60c",
-   "theaterId": "regal-thornton",
-   "title": "Hexed",
-   "normTitle": "hexed",
-   "start": "2026-12-10T14:45:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
-   "source": "cinemaclock-regal-thornton"
-  },
-  {
    "id": "b9dc1f6260fc",
    "theaterId": "regal-meridian",
    "title": "The Hunger Games: Sunrise on the Reaping",
@@ -246,6 +234,18 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "bc58147d5352",
+   "theaterId": "regal-thornton",
+   "title": "Focker-in-Law",
+   "normTitle": "focker in law",
+   "start": "2026-12-10T15:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "e05cac84fea7",
@@ -274,18 +274,6 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
-   "id": "37f8dcdd6196",
-   "theaterId": "regal-thornton",
-   "title": "Focker-in-Law",
-   "normTitle": "focker in law",
-   "start": "2026-12-10T15:20:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
-   "source": "cinemaclock-regal-thornton"
-  },
-  {
    "id": "94cff567833d",
    "theaterId": "admiral",
    "title": "Behemoth!",
@@ -296,6 +284,18 @@
    "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
    "source": "cinemaclock-admiral"
+  },
+  {
+   "id": "4e8aa1b856ad",
+   "theaterId": "majestic-bay",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "normTitle": "hunger games sunrise on the reaping",
+   "start": "2026-12-10T15:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36945?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
   },
   {
    "id": "2596971471f0",
@@ -335,6 +335,18 @@
    "source": "cinemaclock-admiral"
   },
   {
+   "id": "a333f6f18880",
+   "theaterId": "majestic-bay",
+   "title": "Wildwood",
+   "normTitle": "wildwood",
+   "start": "2026-12-10T15:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36943?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
    "id": "ad138d72d445",
    "theaterId": "regal-meridian",
    "title": "Violent Night 2",
@@ -369,6 +381,18 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "dc843bfa55d3",
+   "theaterId": "majestic-bay",
+   "title": "I Play Rocky",
+   "normTitle": "i play rocky",
+   "start": "2026-12-10T16:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36947?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
   },
   {
    "id": "4e0f5a0adc5f",
@@ -704,6 +728,18 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "35d5f433dddd",
+   "theaterId": "majestic-bay",
+   "title": "You Can See Everything",
+   "normTitle": "you can see everything",
+   "start": "2026-12-10T18:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36944?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
    "id": "cf6110588ee1",
    "theaterId": "regal-meridian",
    "title": "Godzilla Minus Zero",
@@ -752,6 +788,18 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/78d1fdd5-b3ee-5a17-af68-7f7678f93c02",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
+  },
+  {
+   "id": "6980040d70a6",
+   "theaterId": "majestic-bay",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "normTitle": "hunger games sunrise on the reaping",
+   "start": "2026-12-10T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36946?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
   },
   {
    "id": "74f8b19125fe",
@@ -825,6 +873,32 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "e9ada93fc0b6",
+   "theaterId": "majestic-bay",
+   "title": "I Play Rocky",
+   "normTitle": "i play rocky",
+   "start": "2026-12-10T19:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36948?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "31ee7bf7f3d6",
+   "theaterId": "pacsci-imax",
+   "title": "George Michael: The Faith Tour",
+   "normTitle": "george michael the faith tour",
+   "start": "2026-12-10T19:15:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/83080/83082",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
   },
   {
    "id": "0c3ba87231b1",
@@ -1125,11 +1199,11 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
-   "id": "40e105d03099",
+   "id": "55af1fbb811d",
    "theaterId": "regal-thornton",
-   "title": "Spider-Man: Brand New Day",
-   "normTitle": "spider man brand new day",
-   "start": "2026-12-10T23:35:00-08:00",
+   "title": "Zero A.D.: The Birth of Christ",
+   "normTitle": "zero a d the birth of christ",
+   "start": "2026-12-10T23:40:00-08:00",
    "formats": [],
    "tags": [],
    "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
@@ -1149,11 +1223,11 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
-   "id": "bbf213c7fbb5",
+   "id": "934fe1ad6f59",
    "theaterId": "regal-thornton",
    "title": "Violent Night 2",
    "normTitle": "violent night 2",
-   "start": "2026-12-10T23:45:00-08:00",
+   "start": "2026-12-10T23:50:00-08:00",
    "formats": [],
    "tags": [],
    "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",

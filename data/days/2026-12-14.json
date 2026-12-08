@@ -1,7 +1,105 @@
 {
  "date": "2026-12-14",
- "generatedAt": "2026-12-06T20:48:33.067Z",
+ "generatedAt": "2026-12-08T02:27:28.813Z",
  "screenings": [
+  {
+   "id": "a49c7e78111d",
+   "theaterId": "crest",
+   "title": "Focker In-Law",
+   "normTitle": "focker in law",
+   "start": "2026-12-14T13:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/9109d91e-226b-5f4d-bd58-812cfb1fbf05",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "a5589d52fcd1",
+   "theaterId": "crest",
+   "title": "Ink",
+   "normTitle": "ink",
+   "start": "2026-12-14T13:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/10de0b6a-7149-52bd-9317-42f0caa57dc3",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "c0bce1d6a00d",
+   "theaterId": "crest",
+   "title": "Wild Horse Nine",
+   "normTitle": "wild horse nine",
+   "start": "2026-12-14T14:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/0ac350d9-20ea-5236-bb51-2401ffec5b5b",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "d5953768df40",
+   "theaterId": "crest",
+   "title": "Ray Gunn",
+   "normTitle": "ray gunn",
+   "start": "2026-12-14T14:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/002e3e30-62cb-5e90-956b-e75f076c2a8d",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "f9a8c26f0060",
+   "theaterId": "majestic-bay",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "normTitle": "hunger games sunrise on the reaping",
+   "start": "2026-12-14T15:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36957?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "1d6b80f74361",
+   "theaterId": "majestic-bay",
+   "title": "Wildwood",
+   "normTitle": "wildwood",
+   "start": "2026-12-14T15:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36955?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "c5059fa0a286",
+   "theaterId": "crest",
+   "title": "La Bola Negra",
+   "normTitle": "la bola negra",
+   "start": "2026-12-14T16:00:00-08:00",
+   "formats": [
+    "subtitled"
+   ],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/538ce607-f5cc-5072-a04f-470679bcb331",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "6d05ea29daa2",
+   "theaterId": "majestic-bay",
+   "title": "I Play Rocky",
+   "normTitle": "i play rocky",
+   "start": "2026-12-14T16:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36959?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
   {
    "id": "26e59e22f85c",
    "theaterId": "beacon",
@@ -13,6 +111,42 @@
    "ticketUrl": "https://thebeacon.film/calendar/movie/bluebeard-s-eighth-wife?showtime=TJZ7FKNUBURX5PEXYQ5FNWNO",
    "sourceUrl": "https://thebeacon.film/calendar",
    "source": "beacon"
+  },
+  {
+   "id": "63b047c8a570",
+   "theaterId": "crest",
+   "title": "Wild Horse Nine",
+   "normTitle": "wild horse nine",
+   "start": "2026-12-14T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/77630022-174b-5c56-8476-de1c908ac856",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "8a032d7149ed",
+   "theaterId": "crest",
+   "title": "Focker In-Law",
+   "normTitle": "focker in law",
+   "start": "2026-12-14T16:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/5663e84b-803b-5b06-8e61-991dc4d1964c",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "3cb8ee96f29a",
+   "theaterId": "crest",
+   "title": "Ink",
+   "normTitle": "ink",
+   "start": "2026-12-14T16:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/6f4c4596-4752-5c9c-a471-9651668e50ba",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "d4eadeb8a71b",
@@ -43,6 +177,68 @@
    "info": "Brian Henson · 1992 · 85 min"
   },
   {
+   "id": "a332f2990594",
+   "theaterId": "majestic-bay",
+   "title": "You Can See Everything",
+   "normTitle": "you can see everything",
+   "start": "2026-12-14T18:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36956?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "e319569cfe32",
+   "theaterId": "crest",
+   "title": "La Bola Negra",
+   "normTitle": "la bola negra",
+   "start": "2026-12-14T19:00:00-08:00",
+   "formats": [
+    "subtitled"
+   ],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/08b8ac82-4189-55cb-b0c2-27896475c628",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "f0537f18edd3",
+   "theaterId": "majestic-bay",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "normTitle": "hunger games sunrise on the reaping",
+   "start": "2026-12-14T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36958?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "a43e38207f87",
+   "theaterId": "crest",
+   "title": "Focker In-Law",
+   "normTitle": "focker in law",
+   "start": "2026-12-14T19:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/ed84c273-83c7-5a30-8b13-dd57e672f8c5",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "505e6ca03f6c",
+   "theaterId": "majestic-bay",
+   "title": "I Play Rocky",
+   "normTitle": "i play rocky",
+   "start": "2026-12-14T19:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36960?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
    "id": "4088799dd9e6",
    "theaterId": "siff-film-center",
    "title": "Nirvanna the Band the Show the Movie",
@@ -60,6 +256,18 @@
    "info": "Matt Johnson · 2026 · 100 min"
   },
   {
+   "id": "54630cc62457",
+   "theaterId": "crest",
+   "title": "Wild Horse Nine",
+   "normTitle": "wild horse nine",
+   "start": "2026-12-14T19:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/08335c54-f414-5415-875e-2b6e3f911dab",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
    "id": "3e43714f0c95",
    "theaterId": "beacon",
    "title": "Hardware",
@@ -70,6 +278,18 @@
    "ticketUrl": "https://thebeacon.film/calendar/movie/hardware?showtime=RMCR6GDBK4APRKVZNQCUYNDX",
    "sourceUrl": "https://thebeacon.film/calendar",
    "source": "beacon"
+  },
+  {
+   "id": "b579212e40d1",
+   "theaterId": "crest",
+   "title": "Ink",
+   "normTitle": "ink",
+   "start": "2026-12-14T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/01afda65-d51b-5ae5-b6d2-e08c3fc24d43",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generatedAt": "2026-12-06T20:48:33.067Z",
+ "generatedAt": "2026-12-08T02:27:28.813Z",
  "screenings": [
   {
    "id": "91d358eee036",
@@ -16,6 +16,18 @@
    "ticketUrl": "https://my.pacificsciencecenter.org/79929/82975",
    "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
    "source": "pacsci"
+  },
+  {
+   "id": "77f58cb73687",
+   "theaterId": "crest",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-17T14:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/807c2f3e-368c-5f3c-bdc1-67cc5bc58ded",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "81542ec0f804",
@@ -67,6 +79,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-17",
    "source": "siff",
    "info": "Denis Villeneuve · 2026 · 150 min"
+  },
+  {
+   "id": "c1c87b21677a",
+   "theaterId": "crest",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-17T16:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/46dc5b9a-7d91-508f-9e81-248989ffd20e",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "7e79ac80faf2",
@@ -190,6 +214,18 @@
    "info": "Denis Villeneuve · 2026 · 150 min"
   },
   {
+   "id": "4887f146b338",
+   "theaterId": "crest",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-17T20:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/81839e88-d77c-549e-a62b-c0160a5fc449",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
    "id": "e52e3348be4a",
    "theaterId": "siff-uptown",
    "title": "Cameron Winter at Carnegie Hall",
@@ -203,30 +239,6 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-17",
    "source": "siff",
    "info": "Paul Thomas Anderson · 2026 · 72 min"
-  },
-  {
-   "id": "7188284a22d2",
-   "theaterId": "majestic-bay",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
-   "start": "2026-12-17T22:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36941?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
-  },
-  {
-   "id": "3d460050f6e0",
-   "theaterId": "majestic-bay",
-   "title": "Dune: Part Three",
-   "normTitle": "dune part three",
-   "start": "2026-12-17T22:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36942?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
   }
  ]
 }
