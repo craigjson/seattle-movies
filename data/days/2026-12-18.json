@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generatedAt": "2026-12-08T23:42:51.060Z",
+ "generatedAt": "2026-12-10T03:28:14.165Z",
  "screenings": [
   {
    "id": "dfca5af9e8e9",
@@ -30,6 +30,30 @@
    "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
    "source": "pacsci",
    "note": "Sold out"
+  },
+  {
+   "id": "38a049fe0520",
+   "theaterId": "crest",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-18T13:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/aacac951-3f24-52e4-9a44-bbeb6b4384c5",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "70bf151904af",
+   "theaterId": "crest",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-18T13:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/684d04a9-f86c-54b5-80c6-816bb73357b4",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "632a55e9f6c8",
@@ -80,8 +104,7 @@
    "tags": [],
    "ticketUrl": "https://my.pacificsciencecenter.org/80814/80818",
    "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
-   "source": "pacsci",
-   "note": "Sold out"
+   "source": "pacsci"
   },
   {
    "id": "1badc192cb9c",
@@ -122,6 +145,18 @@
    "source": "cinemaclock-tasveer"
   },
   {
+   "id": "f0bf554d43a8",
+   "theaterId": "crest",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-18T16:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/a035c389-48a5-53f1-a6ba-4b4cde4338a9",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
    "id": "fc5a696d0431",
    "theaterId": "siff-uptown",
    "title": "Minotaur",
@@ -135,16 +170,16 @@
    "info": "Andrey Zvyagintsev · 2026 · 141 min"
   },
   {
-   "id": "3158faf3564a",
-   "theaterId": "tasveer",
-   "title": "Tutu",
-   "normTitle": "tutu",
-   "start": "2026-12-18T16:40:00-08:00",
+   "id": "76d3b7335eed",
+   "theaterId": "crest",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-18T16:20:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/ee712a0e-cb57-5627-a8b1-e673262440d9",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "ff72fff531bf",
@@ -225,6 +260,30 @@
    "source": "cinemaclock-tasveer"
   },
   {
+   "id": "4057ec6fc847",
+   "theaterId": "crest",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-18T19:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/95abb575-23cd-517b-8a94-d5b12087c44f",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "e5f13dac3ea8",
+   "theaterId": "crest",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-18T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/04b7caa4-2307-5268-b749-aa03a4fec33a",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
    "id": "834c38d96813",
    "theaterId": "pacsci-imax",
    "title": "Dune: Part 3",
@@ -264,18 +323,6 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-18",
    "source": "siff",
    "info": "Simon Stone · 2026 · 111 min"
-  },
-  {
-   "id": "4799dd9f2d32",
-   "theaterId": "tasveer",
-   "title": "Tutu",
-   "normTitle": "tutu",
-   "start": "2026-12-18T19:40:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
   },
   {
    "id": "086d714bcb91",

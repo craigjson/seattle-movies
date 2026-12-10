@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generatedAt": "2026-12-08T23:42:51.060Z",
+ "generatedAt": "2026-12-10T03:28:14.165Z",
  "screenings": [
   {
    "id": "c6d330931169",
@@ -40,6 +40,18 @@
    "ticketUrl": "https://my.pacificsciencecenter.org/79929/82976",
    "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
    "source": "pacsci"
+  },
+  {
+   "id": "d3a96fa8f42c",
+   "theaterId": "crest",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-21T13:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/9901e386-aac4-5106-bd43-dbc3ac904857",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "b7872a11babd",
@@ -133,11 +145,23 @@
    "info": "Tony Gilroy · 2026 · 127 min"
   },
   {
-   "id": "b106b436e1be",
+   "id": "24da8e068b39",
+   "theaterId": "crest",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-21T16:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/4999f66c-dc0e-5ab0-95dc-47fb56d1c4e5",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "2dc848f7a8ce",
    "theaterId": "tasveer",
    "title": "Avengers: Doomsday",
    "normTitle": "avengers doomsday",
-   "start": "2026-12-21T15:50:00-08:00",
+   "start": "2026-12-21T16:25:00-08:00",
    "formats": [],
    "tags": [],
    "ticketUrl": "https://filmcenter.tasveer.org/home",
@@ -168,18 +192,6 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-21",
    "source": "siff",
    "info": "Simon Stone · 2026 · 111 min"
-  },
-  {
-   "id": "7f5e04564d66",
-   "theaterId": "tasveer",
-   "title": "Tutu",
-   "normTitle": "tutu",
-   "start": "2026-12-21T16:40:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
   },
   {
    "id": "1d172a15b0e2",
@@ -229,6 +241,18 @@
    "ticketUrl": "https://filmcenter.tasveer.org/home",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
    "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "a4c07900275d",
+   "theaterId": "crest",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-21T19:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/8c2c235c-140c-5be6-a468-216624dab8b5",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "81d5cc1b8900",
@@ -281,18 +305,6 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-21",
    "source": "siff",
    "info": "Andrey Zvyagintsev · 2026 · 141 min"
-  },
-  {
-   "id": "89173d76d70a",
-   "theaterId": "tasveer",
-   "title": "Tutu",
-   "normTitle": "tutu",
-   "start": "2026-12-21T19:40:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
   },
   {
    "id": "eab9b3e473a9",

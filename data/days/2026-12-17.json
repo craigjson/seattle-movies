@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generatedAt": "2026-12-08T23:42:51.060Z",
+ "generatedAt": "2026-12-10T03:28:14.165Z",
  "screenings": [
   {
    "id": "91d358eee036",
@@ -16,6 +16,18 @@
    "ticketUrl": "https://my.pacificsciencecenter.org/79929/82975",
    "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
    "source": "pacsci"
+  },
+  {
+   "id": "3f7a5577de05",
+   "theaterId": "crest",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-17T14:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/3f45e11d-7356-57d1-9865-68b91b4d97c5",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "77f58cb73687",
@@ -129,6 +141,18 @@
    "ticketUrl": "https://thebeacon.film/calendar/movie/morvern-callar?showtime=UWTSGSLV3PPMV7CL3OROAPN5",
    "sourceUrl": "https://thebeacon.film/calendar",
    "source": "beacon"
+  },
+  {
+   "id": "0559febd8bfc",
+   "theaterId": "crest",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-17T16:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/aa227923-a0ab-513d-b8ff-f5dafbb2e2f2",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "51c7652209d7",
@@ -251,6 +275,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-17",
    "source": "siff",
    "info": "Tony Gilroy · 2026 · 127 min"
+  },
+  {
+   "id": "8b12af7df8ab",
+   "theaterId": "crest",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-17T19:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/890a1c6d-1fb4-57d3-b6d6-df53c66e1bbe",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "4887f146b338",

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generatedAt": "2026-12-08T23:42:51.060Z",
+ "generatedAt": "2026-12-10T03:28:14.165Z",
  "screenings": [
   {
    "id": "78258873c3d3",
@@ -78,18 +78,6 @@
    "source": "pacsci"
   },
   {
-   "id": "498715adfa5b",
-   "theaterId": "amc-oak-tree",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-09T13:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
-   "source": "cinemaclock-amc-oak-tree"
-  },
-  {
    "id": "0f7fb98f0dbd",
    "theaterId": "regal-meridian",
    "title": "Elsinore",
@@ -112,30 +100,6 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
    "source": "cinemaclock-regal-thornton"
-  },
-  {
-   "id": "987a83f5e5b8",
-   "theaterId": "amc-oak-tree",
-   "title": "Hexed",
-   "normTitle": "hexed",
-   "start": "2026-12-09T13:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
-   "source": "cinemaclock-amc-oak-tree"
-  },
-  {
-   "id": "088ef9bb5c3c",
-   "theaterId": "amc-oak-tree",
-   "title": "Wildwood",
-   "normTitle": "wildwood",
-   "start": "2026-12-09T13:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
-   "source": "cinemaclock-amc-oak-tree"
   },
   {
    "id": "1c6d54ffde45",
@@ -184,18 +148,6 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "996deb98d7e5",
-   "theaterId": "amc-oak-tree",
-   "title": "Behemoth!",
-   "normTitle": "behemoth",
-   "start": "2026-12-09T13:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
-   "source": "cinemaclock-amc-oak-tree"
   },
   {
    "id": "33e58643da8e",
@@ -330,18 +282,6 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
-   "id": "968503f606d1",
-   "theaterId": "amc-oak-tree",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-09T14:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
-   "source": "cinemaclock-amc-oak-tree"
-  },
-  {
    "id": "32a319b43d95",
    "theaterId": "pacsci-imax",
    "title": "Deep Sky",
@@ -401,7 +341,7 @@
    "start": "2026-12-09T14:30:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/131f63e4-6fb1-5ece-a3e8-3126b9e9fa6c",
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/154e9a11-6ff9-5c85-96b4-46ccc0f3dce9",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
   },
@@ -469,18 +409,6 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
-   "id": "3c2c8fb65c05",
-   "theaterId": "amc-oak-tree",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-09T15:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
-   "source": "cinemaclock-amc-oak-tree"
-  },
-  {
    "id": "9dd806d3b829",
    "theaterId": "regal-thornton",
    "title": "Spider-Man: Brand New Day",
@@ -519,18 +447,6 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
-   "id": "a49789e883a0",
-   "theaterId": "majestic-bay",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-09T15:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36927?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
-  },
-  {
    "id": "53338c1cb33d",
    "theaterId": "regal-meridian",
    "title": "Paper Tiger",
@@ -553,18 +469,6 @@
    "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
    "source": "cinemaclock-admiral"
-  },
-  {
-   "id": "90f7099bbb96",
-   "theaterId": "majestic-bay",
-   "title": "Wildwood",
-   "normTitle": "wildwood",
-   "start": "2026-12-09T15:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36928?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
   },
   {
    "id": "1d84a89a7423",
@@ -591,19 +495,6 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
-   "id": "ef24a51c6ef5",
-   "theaterId": "siff-uptown",
-   "title": "Paper Tiger",
-   "normTitle": "paper tiger",
-   "start": "2026-12-09T15:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.siff.net/cinema/in-theaters/paper-tiger",
-   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-09",
-   "source": "siff",
-   "info": "James Gray · 2026 · 114 min"
-  },
-  {
    "id": "a75991df8a77",
    "theaterId": "admiral",
    "title": "I Play Rocky",
@@ -626,31 +517,6 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
    "source": "cinemaclock-regal-thornton"
-  },
-  {
-   "id": "982dc133927f",
-   "theaterId": "majestic-bay",
-   "title": "Hexed",
-   "normTitle": "hexed",
-   "start": "2026-12-09T15:45:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36929?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
-  },
-  {
-   "id": "0ac86a7f63c5",
-   "theaterId": "siff-uptown",
-   "title": "Minotaur",
-   "normTitle": "minotaur",
-   "start": "2026-12-09T15:45:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.siff.net/cinema/in-theaters/minotaur",
-   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-09",
-   "source": "siff",
-   "info": "Andrey Zvyagintsev · 2026 · 141 min"
   },
   {
    "id": "dcebd3c6b6b1",
@@ -701,19 +567,6 @@
    "ticketUrl": "https://my.pacificsciencecenter.org/82335/83008",
    "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
    "source": "pacsci"
-  },
-  {
-   "id": "4b13be8bb0fe",
-   "theaterId": "siff-downtown",
-   "title": "Elsinore",
-   "normTitle": "elsinore",
-   "start": "2026-12-09T16:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.siff.net/cinema/in-theaters/elsinore",
-   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-09",
-   "source": "siff",
-   "info": "Simon Stone · 2026 · 111 min"
   },
   {
    "id": "f05c3610264e",
@@ -778,19 +631,6 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
-   "id": "f94acafccc63",
-   "theaterId": "siff-uptown",
-   "title": "Wild Horse Nine",
-   "normTitle": "wild horse nine",
-   "start": "2026-12-09T16:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.siff.net/cinema/in-theaters/wild-horse-nine",
-   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-09",
-   "source": "siff",
-   "info": "Martin McDonagh · 2026 · 118 min"
-  },
-  {
    "id": "4983c6d2f483",
    "theaterId": "amc-pacific-place",
    "title": "Violent Night 2",
@@ -849,18 +689,6 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
    "source": "cinemaclock-amc-oak-tree"
-  },
-  {
-   "id": "0191252e2ec9",
-   "theaterId": "beacon",
-   "title": "Girl with Hyacinths",
-   "normTitle": "girl with hyacinths",
-   "start": "2026-12-09T16:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://thebeacon.film/calendar/movie/girl-with-hyacinths?showtime=VYZZOK6GRQNDB3PVP4VKVXPH",
-   "sourceUrl": "https://thebeacon.film/calendar",
-   "source": "beacon"
   },
   {
    "id": "ee7834628781",
@@ -1171,30 +999,6 @@
    "source": "cinemaclock-admiral"
   },
   {
-   "id": "fa66db0f5853",
-   "theaterId": "majestic-bay",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-09T18:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36926?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
-  },
-  {
-   "id": "b69511c0d31f",
-   "theaterId": "majestic-bay",
-   "title": "You Can See Everything",
-   "normTitle": "you can see everything",
-   "start": "2026-12-09T18:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36925?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
-  },
-  {
    "id": "8b13a0468e0d",
    "theaterId": "nwff",
    "title": "Can't Stop The Music",
@@ -1377,20 +1181,6 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/b2de07cf-f84a-53c5-9fea-c8e22bfe4d71",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
-  },
-  {
-   "id": "4bdffacadece",
-   "theaterId": "majestic-bay",
-   "title": "Dune",
-   "normTitle": "dune",
-   "start": "2026-12-09T19:00:00-08:00",
-   "formats": [],
-   "tags": [
-    "Retro"
-   ],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36682?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
   },
   {
    "id": "8ba0925b9600",
@@ -1774,18 +1564,6 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
-   "id": "095590f9cf11",
-   "theaterId": "amc-pacific-place",
-   "title": "Vrushakarma",
-   "normTitle": "vrushakarma",
-   "start": "2026-12-09T20:45:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
    "id": "e6cc4a6fff01",
    "theaterId": "regal-meridian",
    "title": "Focker-in-Law",
@@ -2070,32 +1848,6 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
-   "id": "ca8901a7713d",
-   "theaterId": "regal-thornton",
-   "title": "Focker-in-Law",
-   "normTitle": "focker in law",
-   "start": "2026-12-09T23:30:00-08:00",
-   "formats": [
-    "RPX"
-   ],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
-   "source": "cinemaclock-regal-thornton"
-  },
-  {
-   "id": "743145827dec",
-   "theaterId": "regal-thornton",
-   "title": "Hexed",
-   "normTitle": "hexed",
-   "start": "2026-12-09T23:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
-   "source": "cinemaclock-regal-thornton"
-  },
-  {
    "id": "7c38cc3a898e",
    "theaterId": "regal-meridian",
    "title": "Spider-Man: Brand New Day",
@@ -2106,18 +1858,6 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "fd8199bb0b79",
-   "theaterId": "regal-thornton",
-   "title": "You Can See Everything",
-   "normTitle": "you can see everything",
-   "start": "2026-12-09T23:40:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
-   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "7201dfcc32ff",

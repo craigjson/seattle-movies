@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generatedAt": "2026-12-08T23:42:51.060Z",
+ "generatedAt": "2026-12-10T03:28:14.165Z",
  "screenings": [
   {
    "id": "2639009ee64d",
@@ -94,6 +94,18 @@
    "source": "pacsci"
   },
   {
+   "id": "f4a6917e15ca",
+   "theaterId": "crest",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-20T13:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/e9a844d5-9029-5a15-8e9d-2525c63d84d2",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
    "id": "4e3829a04dc9",
    "theaterId": "grand-illusion",
    "title": "Love Exposure",
@@ -125,23 +137,23 @@
    "info": "Simon Stone · 2026 · 111 min"
   },
   {
+   "id": "7a5a8972047f",
+   "theaterId": "crest",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-20T13:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/80103b21-7978-589c-a585-326b1c588fe7",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
    "id": "61e584235f43",
    "theaterId": "tasveer",
    "title": "Avengers: Doomsday",
    "normTitle": "avengers doomsday",
    "start": "2026-12-20T13:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
-  },
-  {
-   "id": "437ea458c6d2",
-   "theaterId": "tasveer",
-   "title": "Tutu",
-   "normTitle": "tutu",
-   "start": "2026-12-20T13:40:00-08:00",
    "formats": [],
    "tags": [],
    "ticketUrl": "https://filmcenter.tasveer.org/home",
@@ -255,6 +267,30 @@
    "info": "Tony Gilroy · 2026 · 127 min"
   },
   {
+   "id": "54d36d4d0083",
+   "theaterId": "tasveer",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-20T15:55:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "2f1512d48b07",
+   "theaterId": "crest",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-20T16:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/0e83c679-3b92-5ed7-8e77-5c4f182b491f",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
    "id": "c375b1b76c61",
    "theaterId": "siff-uptown",
    "title": "Elsinore",
@@ -268,16 +304,16 @@
    "info": "Simon Stone · 2026 · 111 min"
   },
   {
-   "id": "9b9848a97ac9",
-   "theaterId": "tasveer",
+   "id": "8cadd597ded7",
+   "theaterId": "crest",
    "title": "Avengers: Doomsday",
    "normTitle": "avengers doomsday",
-   "start": "2026-12-20T16:25:00-08:00",
+   "start": "2026-12-20T16:20:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/a1819d16-5b6f-5b36-baa5-398fbe374e81",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "b04e914c11ef",
@@ -290,18 +326,6 @@
    "ticketUrl": "https://thebeacon.film/calendar/movie/tv-party-the-box-of-delights?showtime=3R6TGXDLCJ6JQL5I6UIN3DIS",
    "sourceUrl": "https://thebeacon.film/calendar",
    "source": "beacon"
-  },
-  {
-   "id": "6928a79dcf45",
-   "theaterId": "tasveer",
-   "title": "Tutu",
-   "normTitle": "tutu",
-   "start": "2026-12-20T16:50:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
   },
   {
    "id": "4bed1c80cda7",
@@ -369,6 +393,30 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-20",
    "source": "siff",
    "info": "Andrey Zvyagintsev · 2026 · 141 min"
+  },
+  {
+   "id": "6eb4bc01368b",
+   "theaterId": "crest",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-20T19:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/cfd68c79-0e82-546e-b850-2c61699eacd3",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "220742ea1ca7",
+   "theaterId": "crest",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-20T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/3a427c38-7737-5ed7-9296-04d07e7b21cc",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "da7362ead298",
