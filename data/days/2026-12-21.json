@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generatedAt": "2026-12-10T03:28:14.165Z",
+ "generatedAt": "2026-12-11T06:03:47.371Z",
  "screenings": [
   {
    "id": "c6d330931169",
@@ -145,6 +145,18 @@
    "info": "Tony Gilroy · 2026 · 127 min"
   },
   {
+   "id": "b106b436e1be",
+   "theaterId": "tasveer",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-21T15:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
    "id": "24da8e068b39",
    "theaterId": "crest",
    "title": "Avengers: Doomsday",
@@ -155,18 +167,6 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/4999f66c-dc0e-5ab0-95dc-47fb56d1c4e5",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
-  },
-  {
-   "id": "2dc848f7a8ce",
-   "theaterId": "tasveer",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
-   "start": "2026-12-21T16:25:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
   },
   {
    "id": "c1a99d25d937",

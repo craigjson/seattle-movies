@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generatedAt": "2026-12-10T03:28:14.165Z",
+ "generatedAt": "2026-12-11T06:03:47.371Z",
  "screenings": [
   {
    "id": "91d358eee036",
@@ -131,6 +131,18 @@
    "source": "crest"
   },
   {
+   "id": "9f3e88d28718",
+   "theaterId": "tasveer",
+   "title": "Ramayana: Rise of a Legend",
+   "normTitle": "ramayana rise of a legend",
+   "start": "2026-12-17T16:25:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
    "id": "7e79ac80faf2",
    "theaterId": "beacon",
    "title": "Morvern Callar",
@@ -143,6 +155,18 @@
    "source": "beacon"
   },
   {
+   "id": "4ed25d5e736f",
+   "theaterId": "tasveer",
+   "title": "Elsinore",
+   "normTitle": "elsinore",
+   "start": "2026-12-17T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
    "id": "0559febd8bfc",
    "theaterId": "crest",
    "title": "Avengers: Doomsday",
@@ -153,6 +177,18 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/aa227923-a0ab-513d-b8ff-f5dafbb2e2f2",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
+  },
+  {
+   "id": "893cc5a92545",
+   "theaterId": "tasveer",
+   "title": "Soul Patrol",
+   "normTitle": "soul patrol",
+   "start": "2026-12-17T16:55:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "51c7652209d7",
@@ -205,6 +241,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-17",
    "source": "siff",
    "info": "Ryusuke Hamaguchi · 2026 · 196 min"
+  },
+  {
+   "id": "eb21d38978b2",
+   "theaterId": "tasveer",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-17T19:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "b016a5260720",
@@ -287,6 +335,18 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/890a1c6d-1fb4-57d3-b6d6-df53c66e1bbe",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
+  },
+  {
+   "id": "20a0e57c5935",
+   "theaterId": "tasveer",
+   "title": "Elsinore",
+   "normTitle": "elsinore",
+   "start": "2026-12-17T19:55:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "4887f146b338",

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generatedAt": "2026-12-10T03:28:14.165Z",
+ "generatedAt": "2026-12-11T06:03:47.371Z",
  "screenings": [
   {
    "id": "c9463f627a62",
@@ -433,6 +433,20 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "71f6d827c820",
+   "theaterId": "admiral",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "normTitle": "hunger games sunrise on the reaping",
+   "start": "2026-12-11T15:10:00-08:00",
+   "formats": [
+    "3D"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
    "id": "9929a3169a07",
    "theaterId": "regal-meridian",
    "title": "Spider-Man: Brand New Day",
@@ -541,6 +555,18 @@
    "source": "majestic-bay"
   },
   {
+   "id": "72806ecae0bb",
+   "theaterId": "admiral",
+   "title": "Behemoth!",
+   "normTitle": "behemoth",
+   "start": "2026-12-11T15:35:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
    "id": "888209478e2a",
    "theaterId": "amc-pacific-place",
    "title": "Focker-in-Law",
@@ -575,6 +601,18 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
    "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "5f34c4568105",
+   "theaterId": "admiral",
+   "title": "Wild Horse Nine",
+   "normTitle": "wild horse nine",
+   "start": "2026-12-11T15:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
   },
   {
    "id": "981833e9a408",
@@ -623,6 +661,18 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "7ed13eacf8c3",
+   "theaterId": "admiral",
+   "title": "Zero A.D.: The Birth of Christ",
+   "normTitle": "zero a d the birth of christ",
+   "start": "2026-12-11T16:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
   },
   {
    "id": "1a099a3cec1d",
@@ -1106,6 +1156,30 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
+   "id": "c9081a84b9ee",
+   "theaterId": "admiral",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "normTitle": "hunger games sunrise on the reaping",
+   "start": "2026-12-11T18:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
+   "id": "595267f99847",
+   "theaterId": "admiral",
+   "title": "Wild Horse Nine",
+   "normTitle": "wild horse nine",
+   "start": "2026-12-11T18:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
    "id": "2d026e0aafdd",
    "theaterId": "amc-pacific-place",
    "title": "Focker-in-Law",
@@ -1154,6 +1228,18 @@
    "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/ramayana-rise-of-a-legend-2026-india-english/4466054/",
    "sourceUrl": "https://filmcenter.tasveer.org/movie/ramayana-rise-of-a-legend-2026-india-english/",
    "source": "tasveer"
+  },
+  {
+   "id": "df9b4813808b",
+   "theaterId": "admiral",
+   "title": "Behemoth!",
+   "normTitle": "behemoth",
+   "start": "2026-12-11T18:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
   },
   {
    "id": "1afc181a46d4",
@@ -1216,6 +1302,18 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
+   "id": "2394ab60e250",
+   "theaterId": "admiral",
+   "title": "Zero A.D.: The Birth of Christ",
+   "normTitle": "zero a d the birth of christ",
+   "start": "2026-12-11T18:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
    "id": "fde3f38a9041",
    "theaterId": "regal-meridian",
    "title": "Wild Horse Nine",
@@ -1261,9 +1359,10 @@
    "tags": [
     "Seattle Against War"
    ],
-   "ticketUrl": "https://thebeacon.film/calendar/movie/seattle-against-war-presents-walker?showtime=SOTTJMATYOFHZTUWUILH57RV",
+   "ticketUrl": "https://thebeacon.film/calendar/movie/seattle-against-war-presents-walker",
    "sourceUrl": "https://thebeacon.film/calendar",
-   "source": "beacon"
+   "source": "beacon",
+   "note": "Sold out"
   },
   {
    "id": "bc8a94e9f4ff",
@@ -1686,6 +1785,18 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "bd5fb7cab126",
+   "theaterId": "admiral",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "normTitle": "hunger games sunrise on the reaping",
+   "start": "2026-12-11T21:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
    "id": "85257a37f8ef",
    "theaterId": "amc-pacific-place",
    "title": "Josephine",
@@ -1722,6 +1833,18 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "f7b048ca893c",
+   "theaterId": "admiral",
+   "title": "Behemoth!",
+   "normTitle": "behemoth",
+   "start": "2026-12-11T21:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
    "id": "84904592b16a",
    "theaterId": "regal-meridian",
    "title": "The Hunger Games: Sunrise on the Reaping",
@@ -1744,6 +1867,18 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
    "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "26071b062d56",
+   "theaterId": "admiral",
+   "title": "Zero A.D.: The Birth of Christ",
+   "normTitle": "zero a d the birth of christ",
+   "start": "2026-12-11T21:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
   },
   {
    "id": "fb97401478ad",
@@ -1792,6 +1927,18 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "fcfdfaa9a6f8",
+   "theaterId": "admiral",
+   "title": "Wild Horse Nine",
+   "normTitle": "wild horse nine",
+   "start": "2026-12-11T21:55:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
   },
   {
    "id": "93fd3b32f75c",
