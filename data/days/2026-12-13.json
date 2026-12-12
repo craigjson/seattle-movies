@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "generatedAt": "2026-12-11T06:03:47.371Z",
+ "generatedAt": "2026-12-12T06:01:28.183Z",
  "screenings": [
   {
    "id": "1c0c6272e4d4",
@@ -412,9 +412,9 @@
    "start": "2026-12-13T13:35:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/elsinore/4466066/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/elsinore/",
+   "source": "tasveer"
   },
   {
    "id": "1a5a60e7e376",
@@ -461,9 +461,9 @@
    "start": "2026-12-13T13:45:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/soul-patrol-2026-us-english/4494177/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/soul-patrol-2026-us-english/",
+   "source": "tasveer"
   },
   {
    "id": "4f9a347baa84",
@@ -756,9 +756,9 @@
    "start": "2026-12-13T15:00:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/ramayana-rise-of-a-legend-2026-india-english/4466064/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/ramayana-rise-of-a-legend-2026-india-english/",
+   "source": "tasveer"
   },
   {
    "id": "a094086fd3c9",
@@ -1073,6 +1073,18 @@
    "info": "Jordan Firstman · 2026 · 122 min"
   },
   {
+   "id": "f54370fbc1d6",
+   "theaterId": "tasveer",
+   "title": "Club Kid",
+   "normTitle": "club kid",
+   "start": "2026-12-13T16:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/club-kid-2026-usa-english/4466067/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/",
+   "source": "tasveer"
+  },
+  {
    "id": "169f2ac2102d",
    "theaterId": "amc-pacific-place",
    "title": "Josephine",
@@ -1092,9 +1104,9 @@
    "start": "2026-12-13T16:10:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/elsinore/4466065/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/elsinore/",
+   "source": "tasveer"
   },
   {
    "id": "54b40f40a227",
