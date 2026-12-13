@@ -1,32 +1,7 @@
 {
  "date": "2026-12-12",
- "generatedAt": "2026-12-12T06:01:28.183Z",
+ "generatedAt": "2026-12-13T04:48:05.911Z",
  "screenings": [
-  {
-   "id": "c2fc1f1726b8",
-   "theaterId": "siff-downtown",
-   "title": "The Godfather",
-   "normTitle": "godfather",
-   "start": "2026-12-12T11:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather",
-   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-12",
-   "source": "siff",
-   "info": "Francis Ford Coppola · 1972 · 175 min"
-  },
-  {
-   "id": "e73d2d635b82",
-   "theaterId": "regal-meridian",
-   "title": "You Can See Everything",
-   "normTitle": "you can see everything",
-   "start": "2026-12-12T12:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
   {
    "id": "4da12e735423",
    "theaterId": "siff-film-center",
@@ -57,150 +32,6 @@
    "source": "cinemaclock-admiral"
   },
   {
-   "id": "9c761e919247",
-   "theaterId": "regal-meridian",
-   "title": "George Michael: The Faith Tour",
-   "normTitle": "george michael the faith tour",
-   "start": "2026-12-12T12:10:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "90c3e79bd096",
-   "theaterId": "majestic-bay",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-12T12:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36961?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
-  },
-  {
-   "id": "42b07aefaaa6",
-   "theaterId": "regal-thornton",
-   "title": "Violent Night 2",
-   "normTitle": "violent night 2",
-   "start": "2026-12-12T12:20:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
-   "source": "cinemaclock-regal-thornton"
-  },
-  {
-   "id": "61741ee69404",
-   "theaterId": "regal-meridian",
-   "title": "Elsinore",
-   "normTitle": "elsinore",
-   "start": "2026-12-12T12:25:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "2ab2ba9c064b",
-   "theaterId": "amc-oak-tree",
-   "title": "Elsinore",
-   "normTitle": "elsinore",
-   "start": "2026-12-12T12:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
-   "source": "cinemaclock-amc-oak-tree"
-  },
-  {
-   "id": "dbe6aa0da0b0",
-   "theaterId": "amc-oak-tree",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-12T12:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
-   "source": "cinemaclock-amc-oak-tree"
-  },
-  {
-   "id": "5441f047cd23",
-   "theaterId": "majestic-bay",
-   "title": "Wildwood",
-   "normTitle": "wildwood",
-   "start": "2026-12-12T12:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36967?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
-  },
-  {
-   "id": "388a220b4d28",
-   "theaterId": "regal-meridian",
-   "title": "Godzilla Minus Zero",
-   "normTitle": "godzilla minus zero",
-   "start": "2026-12-12T12:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "b4c49a25181a",
-   "theaterId": "amc-oak-tree",
-   "title": "Behemoth!",
-   "normTitle": "behemoth",
-   "start": "2026-12-12T12:45:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
-   "source": "cinemaclock-amc-oak-tree"
-  },
-  {
-   "id": "f165d61e2fec",
-   "theaterId": "amc-pacific-place",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-12T12:45:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
-   "id": "a04603ea75d1",
-   "theaterId": "amc-pacific-place",
-   "title": "Violent Night 2",
-   "normTitle": "violent night 2",
-   "start": "2026-12-12T12:45:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
-   "id": "90ad856fffde",
-   "theaterId": "majestic-bay",
-   "title": "I Play Rocky",
-   "normTitle": "i play rocky",
-   "start": "2026-12-12T12:45:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36964?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
-  },
-  {
    "id": "b494f5f1000c",
    "theaterId": "pacsci-imax",
    "title": "Blue Whales: Return of the Giants",
@@ -216,93 +47,6 @@
    "source": "pacsci"
   },
   {
-   "id": "cba1aeb42ecd",
-   "theaterId": "regal-meridian",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-12T12:45:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "3134aeb25971",
-   "theaterId": "regal-thornton",
-   "title": "Hexed",
-   "normTitle": "hexed",
-   "start": "2026-12-12T12:45:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
-   "source": "cinemaclock-regal-thornton"
-  },
-  {
-   "id": "e3bd039f2994",
-   "theaterId": "admiral",
-   "title": "The Metropolitan Opera: The Magic Flute",
-   "normTitle": "metropolitan opera the magic flute",
-   "start": "2026-12-12T12:50:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
-   "source": "cinemaclock-admiral"
-  },
-  {
-   "id": "32a2f7440278",
-   "theaterId": "amc-pacific-place",
-   "title": "Hexed",
-   "normTitle": "hexed",
-   "start": "2026-12-12T12:55:00-08:00",
-   "formats": [
-    "subtitled"
-   ],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
-   "id": "511f4e942311",
-   "theaterId": "amc-oak-tree",
-   "title": "Opera: The Magic Flute",
-   "normTitle": "opera the magic flute",
-   "start": "2026-12-12T13:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
-   "source": "cinemaclock-amc-oak-tree"
-  },
-  {
-   "id": "d0de56a3bef8",
-   "theaterId": "amc-pacific-place",
-   "title": "Behemoth!",
-   "normTitle": "behemoth",
-   "start": "2026-12-12T13:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
-   "id": "0df977834e51",
-   "theaterId": "siff-uptown",
-   "title": "Behemoth!",
-   "normTitle": "behemoth",
-   "start": "2026-12-12T13:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.siff.net/cinema/in-theaters/behemoth",
-   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-12",
-   "source": "siff",
-   "info": "Tony Gilroy · 2026 · 127 min"
-  },
-  {
    "id": "9fb0cbb8a34e",
    "theaterId": "admiral",
    "title": "Wild Horse Nine",
@@ -313,42 +57,6 @@
    "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
    "source": "cinemaclock-admiral"
-  },
-  {
-   "id": "9d66fb6805a8",
-   "theaterId": "amc-pacific-place",
-   "title": "Zero A.D.: The Birth of Christ",
-   "normTitle": "zero a d the birth of christ",
-   "start": "2026-12-12T13:10:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
-   "id": "f015f706afd7",
-   "theaterId": "amc-oak-tree",
-   "title": "Zero A.D.: The Birth of Christ",
-   "normTitle": "zero a d the birth of christ",
-   "start": "2026-12-12T13:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
-   "source": "cinemaclock-amc-oak-tree"
-  },
-  {
-   "id": "fc3fe1236b34",
-   "theaterId": "amc-pacific-place",
-   "title": "Focker-in-Law",
-   "normTitle": "focker in law",
-   "start": "2026-12-12T13:20:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "ba48b017a1ba",
@@ -366,18 +74,6 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
-   "id": "0deccf39c3b7",
-   "theaterId": "amc-pacific-place",
-   "title": "Josephine",
-   "normTitle": "josephine",
-   "start": "2026-12-12T13:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
    "id": "3eaf67857260",
    "theaterId": "crest",
    "title": "Focker In-Law",
@@ -390,19 +86,6 @@
    "source": "crest"
   },
   {
-   "id": "ac9866eafdda",
-   "theaterId": "siff-uptown",
-   "title": "Elsinore",
-   "normTitle": "elsinore",
-   "start": "2026-12-12T13:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.siff.net/cinema/in-theaters/elsinore",
-   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-12",
-   "source": "siff",
-   "info": "Simon Stone · 2026 · 111 min"
-  },
-  {
    "id": "4e1a52e1b527",
    "theaterId": "regal-thornton",
    "title": "The Hunger Games: Sunrise on the Reaping",
@@ -413,30 +96,6 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
    "source": "cinemaclock-regal-thornton"
-  },
-  {
-   "id": "bbe4fc697faf",
-   "theaterId": "amc-oak-tree",
-   "title": "Focker-in-Law",
-   "normTitle": "focker in law",
-   "start": "2026-12-12T13:45:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
-   "source": "cinemaclock-amc-oak-tree"
-  },
-  {
-   "id": "c67d4501693f",
-   "theaterId": "amc-pacific-place",
-   "title": "Wildwood",
-   "normTitle": "wildwood",
-   "start": "2026-12-12T13:45:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "cb02fd8e9a68",
@@ -475,18 +134,6 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
-   "id": "18247e202625",
-   "theaterId": "amc-pacific-place",
-   "title": "George Michael: The Faith Tour",
-   "normTitle": "george michael the faith tour",
-   "start": "2026-12-12T14:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
    "id": "e3e645fe8f36",
    "theaterId": "crest",
    "title": "Wild Horse Nine",
@@ -509,21 +156,6 @@
    "ticketUrl": "https://nwfilmforum.org/films/xanadu/",
    "sourceUrl": "https://nwfilmforum.org/calendar/?start=2026-12-13",
    "source": "nwff"
-  },
-  {
-   "id": "5c472bd93aff",
-   "theaterId": "siff-uptown",
-   "title": "The Muppet Christmas Carol",
-   "normTitle": "muppet christmas carol",
-   "start": "2026-12-12T14:00:00-08:00",
-   "formats": [],
-   "tags": [
-    "Holiday Favorites"
-   ],
-   "ticketUrl": "https://www.siff.net/programs-and-events/holiday-favorites/the-muppet-christmas-carol",
-   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-12",
-   "source": "siff",
-   "info": "Brian Henson · 1992 · 85 min"
   },
   {
    "id": "55c980f36c7b",
@@ -574,18 +206,6 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "4496a086db35",
-   "theaterId": "amc-pacific-place",
-   "title": "Project Hail Mary",
-   "normTitle": "project hail mary",
-   "start": "2026-12-12T14:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "2738c7747cc0",
@@ -660,19 +280,6 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "bdb254ca95cf",
-   "theaterId": "siff-downtown",
-   "title": "The Godfather Part II",
-   "normTitle": "godfather part ii",
-   "start": "2026-12-12T15:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather-part-ii",
-   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-12",
-   "source": "siff",
-   "info": "Francis Ford Coppola · 1974 · 200 min"
   },
   {
    "id": "7b64cb75510e",
@@ -759,32 +366,6 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
-   "id": "26017325260b",
-   "theaterId": "amc-pacific-place",
-   "title": "Behemoth!",
-   "normTitle": "behemoth",
-   "start": "2026-12-12T15:30:00-08:00",
-   "formats": [
-    "subtitled"
-   ],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
-   "id": "7459f1138ba0",
-   "theaterId": "majestic-bay",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-12T15:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36962?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
-  },
-  {
    "id": "9f7173cc37a3",
    "theaterId": "regal-meridian",
    "title": "Elsinore",
@@ -795,20 +376,6 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "03e4332b489f",
-   "theaterId": "amc-pacific-place",
-   "title": "Focker-in-Law",
-   "normTitle": "focker in law",
-   "start": "2026-12-12T15:35:00-08:00",
-   "formats": [
-    "subtitled"
-   ],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "05bf04562577",
@@ -845,18 +412,6 @@
    "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
    "source": "cinemaclock-admiral"
-  },
-  {
-   "id": "b32941691310",
-   "theaterId": "majestic-bay",
-   "title": "Wildwood",
-   "normTitle": "wildwood",
-   "start": "2026-12-12T15:45:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36968?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
   },
   {
    "id": "209ece305ecb",
@@ -907,18 +462,6 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
-   "id": "06dcf42045de",
-   "theaterId": "amc-pacific-place",
-   "title": "Zero A.D.: The Birth of Christ",
-   "normTitle": "zero a d the birth of christ",
-   "start": "2026-12-12T16:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
    "id": "905569166058",
    "theaterId": "crest",
    "title": "La Bola Negra",
@@ -931,18 +474,6 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/5feecd53-a890-551a-8d7a-493711c66594",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
-  },
-  {
-   "id": "dc89e1a045e6",
-   "theaterId": "majestic-bay",
-   "title": "I Play Rocky",
-   "normTitle": "i play rocky",
-   "start": "2026-12-12T16:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36965?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
   },
   {
    "id": "18a577e9cb03",
@@ -986,43 +517,6 @@
    "info": "Haruki Kadokawa · 1993 · 106 min"
   },
   {
-   "id": "bc4b2a9a168b",
-   "theaterId": "siff-uptown",
-   "title": "Elsinore",
-   "normTitle": "elsinore",
-   "start": "2026-12-12T16:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.siff.net/cinema/in-theaters/elsinore",
-   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-12",
-   "source": "siff",
-   "info": "Simon Stone · 2026 · 111 min"
-  },
-  {
-   "id": "3ed8dfdf4dec",
-   "theaterId": "amc-pacific-place",
-   "title": "Elsinore",
-   "normTitle": "elsinore",
-   "start": "2026-12-12T16:05:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
-   "id": "f904510ce32b",
-   "theaterId": "amc-pacific-place",
-   "title": "Violent Night 2",
-   "normTitle": "violent night 2",
-   "start": "2026-12-12T16:10:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
    "id": "d372681c20aa",
    "theaterId": "amc-oak-tree",
    "title": "Behemoth!",
@@ -1047,43 +541,6 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
    "source": "cinemaclock-amc-oak-tree"
-  },
-  {
-   "id": "a24e196a8405",
-   "theaterId": "amc-pacific-place",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-12T16:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
-   "id": "24d920a7f0ae",
-   "theaterId": "siff-uptown",
-   "title": "Minotaur",
-   "normTitle": "minotaur",
-   "start": "2026-12-12T16:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.siff.net/cinema/in-theaters/minotaur",
-   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-12",
-   "source": "siff",
-   "info": "Andrey Zvyagintsev · 2026 · 141 min"
-  },
-  {
-   "id": "507e410080d9",
-   "theaterId": "amc-pacific-place",
-   "title": "Josephine",
-   "normTitle": "josephine",
-   "start": "2026-12-12T16:20:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "d444aa605c7c",
@@ -1136,19 +593,6 @@
    "source": "nwff"
   },
   {
-   "id": "e47e7a137a0e",
-   "theaterId": "siff-uptown",
-   "title": "Behemoth!",
-   "normTitle": "behemoth",
-   "start": "2026-12-12T16:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.siff.net/cinema/in-theaters/behemoth",
-   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-12",
-   "source": "siff",
-   "info": "Tony Gilroy · 2026 · 127 min"
-  },
-  {
    "id": "5c9da4efd49e",
    "theaterId": "crest",
    "title": "Focker In-Law",
@@ -1195,30 +639,6 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/b03b325f-875e-5c9c-af77-4d4da346e541",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
-  },
-  {
-   "id": "e5018df8f60f",
-   "theaterId": "amc-pacific-place",
-   "title": "Hexed",
-   "normTitle": "hexed",
-   "start": "2026-12-12T16:55:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
-   "id": "cf1d6ebde27a",
-   "theaterId": "amc-pacific-place",
-   "title": "Wildwood",
-   "normTitle": "wildwood",
-   "start": "2026-12-12T17:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "8027bd8f5f2a",
@@ -1501,18 +921,6 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
-   "id": "f8714e973702",
-   "theaterId": "majestic-bay",
-   "title": "You Can See Everything",
-   "normTitle": "you can see everything",
-   "start": "2026-12-12T18:45:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36969?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
-  },
-  {
    "id": "d4d99fef4e50",
    "theaterId": "regal-meridian",
    "title": "Wild Horse Nine",
@@ -1585,18 +993,6 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
-   "id": "5e2852c7d909",
-   "theaterId": "beacon",
-   "title": "Goodbye, 20th Century!",
-   "normTitle": "goodbye 20th century",
-   "start": "2026-12-12T19:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://thebeacon.film/calendar/movie/goodbye-20th-century?showtime=YAJLRGV6NNZS2XLIIKRUC5DX",
-   "sourceUrl": "https://thebeacon.film/calendar",
-   "source": "beacon"
-  },
-  {
    "id": "ccff4d03aad6",
    "theaterId": "crest",
    "title": "La Bola Negra",
@@ -1609,18 +1005,6 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/2d16c659-e344-53df-bba8-9bc9a845aa07",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
-  },
-  {
-   "id": "f5f49924b822",
-   "theaterId": "majestic-bay",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-12T19:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36963?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
   },
   {
    "id": "d4cafa2c0a97",
@@ -1718,18 +1102,6 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
-  },
-  {
-   "id": "8fc8b7700b80",
-   "theaterId": "majestic-bay",
-   "title": "I Play Rocky",
-   "normTitle": "i play rocky",
-   "start": "2026-12-12T19:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36966?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
   },
   {
    "id": "20e82554df30",
@@ -2381,20 +1753,6 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
-   "id": "07fd3d1e6c5d",
-   "theaterId": "regal-thornton",
-   "title": "The Odyssey",
-   "normTitle": "odyssey",
-   "start": "2026-12-12T22:30:00-08:00",
-   "formats": [
-    "RPX"
-   ],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
-   "source": "cinemaclock-regal-thornton"
-  },
-  {
    "id": "0a575fd413e5",
    "theaterId": "amc-oak-tree",
    "title": "Behemoth!",
@@ -2419,176 +1777,6 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
    "source": "cinemaclock-amc-oak-tree"
-  },
-  {
-   "id": "002fbaaaae15",
-   "theaterId": "regal-meridian",
-   "title": "How the Grinch Stole Christmas",
-   "normTitle": "how the grinch stole christmas",
-   "start": "2026-12-12T22:45:00-08:00",
-   "formats": [
-    "4DX"
-   ],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "c1adb98b4488",
-   "theaterId": "regal-thornton",
-   "title": "Focker-in-Law",
-   "normTitle": "focker in law",
-   "start": "2026-12-12T22:45:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
-   "source": "cinemaclock-regal-thornton"
-  },
-  {
-   "id": "5e6d077cbc62",
-   "theaterId": "regal-thornton",
-   "title": "Zero A.D.: The Birth of Christ",
-   "normTitle": "zero a d the birth of christ",
-   "start": "2026-12-12T22:45:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
-   "source": "cinemaclock-regal-thornton"
-  },
-  {
-   "id": "fdabea3e6ce0",
-   "theaterId": "regal-meridian",
-   "title": "Focker-in-Law",
-   "normTitle": "focker in law",
-   "start": "2026-12-12T23:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "28c81cfaf7ac",
-   "theaterId": "regal-meridian",
-   "title": "How the Grinch Stole Christmas",
-   "normTitle": "how the grinch stole christmas",
-   "start": "2026-12-12T23:10:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "e7fee9d536cd",
-   "theaterId": "regal-meridian",
-   "title": "Hexed",
-   "normTitle": "hexed",
-   "start": "2026-12-12T23:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "4f3141df73f1",
-   "theaterId": "regal-thornton",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-12T23:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
-   "source": "cinemaclock-regal-thornton"
-  },
-  {
-   "id": "ebe12bde905a",
-   "theaterId": "regal-meridian",
-   "title": "Violent Night 2",
-   "normTitle": "violent night 2",
-   "start": "2026-12-12T23:20:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "ef919dca55e0",
-   "theaterId": "regal-meridian",
-   "title": "Zero A.D.: The Birth of Christ",
-   "normTitle": "zero a d the birth of christ",
-   "start": "2026-12-12T23:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "261ba4272085",
-   "theaterId": "regal-thornton",
-   "title": "You Can See Everything",
-   "normTitle": "you can see everything",
-   "start": "2026-12-12T23:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
-   "source": "cinemaclock-regal-thornton"
-  },
-  {
-   "id": "466e5a4596ae",
-   "theaterId": "regal-meridian",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-12T23:35:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "1507d865086a",
-   "theaterId": "regal-meridian",
-   "title": "Project Hail Mary",
-   "normTitle": "project hail mary",
-   "start": "2026-12-12T23:40:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "23de2cd31b04",
-   "theaterId": "regal-meridian",
-   "title": "Wild Horse Nine",
-   "normTitle": "wild horse nine",
-   "start": "2026-12-12T23:50:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "9fe8f0ecbc81",
-   "theaterId": "regal-meridian",
-   "title": "Behemoth!",
-   "normTitle": "behemoth",
-   "start": "2026-12-12T23:55:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
   }
  ]
 }

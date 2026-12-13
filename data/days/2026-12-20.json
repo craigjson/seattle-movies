@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generatedAt": "2026-12-12T06:01:28.183Z",
+ "generatedAt": "2026-12-13T04:48:05.911Z",
  "screenings": [
   {
    "id": "2639009ee64d",
@@ -91,7 +91,8 @@
    "tags": [],
    "ticketUrl": "https://my.pacificsciencecenter.org/80814/80821",
    "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
-   "source": "pacsci"
+   "source": "pacsci",
+   "note": "Sold out"
   },
   {
    "id": "f4a6917e15ca",
@@ -135,6 +136,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-20",
    "source": "siff",
    "info": "Simon Stone · 2026 · 111 min"
+  },
+  {
+   "id": "aae000c319cc",
+   "theaterId": "tasveer",
+   "title": "Minotaur",
+   "normTitle": "minotaur",
+   "start": "2026-12-20T13:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "7a5a8972047f",
@@ -238,7 +251,8 @@
    "tags": [],
    "ticketUrl": "https://my.pacificsciencecenter.org/80814/80823",
    "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
-   "source": "pacsci"
+   "source": "pacsci",
+   "note": "Sold out"
   },
   {
    "id": "121a418a6282",
@@ -302,6 +316,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-20",
    "source": "siff",
    "info": "Simon Stone · 2026 · 111 min"
+  },
+  {
+   "id": "7a4c7bc7eb64",
+   "theaterId": "tasveer",
+   "title": "Minotaur",
+   "normTitle": "minotaur",
+   "start": "2026-12-20T16:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "8cadd597ded7",

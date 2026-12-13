@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "generatedAt": "2026-12-12T06:01:28.183Z",
+ "generatedAt": "2026-12-13T04:48:05.911Z",
  "screenings": [
   {
    "id": "d94a44cac774",
@@ -359,6 +359,18 @@
    "title": "Avengers: Doomsday",
    "normTitle": "avengers doomsday",
    "start": "2026-12-19T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "63f79d984491",
+   "theaterId": "tasveer",
+   "title": "Minotaur",
+   "normTitle": "minotaur",
+   "start": "2026-12-19T19:15:00-08:00",
    "formats": [],
    "tags": [],
    "ticketUrl": "https://filmcenter.tasveer.org/home",

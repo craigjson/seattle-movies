@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "generatedAt": "2026-12-12T06:01:28.183Z",
+ "generatedAt": "2026-12-13T04:48:05.911Z",
  "screenings": [
   {
    "id": "29b57cc7d0de",
@@ -915,9 +915,9 @@
    "start": "2026-12-14T17:05:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/elsinore/4466069/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/elsinore/",
+   "source": "tasveer"
   },
   {
    "id": "4fe64189c2b4",
@@ -954,6 +954,18 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "547ebcc8a9ac",
+   "theaterId": "tasveer",
+   "title": "Club Kid",
+   "normTitle": "club kid",
+   "start": "2026-12-14T17:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/club-kid-2026-usa-english/4466073/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/",
+   "source": "tasveer"
   },
   {
    "id": "37bd66ca6927",
@@ -1221,9 +1233,9 @@
    "start": "2026-12-14T18:50:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/ramayana-rise-of-a-legend-2026-india-english/4466071/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/ramayana-rise-of-a-legend-2026-india-english/",
+   "source": "tasveer"
   },
   {
    "id": "5d6ee20bca8c",
@@ -1546,9 +1558,9 @@
    "start": "2026-12-14T19:45:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/elsinore/4466070/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/elsinore/",
+   "source": "tasveer"
   },
   {
    "id": "1558db500bd0",
@@ -1610,9 +1622,9 @@
    "start": "2026-12-14T20:00:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/soul-patrol-2026-us-english/4494178/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/soul-patrol-2026-us-english/",
+   "source": "tasveer"
   },
   {
    "id": "00134a39ed54",

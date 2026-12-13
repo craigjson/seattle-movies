@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generatedAt": "2026-12-12T06:01:28.183Z",
+ "generatedAt": "2026-12-13T04:48:05.911Z",
  "screenings": [
   {
    "id": "6002e91ecb58",
@@ -145,6 +145,18 @@
    "info": "Tony Gilroy · 2026 · 127 min"
   },
   {
+   "id": "e150dc85c8e0",
+   "theaterId": "tasveer",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-23T16:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
    "id": "b674f3339637",
    "theaterId": "crest",
    "title": "Avengers: Doomsday",
@@ -155,18 +167,6 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/73207702-83df-59bc-8ab1-3457b2f354b8",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
-  },
-  {
-   "id": "9fd477ae8bde",
-   "theaterId": "tasveer",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
-   "start": "2026-12-23T16:25:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
   },
   {
    "id": "4e7e336d624a",
@@ -192,6 +192,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-23",
    "source": "siff",
    "info": "Simon Stone · 2026 · 111 min"
+  },
+  {
+   "id": "d6c70f0cfaeb",
+   "theaterId": "tasveer",
+   "title": "Minotaur",
+   "normTitle": "minotaur",
+   "start": "2026-12-23T16:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "6947f6852e7c",
@@ -231,11 +243,11 @@
    "info": "Ryusuke Hamaguchi · 2026 · 196 min"
   },
   {
-   "id": "b22b1409c7aa",
+   "id": "b409063c4b4b",
    "theaterId": "tasveer",
    "title": "Avengers: Doomsday",
    "normTitle": "avengers doomsday",
-   "start": "2026-12-23T19:00:00-08:00",
+   "start": "2026-12-23T19:15:00-08:00",
    "formats": [],
    "tags": [],
    "ticketUrl": "https://filmcenter.tasveer.org/home",
