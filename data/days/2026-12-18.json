@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generatedAt": "2026-12-13T04:48:05.911Z",
+ "generatedAt": "2026-12-14T03:55:52.074Z",
  "screenings": [
   {
    "id": "7f6afd48b6c0",
@@ -567,8 +567,7 @@
    "tags": [],
    "ticketUrl": "https://my.pacificsciencecenter.org/80814/80818",
    "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
-   "source": "pacsci",
-   "note": "Sold out"
+   "source": "pacsci"
   },
   {
    "id": "1badc192cb9c",

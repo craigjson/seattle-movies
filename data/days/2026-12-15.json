@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generatedAt": "2026-12-13T04:48:05.911Z",
+ "generatedAt": "2026-12-14T03:55:52.074Z",
  "screenings": [
   {
    "id": "3dcedae1738d",
@@ -995,9 +995,9 @@
    "start": "2026-12-15T17:05:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/elsinore/4466075/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/elsinore/",
+   "source": "tasveer"
   },
   {
    "id": "3f279b044864",
@@ -1031,9 +1031,9 @@
    "start": "2026-12-15T17:15:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/soul-patrol-2026-us-english/4494179/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/soul-patrol-2026-us-english/",
+   "source": "tasveer"
   },
   {
    "id": "d3e5b868e4ff",
@@ -1301,9 +1301,9 @@
    "start": "2026-12-15T18:50:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/ramayana-rise-of-a-legend-2026-india-english/4466074/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/ramayana-rise-of-a-legend-2026-india-english/",
+   "source": "tasveer"
   },
   {
    "id": "aea633b55cb5",
@@ -1448,18 +1448,6 @@
    "source": "crest"
   },
   {
-   "id": "e3ecd2e9628e",
-   "theaterId": "regal-meridian",
-   "title": "André Rieu's 2026 Christmas Concert: Let It Snow",
-   "normTitle": "andre rieus 2026 christmas concert let it snow",
-   "start": "2026-12-15T19:10:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
    "id": "bc95d0de181d",
    "theaterId": "amc-oak-tree",
    "title": "The Hunger Games: Sunrise on the Reaping",
@@ -1595,6 +1583,18 @@
    "info": "Tony Gilroy · 2026 · 127 min"
   },
   {
+   "id": "86e6ecb3089f",
+   "theaterId": "tasveer",
+   "title": "Club Kid",
+   "normTitle": "club kid",
+   "start": "2026-12-15T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/club-kid-2026-usa-english/4466078/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/",
+   "source": "tasveer"
+  },
+  {
    "id": "1a00fccbbfc2",
    "theaterId": "amc-oak-tree",
    "title": "Elsinore",
@@ -1628,9 +1628,9 @@
    "start": "2026-12-15T19:45:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/elsinore/4466076/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/elsinore/",
+   "source": "tasveer"
   },
   {
    "id": "f9f93660bc3f",
