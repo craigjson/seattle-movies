@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generatedAt": "2026-12-14T03:55:52.074Z",
+ "generatedAt": "2026-12-15T10:14:07.715Z",
  "screenings": [
   {
    "id": "d61910690fd7",
@@ -687,6 +687,20 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "8cf407710db4",
+   "theaterId": "pacsci-imax",
+   "title": "Project Hail Mary",
+   "normTitle": "project hail mary",
+   "start": "2026-12-16T15:45:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/82838/83099",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
    "id": "9f4511abe069",
    "theaterId": "regal-meridian",
    "title": "The Hunger Games: Sunrise on the Reaping",
@@ -976,9 +990,9 @@
    "start": "2026-12-16T17:00:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/elsinore/4466081/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/elsinore/",
+   "source": "tasveer"
   },
   {
    "id": "cb937523d175",
@@ -1015,6 +1029,18 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
    "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "70d68118989e",
+   "theaterId": "tasveer",
+   "title": "Club Kid",
+   "normTitle": "club kid",
+   "start": "2026-12-16T17:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/club-kid-2026-usa-english/4466082/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/",
+   "source": "tasveer"
   },
   {
    "id": "a3abdc846626",
@@ -1294,9 +1320,9 @@
    "start": "2026-12-16T18:50:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/ramayana-rise-of-a-legend-2026-india-english/4466080/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/ramayana-rise-of-a-legend-2026-india-english/",
+   "source": "tasveer"
   },
   {
    "id": "6790b78c9479",
@@ -1478,6 +1504,20 @@
    "source": "crest"
   },
   {
+   "id": "9a978476fee6",
+   "theaterId": "pacsci-imax",
+   "title": "Dune: Part 3 Insider Screening",
+   "normTitle": "dune part 3 insider screening",
+   "start": "2026-12-16T19:30:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/80814/83101",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
    "id": "7f90a42b81eb",
    "theaterId": "regal-meridian",
    "title": "The Hunger Games: Sunrise on the Reaping",
@@ -1519,14 +1559,14 @@
   {
    "id": "ab9762d5f396",
    "theaterId": "tasveer",
-   "title": "Hundreds of Beavers",
+   "title": "Hundreds Of Beavers",
    "normTitle": "hundreds of beavers",
    "start": "2026-12-16T19:30:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/hundreds-of-beavers/4459449/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/hundreds-of-beavers/",
+   "source": "tasveer"
   },
   {
    "id": "08ca02718109",
@@ -1623,9 +1663,9 @@
    "start": "2026-12-16T20:00:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/soul-patrol-2026-us-english/4494180/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/soul-patrol-2026-us-english/",
+   "source": "tasveer"
   },
   {
    "id": "489c56ecc00f",
