@@ -1,19 +1,7 @@
 {
  "date": "2026-12-19",
- "generatedAt": "2026-12-16T06:02:52.941Z",
+ "generatedAt": "2026-12-16T21:18:10.935Z",
  "screenings": [
-  {
-   "id": "4b440ba064a4",
-   "theaterId": "admiral",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
-   "start": "2026-12-19T09:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
-   "source": "cinemaclock-admiral"
-  },
   {
    "id": "97429e7a16b1",
    "theaterId": "amc-pacific-place",
@@ -1933,8 +1921,7 @@
    "tags": [],
    "ticketUrl": "https://my.pacificsciencecenter.org/80814/80838",
    "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
-   "source": "pacsci",
-   "note": "Sold out"
+   "source": "pacsci"
   },
   {
    "id": "ec6f9f59692a",
