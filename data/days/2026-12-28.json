@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generatedAt": "2026-12-16T21:18:10.935Z",
+ "generatedAt": "2026-12-17T17:59:42.687Z",
  "screenings": [
   {
    "id": "5317285b2ff7",
@@ -96,6 +96,18 @@
    "info": "Ryusuke Hamaguchi · 2026 · 196 min"
   },
   {
+   "id": "e80f078bd166",
+   "theaterId": "tasveer",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-28T15:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
    "id": "fe30e8984412",
    "theaterId": "pacsci-imax",
    "title": "Dune: Part 3",
@@ -148,6 +160,18 @@
    "info": "2026"
   },
   {
+   "id": "7842675f1a63",
+   "theaterId": "tasveer",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2026-12-28T15:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
    "id": "fa1c91cc185d",
    "theaterId": "beacon",
    "title": "The Palm Beach Story",
@@ -184,6 +208,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-28",
    "source": "siff",
    "info": "Ryusuke Hamaguchi · 2026 · 196 min"
+  },
+  {
+   "id": "17a47b7de63d",
+   "theaterId": "tasveer",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-28T18:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "9f22ad1e0f18",
@@ -236,6 +272,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-28",
    "source": "siff",
    "info": "2026"
+  },
+  {
+   "id": "f9248c07342a",
+   "theaterId": "tasveer",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2026-12-28T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "4d84a4feab85",

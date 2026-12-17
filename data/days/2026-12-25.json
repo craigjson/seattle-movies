@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generatedAt": "2026-12-16T21:18:10.935Z",
+ "generatedAt": "2026-12-17T17:59:42.687Z",
  "screenings": [
   {
    "id": "30a621b7f8de",
@@ -154,6 +154,18 @@
    "source": "majestic-bay"
   },
   {
+   "id": "9759ca0d5dcd",
+   "theaterId": "tasveer",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-25T15:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
    "id": "6248527e67f8",
    "theaterId": "siff-downtown",
    "title": "Dune: Part Three",
@@ -192,6 +204,18 @@
    "info": "2026"
   },
   {
+   "id": "59276598ea88",
+   "theaterId": "tasveer",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2026-12-25T15:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
    "id": "b5e1c781b577",
    "theaterId": "siff-uptown",
    "title": "Werwulf",
@@ -228,6 +252,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-25",
    "source": "siff",
    "info": "Ryusuke Hamaguchi · 2026 · 196 min"
+  },
+  {
+   "id": "7efe17e49abd",
+   "theaterId": "tasveer",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-25T18:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "76f5b15a5ed4",
@@ -290,6 +326,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-25",
    "source": "siff",
    "info": "2026"
+  },
+  {
+   "id": "168786102d52",
+   "theaterId": "tasveer",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2026-12-25T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "1b5787d1942e",

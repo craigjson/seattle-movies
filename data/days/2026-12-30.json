@@ -1,0 +1,304 @@
+{
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-17T17:59:42.687Z",
+ "screenings": [
+  {
+   "id": "2531d1727600",
+   "theaterId": "siff-uptown",
+   "title": "All of a Sudden",
+   "normTitle": "all of a sudden",
+   "start": "2026-12-30T12:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-30",
+   "source": "siff",
+   "info": "Ryusuke Hamaguchi · 2026 · 196 min"
+  },
+  {
+   "id": "501a6ac7d468",
+   "theaterId": "siff-uptown",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2026-12-30T12:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/the-debut",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-30",
+   "source": "siff",
+   "info": "2026"
+  },
+  {
+   "id": "ad1b3b0d9047",
+   "theaterId": "crest",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-30T12:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/40209794-8c65-54e7-8b85-df4a08da2549",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "70215d1d4737",
+   "theaterId": "pacsci-imax",
+   "title": "Blue Whales: Return of the Giants",
+   "normTitle": "blue whales return of the giants",
+   "start": "2026-12-30T12:45:00-08:00",
+   "formats": [
+    "2D",
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/79929/82983",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "ba1dde3bd1bb",
+   "theaterId": "siff-uptown",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2026-12-30T12:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/werwulf",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-30",
+   "source": "siff",
+   "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "ad143567fafd",
+   "theaterId": "pacsci-imax",
+   "title": "Deep Sky",
+   "normTitle": "deep sky",
+   "start": "2026-12-30T14:15:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/81005/82998",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "3e6f345d7b04",
+   "theaterId": "siff-uptown",
+   "title": "All of a Sudden",
+   "normTitle": "all of a sudden",
+   "start": "2026-12-30T15:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-30",
+   "source": "siff",
+   "info": "Ryusuke Hamaguchi · 2026 · 196 min"
+  },
+  {
+   "id": "bbe628abfdba",
+   "theaterId": "tasveer",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-30T15:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "ba1d4f088bdc",
+   "theaterId": "pacsci-imax",
+   "title": "Dune: Part 3",
+   "normTitle": "dune part 3",
+   "start": "2026-12-30T15:45:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/80814/80831",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "0c4391eb5e27",
+   "theaterId": "crest",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-30T15:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/294a5431-4c53-5059-97aa-20127d6cbd3d",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "67026f243b2f",
+   "theaterId": "siff-downtown",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-30T15:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/dune-part-three",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-30",
+   "source": "siff",
+   "info": "Denis Villeneuve · 2026 · 150 min"
+  },
+  {
+   "id": "437130077d33",
+   "theaterId": "siff-uptown",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2026-12-30T15:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/the-debut",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-30",
+   "source": "siff",
+   "info": "2026"
+  },
+  {
+   "id": "d063857a2319",
+   "theaterId": "beacon",
+   "title": "Ordet",
+   "normTitle": "ordet",
+   "start": "2026-12-30T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/ordet?showtime=M7PNQPORMN5HMRV5HE2HPYY2",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
+  },
+  {
+   "id": "8c8e35222544",
+   "theaterId": "siff-uptown",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2026-12-30T16:35:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/werwulf",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-30",
+   "source": "siff",
+   "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "a2acf166284d",
+   "theaterId": "siff-uptown",
+   "title": "All of a Sudden",
+   "normTitle": "all of a sudden",
+   "start": "2026-12-30T18:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-30",
+   "source": "siff",
+   "info": "Ryusuke Hamaguchi · 2026 · 196 min"
+  },
+  {
+   "id": "b4bbccab2063",
+   "theaterId": "tasveer",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-30T18:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "785c4ec03e1c",
+   "theaterId": "majestic-bay",
+   "title": "Gremlins",
+   "normTitle": "gremlins",
+   "start": "2026-12-30T19:00:00-08:00",
+   "formats": [],
+   "tags": [
+    "Retro"
+   ],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36933?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "7ba8b69cc790",
+   "theaterId": "crest",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-30T19:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/0900e770-7d11-5fe2-8894-32a321a6fe83",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "a008f80b282e",
+   "theaterId": "beacon",
+   "title": "The Apartment",
+   "normTitle": "apartment",
+   "start": "2026-12-30T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/the-apartment?showtime=HX5DXKXWPGCSUUQQN5FRPDPP",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
+  },
+  {
+   "id": "4ad6238fcd5e",
+   "theaterId": "pacsci-imax",
+   "title": "Dune: Part 3",
+   "normTitle": "dune part 3",
+   "start": "2026-12-30T19:30:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/80814/80847",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "1ee3461ba57d",
+   "theaterId": "siff-downtown",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-30T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/dune-part-three",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-30",
+   "source": "siff",
+   "info": "Denis Villeneuve · 2026 · 150 min"
+  },
+  {
+   "id": "25764c26ae3d",
+   "theaterId": "siff-uptown",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2026-12-30T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/the-debut",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-30",
+   "source": "siff",
+   "info": "2026"
+  },
+  {
+   "id": "e935b15834de",
+   "theaterId": "siff-uptown",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2026-12-30T19:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/werwulf",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-30",
+   "source": "siff",
+   "info": "Robert Eggers · 2026 · 120 min"
+  }
+ ]
+}
