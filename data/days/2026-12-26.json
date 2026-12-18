@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generatedAt": "2026-12-17T17:59:42.687Z",
+ "generatedAt": "2026-12-18T17:48:06.375Z",
  "screenings": [
   {
    "id": "cc48883792e8",
@@ -208,6 +208,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-26",
    "source": "siff",
    "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "4f8b9a5380f4",
+   "theaterId": "tasveer",
+   "title": "Once Upon a Time in Harlem",
+   "normTitle": "once upon a time in harlem",
+   "start": "2026-12-26T17:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "4a1c2b0038f2",

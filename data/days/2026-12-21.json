@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generatedAt": "2026-12-17T17:59:42.687Z",
+ "generatedAt": "2026-12-18T17:48:06.375Z",
  "screenings": [
   {
    "id": "388fd2c05816",
@@ -435,7 +435,7 @@
    "start": "2026-12-21T13:10:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/fe9eb74e-946f-55b0-9805-ce53c689f7a8",
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/4f8d7d7c-0f49-5b87-8a44-75aee62b2098",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
   },
@@ -1139,7 +1139,7 @@
    "start": "2026-12-21T16:20:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/4999f66c-dc0e-5ab0-95dc-47fb56d1c4e5",
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/27a52b9a-ff04-5759-97be-e2ca8bcac68f",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
   },
@@ -1812,7 +1812,7 @@
    "start": "2026-12-21T19:30:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/3720955f-e7e9-5995-a8a8-615e5f063c5f",
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/99d44365-4e62-54da-9029-a850b2aa4c23",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
   },
@@ -1828,7 +1828,8 @@
    "tags": [],
    "ticketUrl": "https://my.pacificsciencecenter.org/80814/80840",
    "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
-   "source": "pacsci"
+   "source": "pacsci",
+   "note": "Sold out"
   },
   {
    "id": "e3ead97f64d8",

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generatedAt": "2026-12-17T17:59:42.687Z",
+ "generatedAt": "2026-12-18T17:48:06.375Z",
  "screenings": [
   {
    "id": "f31cf32af54a",
@@ -579,9 +579,21 @@
    "start": "2026-12-20T13:00:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/minotaur-2026/4517111/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/minotaur-2026/",
+   "source": "tasveer"
+  },
+  {
+   "id": "c0ce01ad73bf",
+   "theaterId": "tasveer",
+   "title": "Club Kid",
+   "normTitle": "club kid",
+   "start": "2026-12-20T13:05:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/club-kid-2026-usa-english/4537445/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/",
+   "source": "tasveer"
   },
   {
    "id": "7a5a8972047f",
@@ -591,7 +603,7 @@
    "start": "2026-12-20T13:10:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/80103b21-7978-589c-a585-326b1c588fe7",
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/c84fc82d-198d-5a36-86a5-6dcfe7a95e42",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
   },
@@ -627,9 +639,9 @@
    "start": "2026-12-20T13:15:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/avengers-doomsday/4466102/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/avengers-doomsday/",
+   "source": "tasveer"
   },
   {
    "id": "ba7509c4c311",
@@ -1201,9 +1213,9 @@
    "start": "2026-12-20T15:55:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/avengers-doomsday/4466101/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/avengers-doomsday/",
+   "source": "tasveer"
   },
   {
    "id": "579881aa27b0",
@@ -1290,9 +1302,9 @@
    "start": "2026-12-20T16:10:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/minotaur-2026/4517110/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/minotaur-2026/",
+   "source": "tasveer"
   },
   {
    "id": "26a4b3c1c667",
@@ -1326,7 +1338,7 @@
    "start": "2026-12-20T16:20:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/a1819d16-5b6f-5b36-baa5-398fbe374e81",
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/79e9405e-3e41-58c2-929e-30e7c74b060b",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
   },
@@ -1338,9 +1350,9 @@
    "start": "2026-12-20T16:25:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/elsinore/4537446/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/elsinore/",
+   "source": "tasveer"
   },
   {
    "id": "b04e914c11ef",
@@ -1888,6 +1900,19 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
+   "id": "c55bb4bbc3e1",
+   "theaterId": "siff-uptown",
+   "title": "Behemoth!",
+   "normTitle": "behemoth",
+   "start": "2026-12-20T19:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-20",
+   "source": "siff",
+   "info": "Tony Gilroy · 2026 · 127 min"
+  },
+  {
    "id": "6eb4bc01368b",
    "theaterId": "crest",
    "title": "Avengers: Doomsday",
@@ -1969,7 +1994,7 @@
    "start": "2026-12-20T19:30:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/3a427c38-7737-5ed7-9296-04d07e7b21cc",
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/d5c07244-49ea-5f71-b0c3-65905f4a0551",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
   },
@@ -2084,19 +2109,6 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
    "source": "cinemaclock-regal-thornton"
-  },
-  {
-   "id": "dceb3a2faf9b",
-   "theaterId": "siff-uptown",
-   "title": "Behemoth!",
-   "normTitle": "behemoth",
-   "start": "2026-12-20T19:45:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.siff.net/cinema/in-theaters/behemoth",
-   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-20",
-   "source": "siff",
-   "info": "Tony Gilroy · 2026 · 127 min"
   },
   {
    "id": "9d99466c29da",
@@ -2663,6 +2675,18 @@
     "3D",
     "4DX"
    ],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "95b7bb44fc04",
+   "theaterId": "regal-meridian",
+   "title": "Behemoth!",
+   "normTitle": "behemoth",
+   "start": "2026-12-20T22:30:00-08:00",
+   "formats": [],
    "tags": [],
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",

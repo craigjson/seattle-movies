@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generatedAt": "2026-12-17T17:59:42.687Z",
+ "generatedAt": "2026-12-18T17:48:06.375Z",
  "screenings": [
   {
    "id": "30a621b7f8de",
@@ -227,6 +227,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-25",
    "source": "siff",
    "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "c8c04f3e772d",
+   "theaterId": "tasveer",
+   "title": "Filipiñana",
+   "normTitle": "filipinana",
+   "start": "2026-12-25T17:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "6323267cd3d2",

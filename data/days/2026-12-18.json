@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generatedAt": "2026-12-17T17:59:42.687Z",
+ "generatedAt": "2026-12-18T17:48:06.375Z",
  "screenings": [
   {
    "id": "260919030bd5",
@@ -371,7 +371,7 @@
    "start": "2026-12-18T13:10:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/684d04a9-f86c-54b5-80c6-816bb73357b4",
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/db8f3954-a6bf-573d-ae54-debd10ac0dc8",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
   },
@@ -1067,7 +1067,7 @@
    "start": "2026-12-18T16:20:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/ee712a0e-cb57-5627-a8b1-e673262440d9",
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/762be7e6-3469-59ae-b999-50a3e75344e8",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
   },
@@ -1708,7 +1708,7 @@
    "start": "2026-12-18T19:30:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/04b7caa4-2307-5268-b749-aa03a4fec33a",
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/aa6c3ba2-9c95-546f-adcc-dafabdf642bd",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
   },

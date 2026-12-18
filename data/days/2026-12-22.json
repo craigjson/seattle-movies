@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generatedAt": "2026-12-17T17:59:42.687Z",
+ "generatedAt": "2026-12-18T17:48:06.375Z",
  "screenings": [
   {
    "id": "13f79ca328d4",
@@ -347,18 +347,6 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
-   "id": "8aad37d72325",
-   "theaterId": "regal-thornton",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
-   "start": "2026-12-22T12:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
-   "source": "cinemaclock-regal-thornton"
-  },
-  {
    "id": "cdffa03f673d",
    "theaterId": "crest",
    "title": "Wild Horse Nine",
@@ -455,7 +443,7 @@
    "start": "2026-12-22T13:10:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/4f21715c-91c8-5f7c-8750-23c5e9580254",
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/f5732e1b-7a10-536a-8e98-f05e7b8b7323",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
   },
@@ -1129,18 +1117,6 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
-   "id": "87e7c343f421",
-   "theaterId": "regal-thornton",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
-   "start": "2026-12-22T16:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
-   "source": "cinemaclock-regal-thornton"
-  },
-  {
    "id": "e8ee4ff9114b",
    "theaterId": "amc-oak-tree",
    "title": "The Hunger Games: Sunrise on the Reaping",
@@ -1160,7 +1136,7 @@
    "start": "2026-12-22T16:20:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/5662e9da-9ea0-5111-be48-744c29ec7b1e",
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/476f0a12-5aea-5993-b4f1-04d5490a4c99",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
   },
@@ -1512,18 +1488,6 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
-   "id": "8f076365bd8a",
-   "theaterId": "regal-thornton",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
-   "start": "2026-12-22T18:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
-   "source": "cinemaclock-regal-thornton"
-  },
-  {
    "id": "a4731c7a0963",
    "theaterId": "majestic-bay",
    "title": "Dune: Part Three",
@@ -1824,7 +1788,7 @@
    "start": "2026-12-22T19:30:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/b6141ba4-bbab-5454-976e-a05c00d57459",
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/34825962-c242-5a94-a25e-e8c49fbe6cb6",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
   },

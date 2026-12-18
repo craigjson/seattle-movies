@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generatedAt": "2026-12-17T17:59:42.687Z",
+ "generatedAt": "2026-12-18T17:48:06.375Z",
  "screenings": [
   {
    "id": "2531d1727600",
@@ -160,6 +160,18 @@
    "info": "2026"
   },
   {
+   "id": "8a8978d2f8bb",
+   "theaterId": "tasveer",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2026-12-30T15:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
    "id": "d063857a2319",
    "theaterId": "beacon",
    "title": "Ordet",
@@ -236,6 +248,18 @@
    "source": "crest"
   },
   {
+   "id": "7372a18abd64",
+   "theaterId": "tasveer",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2026-12-30T19:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
    "id": "a008f80b282e",
    "theaterId": "beacon",
    "title": "The Apartment",
@@ -286,6 +310,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-30",
    "source": "siff",
    "info": "2026"
+  },
+  {
+   "id": "7a7b7579d92f",
+   "theaterId": "tasveer",
+   "title": "Christmas Pop-Up",
+   "normTitle": "christmas pop up",
+   "start": "2026-12-30T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "e935b15834de",

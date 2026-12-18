@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generatedAt": "2026-12-17T17:59:42.687Z",
+ "generatedAt": "2026-12-18T17:48:06.375Z",
  "screenings": [
   {
    "id": "d5b2b01c4413",
@@ -116,6 +116,18 @@
    "ticketUrl": "https://thebeacon.film/calendar/movie/the-palm-beach-story?showtime=IUQOYZ36CKIN34RSJUWJ5YGQ",
    "sourceUrl": "https://thebeacon.film/calendar",
    "source": "beacon"
+  },
+  {
+   "id": "27a88fbf4eef",
+   "theaterId": "tasveer",
+   "title": "I Love Boosters",
+   "normTitle": "i love boosters",
+   "start": "2026-12-27T14:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "191e1dd9dad8",
