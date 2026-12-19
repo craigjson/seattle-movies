@@ -1,7 +1,57 @@
 {
  "date": "2026-12-30",
- "generatedAt": "2026-12-18T17:48:06.375Z",
+ "generatedAt": "2026-12-19T17:14:42.391Z",
  "screenings": [
+  {
+   "id": "b00ecfbdd7e2",
+   "theaterId": "majestic-bay",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-30T11:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37076?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "baa3ac96ff44",
+   "theaterId": "majestic-bay",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-30T11:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37079?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "03ca77794f6f",
+   "theaterId": "majestic-bay",
+   "title": "How the Grinch Stole Christmas",
+   "normTitle": "how the grinch stole christmas",
+   "start": "2026-12-30T12:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37082?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "6359c5ccca27",
+   "theaterId": "pacsci-imax",
+   "title": "Dune: Part 3",
+   "normTitle": "dune part 3",
+   "start": "2026-12-30T12:00:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/80814/83125",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
   {
    "id": "2531d1727600",
    "theaterId": "siff-uptown",
@@ -41,21 +91,6 @@
    "source": "crest"
   },
   {
-   "id": "70215d1d4737",
-   "theaterId": "pacsci-imax",
-   "title": "Blue Whales: Return of the Giants",
-   "normTitle": "blue whales return of the giants",
-   "start": "2026-12-30T12:45:00-08:00",
-   "formats": [
-    "2D",
-    "IMAX"
-   ],
-   "tags": [],
-   "ticketUrl": "https://my.pacificsciencecenter.org/79929/82983",
-   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
-   "source": "pacsci"
-  },
-  {
    "id": "ba1dde3bd1bb",
    "theaterId": "siff-uptown",
    "title": "Werwulf",
@@ -69,18 +104,28 @@
    "info": "Robert Eggers · 2026 · 120 min"
   },
   {
-   "id": "ad143567fafd",
-   "theaterId": "pacsci-imax",
-   "title": "Deep Sky",
-   "normTitle": "deep sky",
-   "start": "2026-12-30T14:15:00-08:00",
-   "formats": [
-    "IMAX"
-   ],
+   "id": "cb7adabbd4b2",
+   "theaterId": "majestic-bay",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-30T15:00:00-08:00",
+   "formats": [],
    "tags": [],
-   "ticketUrl": "https://my.pacificsciencecenter.org/81005/82998",
-   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
-   "source": "pacsci"
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37077?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "55a111abab98",
+   "theaterId": "majestic-bay",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-30T15:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37080?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
   },
   {
    "id": "3e6f345d7b04",
@@ -94,6 +139,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-30",
    "source": "siff",
    "info": "Ryusuke Hamaguchi · 2026 · 196 min"
+  },
+  {
+   "id": "cf7e3ddb17f0",
+   "theaterId": "majestic-bay",
+   "title": "How the Grinch Stole Christmas",
+   "normTitle": "how the grinch stole christmas",
+   "start": "2026-12-30T15:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37083?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
   },
   {
    "id": "bbe628abfdba",
@@ -195,6 +252,30 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-30",
    "source": "siff",
    "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "99d98c003f76",
+   "theaterId": "majestic-bay",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-30T18:25:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37078?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "5663d55a0448",
+   "theaterId": "majestic-bay",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-30T18:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37081?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
   },
   {
    "id": "a2acf166284d",

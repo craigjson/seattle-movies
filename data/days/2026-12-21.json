@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generatedAt": "2026-12-18T17:48:06.375Z",
+ "generatedAt": "2026-12-19T17:14:42.391Z",
  "screenings": [
   {
    "id": "388fd2c05816",
@@ -1051,9 +1051,9 @@
    "start": "2026-12-21T16:05:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/minotaur-2026/4517112/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/minotaur-2026/",
+   "source": "tasveer"
   },
   {
    "id": "013f6e99105e",
@@ -1115,9 +1115,9 @@
    "start": "2026-12-21T16:15:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/elsinore/4542495/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/elsinore/",
+   "source": "tasveer"
   },
   {
    "id": "5d7439cbf638",
@@ -1151,9 +1151,9 @@
    "start": "2026-12-21T16:25:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/avengers-doomsday/4466109/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/avengers-doomsday/",
+   "source": "tasveer"
   },
   {
    "id": "f97fa4183ffa",
@@ -1632,9 +1632,9 @@
    "start": "2026-12-21T19:00:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/avengers-doomsday/4466110/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/avengers-doomsday/",
+   "source": "tasveer"
   },
   {
    "id": "7239a5d33040",
@@ -1680,9 +1680,9 @@
    "start": "2026-12-21T19:10:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/minotaur-2026/4517113/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/minotaur-2026/",
+   "source": "tasveer"
   },
   {
    "id": "445718ae16b7",
@@ -1892,6 +1892,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-21",
    "source": "siff",
    "info": "Andrey Zvyagintsev · 2026 · 141 min"
+  },
+  {
+   "id": "49d7e2c3333f",
+   "theaterId": "tasveer",
+   "title": "Club Kid",
+   "normTitle": "club kid",
+   "start": "2026-12-21T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/club-kid-2026-usa-english/4537447/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/",
+   "source": "tasveer"
   },
   {
    "id": "eccdd20896f0",

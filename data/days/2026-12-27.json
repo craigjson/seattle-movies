@@ -1,7 +1,57 @@
 {
  "date": "2026-12-27",
- "generatedAt": "2026-12-18T17:48:06.375Z",
+ "generatedAt": "2026-12-19T17:14:42.391Z",
  "screenings": [
+  {
+   "id": "ee6eaeeb1fdd",
+   "theaterId": "majestic-bay",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-27T11:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37046?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "472dcc9bc1ee",
+   "theaterId": "majestic-bay",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-27T11:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37047?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "ba2c91c6bd31",
+   "theaterId": "majestic-bay",
+   "title": "How the Grinch Stole Christmas",
+   "normTitle": "how the grinch stole christmas",
+   "start": "2026-12-27T11:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37048?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "6b78a2e36d61",
+   "theaterId": "pacsci-imax",
+   "title": "Dune: Part 3",
+   "normTitle": "dune part 3",
+   "start": "2026-12-27T12:00:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/80814/83123",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
   {
    "id": "d5b2b01c4413",
    "theaterId": "siff-downtown",
@@ -52,21 +102,6 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/86a13d8a-b471-59d4-a912-6944dbcabdf1",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
-  },
-  {
-   "id": "06ab58d9563c",
-   "theaterId": "pacsci-imax",
-   "title": "Blue Whales: Return of the Giants",
-   "normTitle": "blue whales return of the giants",
-   "start": "2026-12-27T12:45:00-08:00",
-   "formats": [
-    "2D",
-    "IMAX"
-   ],
-   "tags": [],
-   "ticketUrl": "https://my.pacificsciencecenter.org/79929/82981",
-   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
-   "source": "pacsci"
   },
   {
    "id": "bdd2a590d088",
@@ -130,18 +165,40 @@
    "source": "cinemaclock-tasveer"
   },
   {
-   "id": "191e1dd9dad8",
-   "theaterId": "pacsci-imax",
-   "title": "Deep Sky",
-   "normTitle": "deep sky",
-   "start": "2026-12-27T14:15:00-08:00",
-   "formats": [
-    "IMAX"
-   ],
+   "id": "31c02eeacca3",
+   "theaterId": "majestic-bay",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-27T14:45:00-08:00",
+   "formats": [],
    "tags": [],
-   "ticketUrl": "https://my.pacificsciencecenter.org/81005/82995",
-   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
-   "source": "pacsci"
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37049?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "2a0599d327fd",
+   "theaterId": "majestic-bay",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-27T15:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37050?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "a3b59d2d8c05",
+   "theaterId": "majestic-bay",
+   "title": "How the Grinch Stole Christmas",
+   "normTitle": "how the grinch stole christmas",
+   "start": "2026-12-27T15:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37051?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
   },
   {
    "id": "7583d3f525f8",
@@ -258,6 +315,30 @@
    "source": "beacon"
   },
   {
+   "id": "f9c7834c70f5",
+   "theaterId": "majestic-bay",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-27T18:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37052?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "2d449e34ad61",
+   "theaterId": "majestic-bay",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-27T18:35:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37053?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
    "id": "20d9d1a075a3",
    "theaterId": "siff-uptown",
    "title": "All of a Sudden",
@@ -269,6 +350,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-27",
    "source": "siff",
    "info": "Ryusuke Hamaguchi · 2026 · 196 min"
+  },
+  {
+   "id": "7987342f9665",
+   "theaterId": "majestic-bay",
+   "title": "How the Grinch Stole Christmas",
+   "normTitle": "how the grinch stole christmas",
+   "start": "2026-12-27T18:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37054?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
   },
   {
    "id": "b4deda39da33",

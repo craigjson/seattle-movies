@@ -1,7 +1,57 @@
 {
  "date": "2026-12-31",
- "generatedAt": "2026-12-18T17:48:06.375Z",
+ "generatedAt": "2026-12-19T17:14:42.391Z",
  "screenings": [
+  {
+   "id": "95ea65332555",
+   "theaterId": "majestic-bay",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-31T11:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37085?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "5939680989be",
+   "theaterId": "majestic-bay",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-31T12:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37086?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "df86d999be01",
+   "theaterId": "pacsci-imax",
+   "title": "Dune: Part 3",
+   "normTitle": "dune part 3",
+   "start": "2026-12-31T12:00:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/80814/83126",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "4ddd4e85a6aa",
+   "theaterId": "majestic-bay",
+   "title": "Club Kid",
+   "normTitle": "club kid",
+   "start": "2026-12-31T12:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37087?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
   {
    "id": "fc0e28181510",
    "theaterId": "crest",
@@ -13,21 +63,6 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/d8ca2644-3fae-5ca9-85a2-e5a6fcf6bd80",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
-  },
-  {
-   "id": "a1582976b9f7",
-   "theaterId": "pacsci-imax",
-   "title": "Blue Whales: Return of the Giants",
-   "normTitle": "blue whales return of the giants",
-   "start": "2026-12-31T12:45:00-08:00",
-   "formats": [
-    "2D",
-    "IMAX"
-   ],
-   "tags": [],
-   "ticketUrl": "https://my.pacificsciencecenter.org/79929/82984",
-   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
-   "source": "pacsci"
   },
   {
    "id": "db7badb4374e",
@@ -68,20 +103,6 @@
    "source": "cinemaclock-tasveer"
   },
   {
-   "id": "0ac1f2f7b55e",
-   "theaterId": "pacsci-imax",
-   "title": "Deep Sky",
-   "normTitle": "deep sky",
-   "start": "2026-12-31T14:15:00-08:00",
-   "formats": [
-    "IMAX"
-   ],
-   "tags": [],
-   "ticketUrl": "https://my.pacificsciencecenter.org/81005/82999",
-   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
-   "source": "pacsci"
-  },
-  {
    "id": "eb4ae421d674",
    "theaterId": "tasveer",
    "title": "Christmas Pop-Up",
@@ -119,6 +140,18 @@
    "source": "cinemaclock-tasveer"
   },
   {
+   "id": "acbf83664ee2",
+   "theaterId": "majestic-bay",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-31T15:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37088?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
    "id": "35ba830d366a",
    "theaterId": "siff-uptown",
    "title": "The Debut",
@@ -130,6 +163,30 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-31",
    "source": "siff",
    "info": "2026"
+  },
+  {
+   "id": "d34875d36d75",
+   "theaterId": "majestic-bay",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-31T15:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37089?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "000a86df5c9a",
+   "theaterId": "majestic-bay",
+   "title": "Club Kid",
+   "normTitle": "club kid",
+   "start": "2026-12-31T15:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37090?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
   },
   {
    "id": "0140cc321d2a",
@@ -246,6 +303,30 @@
    "info": "2026"
   },
   {
+   "id": "7a77f9369847",
+   "theaterId": "majestic-bay",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-31T18:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37091?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "d0ed297e4e68",
+   "theaterId": "majestic-bay",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-31T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37092?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
    "id": "01600ba23b44",
    "theaterId": "crest",
    "title": "Avengers: Doomsday",
@@ -256,6 +337,18 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/7343422e-ef61-5fb5-b3e3-8a5578ec3b59",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
+  },
+  {
+   "id": "92897a3f1ba5",
+   "theaterId": "majestic-bay",
+   "title": "Club Kid",
+   "normTitle": "club kid",
+   "start": "2026-12-31T19:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37093?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
   },
   {
    "id": "38920cab8b19",
