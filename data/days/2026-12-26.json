@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generatedAt": "2026-12-20T17:27:12.273Z",
+ "generatedAt": "2026-12-21T21:13:22.707Z",
  "screenings": [
   {
    "id": "cee44880f180",
@@ -314,6 +314,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "38abdbe98297",
+   "theaterId": "regal-thornton",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2026-12-26T12:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "1a84ff6b175d",
    "theaterId": "siff-uptown",
    "title": "Werwulf",
@@ -333,6 +345,20 @@
    "normTitle": "mr irrelevant",
    "start": "2026-12-26T13:00:00-08:00",
    "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "1e19b0c4d97e",
+   "theaterId": "regal-meridian",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-26T13:10:00-08:00",
+   "formats": [
+    "3D"
+   ],
    "tags": [],
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
@@ -468,6 +494,18 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "f273d46297d2",
+   "theaterId": "regal-thornton",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-26T14:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "6c437e683e01",
@@ -607,6 +645,18 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "a4f2d5d6d60e",
+   "theaterId": "regal-thornton",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-26T15:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "567d95593f51",
    "theaterId": "admiral",
    "title": "The Angry Birds Movie 3",
@@ -717,6 +767,18 @@
    "ticketUrl": "https://filmcenter.tasveer.org/home",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
    "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "26139c861fa5",
+   "theaterId": "regal-thornton",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2026-12-26T16:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "b2bd145e8dde",
@@ -830,6 +892,20 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "db34011756bc",
+   "theaterId": "regal-meridian",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-26T16:50:00-08:00",
+   "formats": [
+    "3D"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "61ac6396c168",
    "theaterId": "amc-pacific-place",
    "title": "Jumanji: Open World",
@@ -893,6 +969,18 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
    "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "846832138c56",
+   "theaterId": "regal-thornton",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-26T18:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "61768704e7d9",
@@ -965,6 +1053,20 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "cf9ac67b3b94",
+   "theaterId": "regal-thornton",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-26T18:30:00-08:00",
+   "formats": [
+    "RPX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "a6049bf67552",
@@ -1124,6 +1226,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "15fa37b4f17f",
+   "theaterId": "regal-thornton",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2026-12-26T19:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "192aeff9ebb3",
    "theaterId": "regal-meridian",
    "title": "Avengers: Doomsday",
@@ -1200,6 +1314,18 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "5851abd1ec20",
+   "theaterId": "regal-thornton",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-26T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "be716221d40a",
    "theaterId": "siff-downtown",
    "title": "Dune: Part Three",
@@ -1274,6 +1400,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "8aed04ab2326",
+   "theaterId": "regal-thornton",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-26T19:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "3fe7c6df9651",
    "theaterId": "siff-uptown",
    "title": "Werwulf",
@@ -1285,6 +1423,20 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-26",
    "source": "siff",
    "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "f54e28227be2",
+   "theaterId": "regal-thornton",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-26T20:00:00-08:00",
+   "formats": [
+    "RPX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "d8880565cb54",
@@ -1305,6 +1457,32 @@
    "normTitle": "avengers doomsday",
    "start": "2026-12-26T20:30:00-08:00",
    "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "bebed25d25e9",
+   "theaterId": "regal-thornton",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-26T20:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "899a89ec0d3f",
+   "theaterId": "regal-meridian",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-26T20:40:00-08:00",
+   "formats": [
+    "3D"
+   ],
    "tags": [],
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
@@ -1353,8 +1531,7 @@
    "normTitle": "avengers doomsday",
    "start": "2026-12-26T21:20:00-08:00",
    "formats": [
-    "3D",
-    "4DX"
+    "3D"
    ],
    "tags": [],
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
@@ -1390,6 +1567,18 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "91dabae32f89",
+   "theaterId": "regal-thornton",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2026-12-26T21:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "3be437792bfb",
    "theaterId": "admiral",
    "title": "Dune: Part Three",
@@ -1400,6 +1589,18 @@
    "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
    "source": "cinemaclock-admiral"
+  },
+  {
+   "id": "7b6b8b66f79c",
+   "theaterId": "regal-thornton",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-26T21:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "0ca2f34b490b",
@@ -1536,6 +1737,20 @@
    "source": "majestic-bay"
   },
   {
+   "id": "972d000039d5",
+   "theaterId": "regal-thornton",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-26T22:15:00-08:00",
+   "formats": [
+    "RPX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "041a6be086f1",
    "theaterId": "amc-pacific-place",
    "title": "Mr. Irrelevant",
@@ -1585,6 +1800,20 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "e27390703457",
+   "theaterId": "regal-thornton",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2026-12-26T22:30:00-08:00",
+   "formats": [
+    "3D"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "fc9a10400af8",
@@ -1639,6 +1868,18 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "19bf5dbc0bca",
+   "theaterId": "regal-thornton",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-26T23:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "399fbbc2ae2f",
    "theaterId": "regal-meridian",
    "title": "Dune: Part Three",
@@ -1673,6 +1914,18 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "c63ac5d0310a",
+   "theaterId": "regal-thornton",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-26T23:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "55ecc3d7d139",

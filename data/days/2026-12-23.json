@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generatedAt": "2026-12-20T17:27:12.273Z",
+ "generatedAt": "2026-12-21T21:13:22.707Z",
  "screenings": [
   {
    "id": "2da3cc56cced",
@@ -349,6 +349,18 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "0ca79e9274dc",
+   "theaterId": "regal-thornton",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2026-12-23T12:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "429cc89d8a00",
@@ -1005,6 +1017,18 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "2520285e3d3d",
+   "theaterId": "tasveer",
+   "title": "Club Kid",
+   "normTitle": "club kid",
+   "start": "2026-12-23T15:55:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/club-kid-2026-usa-english/4537450/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/",
+   "source": "tasveer"
+  },
+  {
    "id": "5670cf85d298",
    "theaterId": "admiral",
    "title": "Avengers: Doomsday",
@@ -1074,9 +1098,9 @@
    "start": "2026-12-23T16:10:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/avengers-doomsday/4466121/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/avengers-doomsday/",
+   "source": "tasveer"
   },
   {
    "id": "d66255022f85",
@@ -1103,6 +1127,18 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "c8f2bf185bbf",
+   "theaterId": "regal-thornton",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2026-12-23T16:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "b674f3339637",
@@ -1185,9 +1221,9 @@
    "start": "2026-12-23T16:40:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/minotaur-2026/4517141/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/minotaur-2026/",
+   "source": "tasveer"
   },
   {
    "id": "5ef5e4c0ad17",
@@ -1441,6 +1477,30 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "e30ceee22f4d",
+   "theaterId": "regal-thornton",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2026-12-23T18:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "7050187ffae8",
+   "theaterId": "tasveer",
+   "title": "King",
+   "normTitle": "king",
+   "start": "2026-12-23T18:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/king/4517142/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/king/",
+   "source": "tasveer"
+  },
+  {
    "id": "104bcd2e7c13",
    "theaterId": "majestic-bay",
    "title": "Dune: Part Three",
@@ -1683,9 +1743,9 @@
    "start": "2026-12-23T19:15:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/avengers-doomsday/4466122/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/avengers-doomsday/",
+   "source": "tasveer"
   },
   {
    "id": "a74fe9635c96",
@@ -1755,9 +1815,10 @@
    "start": "2026-12-23T19:30:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://thebeacon.film/calendar/movie/ghost-stories-for-christmas?showtime=YBQ4T6DDNLVWFDKYZGOLUOWE",
+   "ticketUrl": "https://thebeacon.film/calendar/movie/ghost-stories-for-christmas",
    "sourceUrl": "https://thebeacon.film/calendar",
-   "source": "beacon"
+   "source": "beacon",
+   "note": "Sold out"
   },
   {
    "id": "c8cb9bfcd479",
@@ -1867,9 +1928,9 @@
    "start": "2026-12-23T19:40:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/tutu-2026-uk-ireland-english/4466124/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/tutu-2026-uk-ireland-english/",
+   "source": "tasveer"
   },
   {
    "id": "24999c0520a8",
@@ -2095,6 +2156,18 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "c10d403fb849",
+   "theaterId": "regal-thornton",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2026-12-23T21:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "4c76b7214cab",
    "theaterId": "regal-meridian",
    "title": "Avengers: Doomsday",
@@ -2289,6 +2362,18 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "68885d2e93eb",
+   "theaterId": "regal-thornton",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2026-12-23T22:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "37df3b4672ba",
