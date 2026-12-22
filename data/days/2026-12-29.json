@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generatedAt": "2026-12-21T21:13:22.707Z",
+ "generatedAt": "2026-12-22T19:31:30.604Z",
  "screenings": [
   {
    "id": "40fcf2ce2da8",
@@ -104,6 +104,42 @@
    "info": "Robert Eggers · 2026 · 120 min"
   },
   {
+   "id": "1f9eeb3a3e56",
+   "theaterId": "crest",
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "normTitle": "further mis adventures of cliff booth",
+   "start": "2026-12-29T13:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/e21faad5-76ba-5c49-9034-c39ffae03e72",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "cf44cf44c01c",
+   "theaterId": "crest",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-29T13:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/ccb4e715-5f6d-5442-aa51-d77818cf0fce",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "98bf71f59c73",
+   "theaterId": "crest",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2026-12-29T13:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/4da50756-90b9-5913-9d9e-3055eae97434",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
    "id": "447af5dacc6a",
    "theaterId": "majestic-bay",
    "title": "Avengers: Doomsday",
@@ -179,14 +215,16 @@
    "source": "pacsci"
   },
   {
-   "id": "e48b4ae2ab2c",
+   "id": "c4d53efbafa2",
    "theaterId": "crest",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
+   "title": "La Bola Negra",
+   "normTitle": "la bola negra",
    "start": "2026-12-29T15:50:00-08:00",
-   "formats": [],
+   "formats": [
+    "subtitled"
+   ],
    "tags": [],
-   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/946458f5-6575-5aaa-ada3-a81286d6afce",
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/6a4bd431-af4a-5ec0-8ba3-d0c8c6911f7d",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
   },
@@ -227,6 +265,42 @@
    "ticketUrl": "https://filmcenter.tasveer.org/home",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
    "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "501fbec30e75",
+   "theaterId": "crest",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-29T16:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/5f945f5e-3971-5f1e-ac18-3b94232bc190",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "e8f75784a86e",
+   "theaterId": "crest",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-29T16:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/8a2acd51-8d04-52f8-bda4-a1da62b69518",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "5f3f1b7cf539",
+   "theaterId": "crest",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2026-12-29T16:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/c2acf8d5-3e73-592a-be84-0f2557746d56",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "44df00cf093c",
@@ -303,6 +377,20 @@
    "source": "cinemaclock-tasveer"
   },
   {
+   "id": "047958c91608",
+   "theaterId": "crest",
+   "title": "Possible Love",
+   "normTitle": "possible love",
+   "start": "2026-12-29T19:00:00-08:00",
+   "formats": [
+    "subtitled"
+   ],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/5b891790-e7dd-5c04-89e0-2a43197677af",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
    "id": "f3fdb44018dd",
    "theaterId": "majestic-bay",
    "title": "Dune: Part Three",
@@ -324,7 +412,7 @@
    "start": "2026-12-29T19:10:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/8b63d579-4df3-53cc-81a0-39c5007058f1",
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/74c1a1e0-af81-5e0b-a6d3-76f371b4da90",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
   },
@@ -341,6 +429,18 @@
    "source": "majestic-bay"
   },
   {
+   "id": "662e095e191b",
+   "theaterId": "crest",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-29T19:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/c0bbd430-bec0-5788-a378-9706b6ff8b29",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
    "id": "760f9d090a1b",
    "theaterId": "beacon",
    "title": "Ordet",
@@ -351,6 +451,18 @@
    "ticketUrl": "https://thebeacon.film/calendar/movie/ordet?showtime=ADWK37EHWU6PJ6UXXTHEXPOC",
    "sourceUrl": "https://thebeacon.film/calendar",
    "source": "beacon"
+  },
+  {
+   "id": "c88af70c823a",
+   "theaterId": "crest",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2026-12-29T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/cff32bef-334d-5400-bcde-61ef85b327b0",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "fb1a87dff3fa",

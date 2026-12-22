@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generatedAt": "2026-12-21T21:13:22.707Z",
+ "generatedAt": "2026-12-22T19:31:30.604Z",
  "screenings": [
   {
    "id": "13f79ca328d4",
@@ -41,18 +41,6 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
-   "id": "a2ac257fa2a4",
-   "theaterId": "majestic-bay",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-22T10:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37008?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
-  },
-  {
    "id": "ea8221466d62",
    "theaterId": "amc-pacific-place",
    "title": "Wildwood",
@@ -65,18 +53,6 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
-   "id": "6ec6471595f7",
-   "theaterId": "majestic-bay",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
-   "start": "2026-12-22T10:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36704?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
-  },
-  {
    "id": "16ec4b46ab4c",
    "theaterId": "amc-pacific-place",
    "title": "Dune: Part Three",
@@ -87,18 +63,6 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
-  },
-  {
-   "id": "e984b5c000af",
-   "theaterId": "majestic-bay",
-   "title": "Dune: Part Three",
-   "normTitle": "dune part three",
-   "start": "2026-12-22T10:45:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36701?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
   },
   {
    "id": "eb2fcb96ed6f",
@@ -1661,18 +1625,6 @@
    "source": "tasveer"
   },
   {
-   "id": "ec08da775f4e",
-   "theaterId": "regal-meridian",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
-   "start": "2026-12-22T19:10:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
    "id": "7ce27f5d14cd",
    "theaterId": "regal-meridian",
    "title": "The Hunger Games: Sunrise on the Reaping",
@@ -1757,18 +1709,6 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
-   "id": "a35cb2f51d3b",
-   "theaterId": "regal-meridian",
-   "title": "George Michael: The Faith Tour",
-   "normTitle": "george michael the faith tour",
-   "start": "2026-12-22T19:20:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
    "id": "b1608bdf0696",
    "theaterId": "admiral",
    "title": "Avengers: Doomsday",
@@ -1828,26 +1768,13 @@
    "tags": [],
    "ticketUrl": "https://my.pacificsciencecenter.org/80814/80841",
    "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
-   "source": "pacsci",
-   "note": "Sold out"
+   "source": "pacsci"
   },
   {
    "id": "495c40e516da",
    "theaterId": "regal-meridian",
    "title": "Avengers: Doomsday",
    "normTitle": "avengers doomsday",
-   "start": "2026-12-22T19:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "07f35428eab1",
-   "theaterId": "regal-meridian",
-   "title": "Dune: Part Three",
-   "normTitle": "dune part three",
    "start": "2026-12-22T19:30:00-08:00",
    "formats": [],
    "tags": [],
@@ -1906,18 +1833,6 @@
    "source": "tasveer"
   },
   {
-   "id": "37048758cfd4",
-   "theaterId": "regal-meridian",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
-   "start": "2026-12-22T19:40:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
    "id": "a401c400ab05",
    "theaterId": "regal-thornton",
    "title": "The Hunger Games: Sunrise on the Reaping",
@@ -1943,30 +1858,6 @@
    "info": "Tony Gilroy · 2026 · 127 min"
   },
   {
-   "id": "46f9f097af34",
-   "theaterId": "regal-meridian",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-22T19:50:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "2a17a2f44b6c",
-   "theaterId": "amc-oak-tree",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "normTitle": "hunger games sunrise on the reaping",
-   "start": "2026-12-22T20:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
-   "source": "cinemaclock-amc-oak-tree"
-  },
-  {
    "id": "577f45f5bdbd",
    "theaterId": "amc-pacific-place",
    "title": "Avengers: Doomsday",
@@ -1984,7 +1875,9 @@
    "title": "Avengers: Doomsday",
    "normTitle": "avengers doomsday",
    "start": "2026-12-22T20:00:00-08:00",
-   "formats": [],
+   "formats": [
+    "3D"
+   ],
    "tags": [],
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
@@ -2025,30 +1918,6 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
-  },
-  {
-   "id": "a01168c4275d",
-   "theaterId": "regal-meridian",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
-   "start": "2026-12-22T20:20:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "ec8612a3a88f",
-   "theaterId": "regal-meridian",
-   "title": "Dune: Part Three",
-   "normTitle": "dune part three",
-   "start": "2026-12-22T20:20:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "50a219b70b36",
@@ -2097,20 +1966,6 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
-  },
-  {
-   "id": "2e4efaa1671c",
-   "theaterId": "regal-meridian",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
-   "start": "2026-12-22T20:30:00-08:00",
-   "formats": [
-    "3D"
-   ],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "3b53a1e1d0c2",
@@ -2166,30 +2021,6 @@
    "title": "Avengers: Doomsday",
    "normTitle": "avengers doomsday",
    "start": "2026-12-22T21:10:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "7be9f667b6f0",
-   "theaterId": "regal-meridian",
-   "title": "George Michael: The Faith Tour",
-   "normTitle": "george michael the faith tour",
-   "start": "2026-12-22T21:10:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "344f41253607",
-   "theaterId": "regal-meridian",
-   "title": "Dune: Part Three",
-   "normTitle": "dune part three",
-   "start": "2026-12-22T21:20:00-08:00",
    "formats": [],
    "tags": [],
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
@@ -2355,18 +2186,6 @@
    "ticketUrl": "https://ticketing.useast.veezi.com/purchase/36879?siteToken=qnxpcc571jey8whdwrczs2c7g8",
    "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
    "source": "majestic-bay"
-  },
-  {
-   "id": "45ac322e8c9e",
-   "theaterId": "regal-meridian",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
-   "start": "2026-12-22T22:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "5e9ca26ab30f",
