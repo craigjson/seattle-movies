@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generatedAt": "2026-12-23T19:13:06.615Z",
+ "generatedAt": "2026-12-24T19:03:21.903Z",
  "screenings": [
   {
    "id": "aa46604980bf",
@@ -197,6 +197,18 @@
    "source": "majestic-bay"
   },
   {
+   "id": "a981302af1d9",
+   "theaterId": "regal-thornton",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2026-12-25T12:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "fc8ab7a0ab1d",
    "theaterId": "siff-downtown",
    "title": "Dune: Part Three",
@@ -249,6 +261,18 @@
    "source": "crest"
   },
   {
+   "id": "bc4db9e9dab8",
+   "theaterId": "regal-meridian",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "normTitle": "hunger games sunrise on the reaping",
+   "start": "2026-12-25T12:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "366126243530",
    "theaterId": "amc-pacific-place",
    "title": "Avengers: Doomsday",
@@ -296,6 +320,18 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/4975b09d-36f2-5816-9d0b-164a7ebac68e",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
+  },
+  {
+   "id": "b0a473c4f67f",
+   "theaterId": "regal-meridian",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2026-12-25T12:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "bed275069f56",
@@ -349,6 +385,18 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/3088226f-339d-566f-96bd-ba7a6eec35a2",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
+  },
+  {
+   "id": "9aee067d9b17",
+   "theaterId": "regal-meridian",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-25T12:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "4e0338ecd5e1",
@@ -454,6 +502,18 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "d08f52f620ab",
+   "theaterId": "regal-meridian",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-25T13:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "dc2e0779e10e",
    "theaterId": "amc-oak-tree",
    "title": "Avengers: Doomsday",
@@ -504,6 +564,30 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "bc36721240fd",
+   "theaterId": "regal-thornton",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2026-12-25T14:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "38648648da43",
+   "theaterId": "regal-meridian",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-25T14:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "fdae4f5f2baf",
@@ -566,6 +650,20 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
+   "id": "60fa1e640f1b",
+   "theaterId": "regal-thornton",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-25T14:50:00-08:00",
+   "formats": [
+    "RPX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "dd422e94874d",
    "theaterId": "admiral",
    "title": "Avengers: Doomsday",
@@ -602,6 +700,18 @@
    "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37028?siteToken=qnxpcc571jey8whdwrczs2c7g8",
    "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
    "source": "majestic-bay"
+  },
+  {
+   "id": "53db3ac58436",
+   "theaterId": "regal-thornton",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2026-12-25T15:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "b0748cd6fbcb",
@@ -675,6 +785,18 @@
    "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37029?siteToken=qnxpcc571jey8whdwrczs2c7g8",
    "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
    "source": "majestic-bay"
+  },
+  {
+   "id": "8737d1b6eb96",
+   "theaterId": "regal-meridian",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2026-12-25T15:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "e681356950c3",
@@ -849,6 +971,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "04f466d39fba",
+   "theaterId": "regal-meridian",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "normTitle": "hunger games sunrise on the reaping",
+   "start": "2026-12-25T16:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "3ee2d01147f1",
    "theaterId": "regal-thornton",
    "title": "Jumanji: Open World",
@@ -921,6 +1055,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "b1a0cc95210f",
+   "theaterId": "regal-meridian",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-25T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "b5e1c781b577",
    "theaterId": "siff-uptown",
    "title": "Werwulf",
@@ -972,6 +1118,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "b14a62a275bc",
+   "theaterId": "regal-thornton",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2026-12-25T17:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "c9f7e895cf9c",
    "theaterId": "tasveer",
    "title": "The Cycle of Love",
@@ -1006,6 +1164,18 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "dc7141b65535",
+   "theaterId": "regal-meridian",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2026-12-25T17:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "1d316589d01c",
@@ -1085,6 +1255,18 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
+   "id": "9c89b5ffd3ca",
+   "theaterId": "regal-meridian",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-25T18:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "351f74c587c6",
    "theaterId": "amc-oak-tree",
    "title": "Dune: Part Three",
@@ -1109,6 +1291,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "b791b1716dc9",
+   "theaterId": "regal-thornton",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2026-12-25T18:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "0b816498b985",
    "theaterId": "tasveer",
    "title": "King",
@@ -1119,6 +1313,18 @@
    "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/king/4517148/",
    "sourceUrl": "https://filmcenter.tasveer.org/movie/king/",
    "source": "tasveer"
+  },
+  {
+   "id": "6b8e1aad1ec8",
+   "theaterId": "regal-meridian",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2026-12-25T18:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "e1b94dbd3f70",
@@ -1490,6 +1696,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "c9f44c04f0a6",
+   "theaterId": "regal-thornton",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2026-12-25T19:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "1b5787d1942e",
    "theaterId": "siff-uptown",
    "title": "Werwulf",
@@ -1501,6 +1719,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2026-12-25",
    "source": "siff",
    "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "8630ddbac80b",
+   "theaterId": "regal-meridian",
+   "title": "Focker-in-Law",
+   "normTitle": "focker in law",
+   "start": "2026-12-25T19:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "58d9b4ef11e5",
@@ -1529,6 +1759,54 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
+   "id": "7eacd9ea2e96",
+   "theaterId": "regal-thornton",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2026-12-25T20:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "6e1b87d65a53",
+   "theaterId": "regal-meridian",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-25T20:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "27477684b803",
+   "theaterId": "regal-thornton",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2026-12-25T20:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "89e2b36df4c8",
+   "theaterId": "regal-meridian",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-25T20:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "275c18a9e3f6",
    "theaterId": "amc-pacific-place",
    "title": "Avengers: Doomsday",
@@ -1551,6 +1829,18 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "4347be5c4c82",
+   "theaterId": "regal-thornton",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-25T20:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "dd73e1f28b3a",
@@ -1577,6 +1867,30 @@
    "source": "cinemaclock-admiral"
   },
   {
+   "id": "124877a92703",
+   "theaterId": "regal-thornton",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-25T21:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "d7785c3146f6",
+   "theaterId": "regal-meridian",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2026-12-25T21:05:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "6f4a186825f0",
    "theaterId": "crest",
    "title": "Dune: Part Three",
@@ -1601,15 +1915,48 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "96239b04ddfa",
+   "theaterId": "regal-meridian",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2026-12-25T21:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "185477764a0d",
+   "theaterId": "regal-meridian",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2026-12-25T21:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "87aeac933990",
+   "theaterId": "regal-thornton",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2026-12-25T21:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "db467554c2b7",
    "theaterId": "regal-meridian",
    "title": "Avengers: Doomsday",
    "normTitle": "avengers doomsday",
    "start": "2026-12-25T21:20:00-08:00",
-   "formats": [
-    "3D",
-    "4DX"
-   ],
+   "formats": [],
    "tags": [],
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
@@ -1732,6 +2079,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "76daa1092685",
+   "theaterId": "regal-meridian",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2026-12-25T21:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "51769ad10866",
    "theaterId": "admiral",
    "title": "Avengers: Doomsday",
@@ -1766,6 +2125,18 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/6970bee8-3383-5410-9d46-eb422889c3a1",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
+  },
+  {
+   "id": "86422c1b0ef7",
+   "theaterId": "regal-meridian",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-25T21:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "38c86512214e",
@@ -1804,6 +2175,18 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
    "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "fdc5b120cb90",
+   "theaterId": "regal-meridian",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2026-12-25T22:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "86a5b0592354",
@@ -1921,6 +2304,18 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
+   "id": "743a8198936e",
+   "theaterId": "regal-meridian",
+   "title": "Focker-in-Law",
+   "normTitle": "focker in law",
+   "start": "2026-12-25T22:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "adc058a2134d",
    "theaterId": "regal-meridian",
    "title": "The Debut",
@@ -1931,6 +2326,18 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "f35ba9dfc116",
+   "theaterId": "regal-thornton",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2026-12-25T22:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "5504236ccbfd",
@@ -1957,6 +2364,18 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
    "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "4a91bda6b9d5",
+   "theaterId": "regal-meridian",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-25T22:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "d57dd337c058",
@@ -2007,6 +2426,20 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "8355630ed642",
+   "theaterId": "regal-thornton",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-25T23:15:00-08:00",
+   "formats": [
+    "RPX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "3e64faa3473e",
    "theaterId": "regal-meridian",
    "title": "Avengers: Doomsday",
@@ -2031,10 +2464,46 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
+   "id": "a6fc9d7359bb",
+   "theaterId": "regal-meridian",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-25T23:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "99945be97965",
+   "theaterId": "regal-thornton",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2026-12-25T23:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "ce1ce8c95a4b",
    "theaterId": "regal-meridian",
    "title": "Avengers: Doomsday",
    "normTitle": "avengers doomsday",
+   "start": "2026-12-25T23:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "db2a1929ac41",
+   "theaterId": "regal-meridian",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
    "start": "2026-12-25T23:50:00-08:00",
    "formats": [],
    "tags": [],

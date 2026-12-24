@@ -1,6 +1,6 @@
 {
  "date": "2027-01-05",
- "generatedAt": "2026-12-23T19:13:06.615Z",
+ "generatedAt": "2026-12-24T19:03:21.903Z",
  "screenings": [
   {
    "id": "b9f3f133ba4a",
@@ -89,6 +89,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-05",
    "source": "siff",
    "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "cf1050778718",
+   "theaterId": "beacon",
+   "title": "Gimme Shelter",
+   "normTitle": "gimme shelter",
+   "start": "2027-01-05T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/gimme-shelter?showtime=FW7HIMENZQKO4TJCKHTBIC7W",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
   },
   {
    "id": "fbd114b92995",
@@ -186,6 +198,18 @@
    "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37147?siteToken=qnxpcc571jey8whdwrczs2c7g8",
    "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
    "source": "majestic-bay"
+  },
+  {
+   "id": "ea08a30241ba",
+   "theaterId": "beacon",
+   "title": "Taking Off",
+   "normTitle": "taking off",
+   "start": "2027-01-05T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/taking-off?showtime=PBUJK6V4KX6Y6P7JQIFCK24C",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
   },
   {
    "id": "ed20f0b0ba69",

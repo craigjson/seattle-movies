@@ -1,6 +1,6 @@
 {
  "date": "2027-01-04",
- "generatedAt": "2026-12-23T19:13:06.615Z",
+ "generatedAt": "2026-12-24T19:03:21.903Z",
  "screenings": [
   {
    "id": "ff5237ffccc2",
@@ -89,6 +89,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-04",
    "source": "siff",
    "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "6fac39a12774",
+   "theaterId": "beacon",
+   "title": "Only Angels Have Wings",
+   "normTitle": "only angels have wings",
+   "start": "2027-01-04T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/only-angels-have-wings?showtime=VYD53GBEK37TSM3JENSS6JU5",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
   },
   {
    "id": "7fa6b4a3a605",
@@ -199,6 +211,18 @@
    "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37138?siteToken=qnxpcc571jey8whdwrczs2c7g8",
    "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
    "source": "majestic-bay"
+  },
+  {
+   "id": "ef6b8f536e1d",
+   "theaterId": "beacon",
+   "title": "Gimme Shelter",
+   "normTitle": "gimme shelter",
+   "start": "2027-01-04T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/gimme-shelter?showtime=6ZQSQV6U67OHQ5Q2IAR65J6R",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
   },
   {
    "id": "b007a60e11c3",
