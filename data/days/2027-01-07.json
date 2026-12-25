@@ -1,0 +1,275 @@
+{
+ "date": "2027-01-07",
+ "generatedAt": "2026-12-25T18:54:19.257Z",
+ "screenings": [
+  {
+   "id": "2a15358bcc6f",
+   "theaterId": "pacsci-imax",
+   "title": "Blue Whales: Return of the Giants",
+   "normTitle": "blue whales return of the giants",
+   "start": "2027-01-07T12:45:00-08:00",
+   "formats": [
+    "2D",
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/79929/82989",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "317b5d448a3c",
+   "theaterId": "pacsci-imax",
+   "title": "Deep Sky",
+   "normTitle": "deep sky",
+   "start": "2027-01-07T14:15:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/81005/83004",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "a5c2dc56c042",
+   "theaterId": "siff-uptown",
+   "title": "All of a Sudden",
+   "normTitle": "all of a sudden",
+   "start": "2027-01-07T15:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-07",
+   "source": "siff",
+   "info": "Ryusuke Hamaguchi · 2026 · 196 min"
+  },
+  {
+   "id": "e7f182d41395",
+   "theaterId": "majestic-bay",
+   "title": "Club Kid",
+   "normTitle": "club kid",
+   "start": "2027-01-07T15:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37195?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "0e94c1650dc6",
+   "theaterId": "pacsci-imax",
+   "title": "Dune: Part 3",
+   "normTitle": "dune part 3",
+   "start": "2027-01-07T15:45:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/80814/80837",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "e361a46ccec0",
+   "theaterId": "siff-downtown",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-07T15:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/dune-part-three",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-07",
+   "source": "siff",
+   "info": "Denis Villeneuve · 2026 · 150 min"
+  },
+  {
+   "id": "0278ee4a4460",
+   "theaterId": "siff-uptown",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-07T16:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/the-debut",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-07",
+   "source": "siff",
+   "info": "2026"
+  },
+  {
+   "id": "985481456a6f",
+   "theaterId": "siff-uptown",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-07T16:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/werwulf",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-07",
+   "source": "siff",
+   "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "a5263c995573",
+   "theaterId": "beacon",
+   "title": "Gimme Shelter",
+   "normTitle": "gimme shelter",
+   "start": "2027-01-07T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/gimme-shelter?showtime=CHPMUTKPGFUUTY6LYB7B6IYF",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
+  },
+  {
+   "id": "7d60149b9b55",
+   "theaterId": "tasveer",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-07T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "5c832f7edbe3",
+   "theaterId": "tasveer",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-07T16:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "294c4a30e081",
+   "theaterId": "tasveer",
+   "title": "All of a Sudden",
+   "normTitle": "all of a sudden",
+   "start": "2027-01-07T18:25:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "6759498125ad",
+   "theaterId": "siff-uptown",
+   "title": "Artificial",
+   "normTitle": "artificial",
+   "start": "2027-01-07T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/artificial",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-07",
+   "source": "siff",
+   "info": "Luca Guadanigno · 2026 · 140 min"
+  },
+  {
+   "id": "816f3463cac4",
+   "theaterId": "tasveer",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-07T19:05:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "8d578c0ad1ad",
+   "theaterId": "majestic-bay",
+   "title": "Club Kid",
+   "normTitle": "club kid",
+   "start": "2027-01-07T19:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37198?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "152433d99e4b",
+   "theaterId": "siff-uptown",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-07T19:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/the-debut",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-07",
+   "source": "siff",
+   "info": "2026"
+  },
+  {
+   "id": "1a4dc7664bb5",
+   "theaterId": "beacon",
+   "title": "Eggshells",
+   "normTitle": "eggshells",
+   "start": "2027-01-07T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/eggshells?showtime=UNIRKCH47DYGLMHQS72UZXGA",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
+  },
+  {
+   "id": "5bd830c34723",
+   "theaterId": "pacsci-imax",
+   "title": "Dune: Part 3",
+   "normTitle": "dune part 3",
+   "start": "2027-01-07T19:30:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/80814/80853",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "431afdcb31d6",
+   "theaterId": "siff-downtown",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-07T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/dune-part-three",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-07",
+   "source": "siff",
+   "info": "Denis Villeneuve · 2026 · 150 min"
+  },
+  {
+   "id": "512b9443c06f",
+   "theaterId": "siff-uptown",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-07T19:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/werwulf",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-07",
+   "source": "siff",
+   "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "88a8348a2440",
+   "theaterId": "tasveer",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-07T19:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  }
+ ]
+}

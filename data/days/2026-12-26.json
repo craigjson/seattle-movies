@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generatedAt": "2026-12-24T19:03:21.903Z",
+ "generatedAt": "2026-12-25T18:54:19.257Z",
  "screenings": [
   {
    "id": "7642481ce1b2",
@@ -146,9 +146,10 @@
    "start": "2026-12-26T11:00:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://thebeacon.film/calendar/movie/fanny-and-alexander?showtime=HFH4V5VILKNSPTD4R3TARKEN",
+   "ticketUrl": "https://thebeacon.film/calendar/movie/fanny-and-alexander",
    "sourceUrl": "https://thebeacon.film/calendar",
-   "source": "beacon"
+   "source": "beacon",
+   "note": "Sold out"
   },
   {
    "id": "f170ea9e7b39",
@@ -982,7 +983,8 @@
    "tags": [],
    "ticketUrl": "https://my.pacificsciencecenter.org/80814/80827",
    "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
-   "source": "pacsci"
+   "source": "pacsci",
+   "note": "Sold out"
   },
   {
    "id": "362f78f1f405",
