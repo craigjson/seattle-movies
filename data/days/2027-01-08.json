@@ -1,0 +1,120 @@
+{
+ "date": "2027-01-08",
+ "generatedAt": "2026-12-26T17:47:00.563Z",
+ "screenings": [
+  {
+   "id": "ae50abefb124",
+   "theaterId": "majestic-bay",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-08T15:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37155?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "9b1a4d84b5b4",
+   "theaterId": "siff-uptown",
+   "title": "Artificial",
+   "normTitle": "artificial",
+   "start": "2027-01-08T16:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/artificial",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-08",
+   "source": "siff",
+   "info": "Luca Guadanigno · 2026 · 140 min"
+  },
+  {
+   "id": "3ccfa8aef90e",
+   "theaterId": "siff-uptown",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-08T16:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/the-debut",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-08",
+   "source": "siff",
+   "info": "2026"
+  },
+  {
+   "id": "6ef49c2ac581",
+   "theaterId": "siff-uptown",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-08T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/werwulf",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-08",
+   "source": "siff",
+   "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "9f1d256c36b8",
+   "theaterId": "beacon",
+   "title": "Eros + Massacre",
+   "normTitle": "eros massacre",
+   "start": "2027-01-08T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/eros-massacre?showtime=OL2ZWI5SELDWGQZ7MR6KFWTG",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
+  },
+  {
+   "id": "0131f164883b",
+   "theaterId": "siff-uptown",
+   "title": "Artificial",
+   "normTitle": "artificial",
+   "start": "2027-01-08T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/artificial",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-08",
+   "source": "siff",
+   "info": "Luca Guadanigno · 2026 · 140 min"
+  },
+  {
+   "id": "361c459d4cdb",
+   "theaterId": "majestic-bay",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-08T19:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37158?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "595e85c7063c",
+   "theaterId": "siff-uptown",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-08T19:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/the-debut",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-08",
+   "source": "siff",
+   "info": "2026"
+  },
+  {
+   "id": "6ad8079c5dc5",
+   "theaterId": "siff-uptown",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-08T19:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/werwulf",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-08",
+   "source": "siff",
+   "info": "Robert Eggers · 2026 · 120 min"
+  }
+ ]
+}

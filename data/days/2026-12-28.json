@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generatedAt": "2026-12-25T18:54:19.257Z",
+ "generatedAt": "2026-12-26T17:47:00.563Z",
  "screenings": [
   {
    "id": "2b0f985b58c7",
@@ -899,9 +899,9 @@
    "start": "2026-12-28T15:40:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/avengers-doomsday/4517171/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/avengers-doomsday/",
+   "source": "tasveer"
   },
   {
    "id": "19b81d0940ae",
@@ -999,9 +999,9 @@
    "start": "2026-12-28T15:50:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/the-debut/4517176/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/the-debut/",
+   "source": "tasveer"
   },
   {
    "id": "02f72826bca9",
@@ -1233,9 +1233,9 @@
    "start": "2026-12-28T17:15:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/filipiana/4550588/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/filipiana/",
+   "source": "tasveer"
   },
   {
    "id": "508e6403b48a",
@@ -1376,6 +1376,18 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
+   "id": "58d19b59880e",
+   "theaterId": "tasveer",
+   "title": "King",
+   "normTitle": "king",
+   "start": "2026-12-28T18:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/king/4517174/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/king/",
+   "source": "tasveer"
+  },
+  {
    "id": "60709cbc37bc",
    "theaterId": "admiral",
    "title": "Avengers: Doomsday",
@@ -1506,9 +1518,9 @@
    "start": "2026-12-28T18:50:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/avengers-doomsday/4517173/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/avengers-doomsday/",
+   "source": "tasveer"
   },
   {
    "id": "7db5261f079d",
@@ -1770,9 +1782,9 @@
    "start": "2026-12-28T19:30:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/the-debut/4517178/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/the-debut/",
+   "source": "tasveer"
   },
   {
    "id": "215d365ff48b",
