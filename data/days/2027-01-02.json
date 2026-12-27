@@ -1,7 +1,167 @@
 {
  "date": "2027-01-02",
- "generatedAt": "2026-12-26T17:47:00.563Z",
+ "generatedAt": "2026-12-27T18:10:32.646Z",
  "screenings": [
+  {
+   "id": "c5d6f6afa32e",
+   "theaterId": "amc-pacific-place",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-02T09:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "63e55a1d5e1f",
+   "theaterId": "amc-pacific-place",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-02T10:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "bd5e1908fe82",
+   "theaterId": "amc-pacific-place",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-02T10:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "5c70f572b302",
+   "theaterId": "amc-pacific-place",
+   "title": "Pendulum",
+   "normTitle": "pendulum",
+   "start": "2027-01-02T10:05:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "7e2d1ce9a4b4",
+   "theaterId": "amc-pacific-place",
+   "title": "Mr. Irrelevant",
+   "normTitle": "mr irrelevant",
+   "start": "2027-01-02T10:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "96302484979d",
+   "theaterId": "amc-oak-tree",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-02T10:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "a945a3d163a4",
+   "theaterId": "amc-oak-tree",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-02T10:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "8d06cbef9d57",
+   "theaterId": "amc-pacific-place",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T10:15:00-08:00",
+   "formats": [
+    "3D"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "3c4fe8902a57",
+   "theaterId": "amc-oak-tree",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T10:30:00-08:00",
+   "formats": [
+    "3D"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "7d91a8cfcfef",
+   "theaterId": "amc-oak-tree",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-02T10:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "5e718e22e897",
+   "theaterId": "amc-pacific-place",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-02T10:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "a4901f9f0f69",
+   "theaterId": "amc-pacific-place",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-02T11:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "eab93cb6781a",
+   "theaterId": "amc-oak-tree",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-02T11:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
   {
    "id": "61544107e7a7",
    "theaterId": "majestic-bay",
@@ -13,6 +173,30 @@
    "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37094?siteToken=qnxpcc571jey8whdwrczs2c7g8",
    "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
    "source": "majestic-bay"
+  },
+  {
+   "id": "16c4f4799b7e",
+   "theaterId": "amc-oak-tree",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T11:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "c5033830ef62",
+   "theaterId": "amc-pacific-place",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T11:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "748f65a933b4",
@@ -39,6 +223,18 @@
    "source": "majestic-bay"
   },
   {
+   "id": "3f3723229ea8",
+   "theaterId": "admiral",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-02T12:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
    "id": "9aacb55a4242",
    "theaterId": "pacsci-imax",
    "title": "Dune: Part 3",
@@ -53,6 +249,30 @@
    "source": "pacsci"
   },
   {
+   "id": "f49fb71f9c8f",
+   "theaterId": "regal-thornton",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T12:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "d5b88e0446e0",
+   "theaterId": "admiral",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T12:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
    "id": "826badfcbc64",
    "theaterId": "siff-uptown",
    "title": "All of a Sudden",
@@ -64,6 +284,30 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-02",
    "source": "siff",
    "info": "Ryusuke Hamaguchi · 2026 · 196 min"
+  },
+  {
+   "id": "2bddc72c4a61",
+   "theaterId": "admiral",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-02T12:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
+   "id": "ccd965f9a7a3",
+   "theaterId": "amc-pacific-place",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-02T12:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "411ccb661d4a",
@@ -104,6 +348,30 @@
    "source": "crest"
   },
   {
+   "id": "35fdd03c5197",
+   "theaterId": "admiral",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-02T12:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
+   "id": "7490edf63a34",
+   "theaterId": "amc-pacific-place",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-02T12:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "a7142d2045f3",
    "theaterId": "siff-uptown",
    "title": "Werwulf",
@@ -115,6 +383,148 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-02",
    "source": "siff",
    "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "e7b0533094b6",
+   "theaterId": "amc-pacific-place",
+   "title": "Pendulum",
+   "normTitle": "pendulum",
+   "start": "2027-01-02T12:50:00-08:00",
+   "formats": [
+    "subtitled"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "3945a72c6bd5",
+   "theaterId": "amc-oak-tree",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-02T13:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "46ed69da2cda",
+   "theaterId": "amc-pacific-place",
+   "title": "Mr. Irrelevant",
+   "normTitle": "mr irrelevant",
+   "start": "2027-01-02T13:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "2c9fd260cc43",
+   "theaterId": "amc-oak-tree",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-02T13:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "7ba83efe904b",
+   "theaterId": "amc-pacific-place",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T13:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "4343bc8fe392",
+   "theaterId": "amc-oak-tree",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-02T13:40:00-08:00",
+   "formats": [
+    "3D"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "b1fd5d310b85",
+   "theaterId": "amc-pacific-place",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-02T13:45:00-08:00",
+   "formats": [
+    "3D"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "46d79444d410",
+   "theaterId": "amc-oak-tree",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T14:00:00-08:00",
+   "formats": [
+    "3D"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "9b38835c13e4",
+   "theaterId": "amc-pacific-place",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-02T14:00:00-08:00",
+   "formats": [
+    "subtitled"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "f048be235b6c",
+   "theaterId": "amc-pacific-place",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-02T14:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "6a0cf6c62569",
+   "theaterId": "amc-oak-tree",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-02T14:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
   },
   {
    "id": "03fe052c8731",
@@ -129,6 +539,20 @@
    "source": "majestic-bay"
   },
   {
+   "id": "9b377474aa80",
+   "theaterId": "regal-thornton",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T14:45:00-08:00",
+   "formats": [
+    "RPX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "e1c8978754a1",
    "theaterId": "majestic-bay",
    "title": "Dune: Part Three",
@@ -139,6 +563,42 @@
    "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37098?siteToken=qnxpcc571jey8whdwrczs2c7g8",
    "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
    "source": "majestic-bay"
+  },
+  {
+   "id": "6cfcf882e82d",
+   "theaterId": "admiral",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-02T15:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
+   "id": "bcaf78a96433",
+   "theaterId": "amc-oak-tree",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T15:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "20ae086db4d3",
+   "theaterId": "amc-pacific-place",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T15:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "5c056c801ab2",
@@ -166,6 +626,66 @@
    "info": "Ryusuke Hamaguchi · 2026 · 196 min"
   },
   {
+   "id": "bf8995a4d6d9",
+   "theaterId": "admiral",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-02T15:25:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
+   "id": "d689c49c7f7a",
+   "theaterId": "admiral",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T15:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
+   "id": "9ecb8fc56153",
+   "theaterId": "amc-pacific-place",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-02T15:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "7548db2f8396",
+   "theaterId": "amc-pacific-place",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-02T15:35:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "ba0586e1ecfd",
+   "theaterId": "admiral",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-02T15:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
    "id": "bc2eb6a928eb",
    "theaterId": "pacsci-imax",
    "title": "Dune: Part 3",
@@ -178,6 +698,18 @@
    "ticketUrl": "https://my.pacificsciencecenter.org/80814/80834",
    "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
    "source": "pacsci"
+  },
+  {
+   "id": "05dcf9988012",
+   "theaterId": "regal-thornton",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T15:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "10bf12935c0e",
@@ -218,6 +750,72 @@
    "info": "2026"
   },
   {
+   "id": "a9a786d39b19",
+   "theaterId": "amc-pacific-place",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-02T16:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "19d9d7c57a92",
+   "theaterId": "amc-pacific-place",
+   "title": "Mr. Irrelevant",
+   "normTitle": "mr irrelevant",
+   "start": "2027-01-02T16:10:00-08:00",
+   "formats": [
+    "subtitled"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "6393d4f7e39c",
+   "theaterId": "amc-pacific-place",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T16:15:00-08:00",
+   "formats": [
+    "3D"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "5bcef77f2f55",
+   "theaterId": "amc-oak-tree",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-02T16:20:00-08:00",
+   "formats": [
+    "subtitled"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "ab5165316d6b",
+   "theaterId": "amc-oak-tree",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-02T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
    "id": "ab596a9788ac",
    "theaterId": "siff-uptown",
    "title": "Werwulf",
@@ -243,6 +841,18 @@
    "source": "cinemaclock-tasveer"
   },
   {
+   "id": "8fe73030b91e",
+   "theaterId": "amc-pacific-place",
+   "title": "Pendulum",
+   "normTitle": "pendulum",
+   "start": "2027-01-02T16:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "5530275bda63",
    "theaterId": "tasveer",
    "title": "The Debut",
@@ -253,6 +863,80 @@
    "ticketUrl": "https://filmcenter.tasveer.org/home",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
    "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "3f48728fc067",
+   "theaterId": "amc-oak-tree",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-02T16:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "02561a1726d9",
+   "theaterId": "amc-pacific-place",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-02T16:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "6ba7b0dad44f",
+   "theaterId": "amc-oak-tree",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T18:00:00-08:00",
+   "formats": [
+    "3D"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "928ab54aa8ed",
+   "theaterId": "amc-pacific-place",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-02T18:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "50f948b85cb0",
+   "theaterId": "amc-oak-tree",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-02T18:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "d3205d51e2e4",
+   "theaterId": "amc-pacific-place",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-02T18:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "11807d62e88b",
@@ -279,6 +963,56 @@
    "source": "cinemaclock-tasveer"
   },
   {
+   "id": "b0ca28a5aecb",
+   "theaterId": "admiral",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T18:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
+   "id": "31da34bdb497",
+   "theaterId": "admiral",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-02T18:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
+   "id": "4e005213653b",
+   "theaterId": "amc-pacific-place",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-02T18:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "8d859d7b9117",
+   "theaterId": "regal-thornton",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T18:30:00-08:00",
+   "formats": [
+    "RPX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "96eadd18bc1d",
    "theaterId": "majestic-bay",
    "title": "Dune: Part Three",
@@ -289,6 +1023,30 @@
    "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37101?siteToken=qnxpcc571jey8whdwrczs2c7g8",
    "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
    "source": "majestic-bay"
+  },
+  {
+   "id": "c05ddec4e1fa",
+   "theaterId": "admiral",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-02T18:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
+   "id": "4ffdcdb85cc4",
+   "theaterId": "admiral",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-02T18:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
   },
   {
    "id": "8729394b468f",
@@ -316,6 +1074,30 @@
    "source": "majestic-bay"
   },
   {
+   "id": "d996b1e3d37c",
+   "theaterId": "amc-oak-tree",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "18f94a2f82a0",
+   "theaterId": "amc-pacific-place",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "b1fc4addd7aa",
    "theaterId": "tasveer",
    "title": "Avengers: Doomsday",
@@ -326,6 +1108,18 @@
    "ticketUrl": "https://filmcenter.tasveer.org/home",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
    "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "8cbf3702f772",
+   "theaterId": "amc-pacific-place",
+   "title": "Mr. Irrelevant",
+   "normTitle": "mr irrelevant",
+   "start": "2027-01-02T19:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "8dd09c1f0a6f",
@@ -340,6 +1134,44 @@
    "source": "crest"
   },
   {
+   "id": "f48fb25a5370",
+   "theaterId": "amc-pacific-place",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-02T19:20:00-08:00",
+   "formats": [
+    "3D"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "399c38ae58ae",
+   "theaterId": "amc-pacific-place",
+   "title": "Pendulum",
+   "normTitle": "pendulum",
+   "start": "2027-01-02T19:25:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "5106e38bda7f",
+   "theaterId": "amc-oak-tree",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-02T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
    "id": "223d755aa223",
    "theaterId": "pacsci-imax",
    "title": "Dune: Part 3",
@@ -352,6 +1184,18 @@
    "ticketUrl": "https://my.pacificsciencecenter.org/80814/80850",
    "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
    "source": "pacsci"
+  },
+  {
+   "id": "91ec60515fb7",
+   "theaterId": "regal-thornton",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "6c1141566915",
@@ -380,6 +1224,20 @@
    "info": "2026"
   },
   {
+   "id": "b78e8d87c3bc",
+   "theaterId": "amc-oak-tree",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-02T19:40:00-08:00",
+   "formats": [
+    "3D"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
    "id": "e89ef4ebdf4a",
    "theaterId": "tasveer",
    "title": "The Debut",
@@ -390,6 +1248,18 @@
    "ticketUrl": "https://filmcenter.tasveer.org/home",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
    "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "bf219d894337",
+   "theaterId": "amc-pacific-place",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-02T19:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "005117aba440",
@@ -405,6 +1275,128 @@
    "info": "Robert Eggers · 2026 · 120 min"
   },
   {
+   "id": "3f8f3a0cb767",
+   "theaterId": "amc-oak-tree",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-02T20:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "12eb92228c89",
+   "theaterId": "amc-pacific-place",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T20:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "a874a08e6fd7",
+   "theaterId": "regal-thornton",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T20:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "5adbe572f79e",
+   "theaterId": "admiral",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-02T20:55:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
+   "id": "aafffc78df80",
+   "theaterId": "amc-pacific-place",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-02T21:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "b869599ad79e",
+   "theaterId": "amc-oak-tree",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T21:30:00-08:00",
+   "formats": [
+    "3D"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "cd488831a82a",
+   "theaterId": "amc-pacific-place",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-02T21:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "3ac234b1098a",
+   "theaterId": "amc-pacific-place",
+   "title": "Mr. Irrelevant",
+   "normTitle": "mr irrelevant",
+   "start": "2027-01-02T21:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "29423e870573",
+   "theaterId": "admiral",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-02T21:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
+   "id": "03a46a1af706",
+   "theaterId": "amc-oak-tree",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-02T21:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
    "id": "86930c06ff0d",
    "theaterId": "majestic-bay",
    "title": "Avengers: Doomsday",
@@ -415,6 +1407,44 @@
    "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37103?siteToken=qnxpcc571jey8whdwrczs2c7g8",
    "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
    "source": "majestic-bay"
+  },
+  {
+   "id": "1a3bcb07849a",
+   "theaterId": "admiral",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T21:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
+   "id": "f72a8f07f03d",
+   "theaterId": "admiral",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-02T22:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
+   "id": "c2f112cc781f",
+   "theaterId": "amc-pacific-place",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T22:00:00-08:00",
+   "formats": [
+    "3D"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "307ef29f315b",
@@ -429,6 +1459,18 @@
    "source": "majestic-bay"
   },
   {
+   "id": "2971120ac431",
+   "theaterId": "amc-pacific-place",
+   "title": "Pendulum",
+   "normTitle": "pendulum",
+   "start": "2027-01-02T22:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "a87bb6ee6217",
    "theaterId": "majestic-bay",
    "title": "Club Kid",
@@ -439,6 +1481,96 @@
    "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37105?siteToken=qnxpcc571jey8whdwrczs2c7g8",
    "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
    "source": "majestic-bay"
+  },
+  {
+   "id": "008bf88c9013",
+   "theaterId": "regal-thornton",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T22:15:00-08:00",
+   "formats": [
+    "RPX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "ea9a8d22f87f",
+   "theaterId": "amc-pacific-place",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-02T22:20:00-08:00",
+   "formats": [
+    "3D"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "aaeaf8e2cce0",
+   "theaterId": "amc-oak-tree",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T22:30:00-08:00",
+   "formats": [
+    "subtitled"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "74e6f83671af",
+   "theaterId": "amc-oak-tree",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-02T22:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "85b2f97797b1",
+   "theaterId": "amc-pacific-place",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-02T22:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "0702a2939ebf",
+   "theaterId": "amc-oak-tree",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-02T22:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "41af4b430e37",
+   "theaterId": "amc-oak-tree",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-02T22:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
   }
  ]
 }

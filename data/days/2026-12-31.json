@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generatedAt": "2026-12-26T17:47:00.563Z",
+ "generatedAt": "2026-12-27T18:10:32.646Z",
  "screenings": [
   {
    "id": "dfe51089ff6c",
@@ -35,6 +35,18 @@
    "formats": [
     "3D"
    ],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "a4db896e82b6",
+   "theaterId": "amc-oak-tree",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2026-12-31T10:30:00-08:00",
+   "formats": [],
    "tags": [],
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
@@ -312,6 +324,18 @@
    "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
    "source": "cinemaclock-admiral"
+  },
+  {
+   "id": "c866e8413f35",
+   "theaterId": "amc-oak-tree",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2026-12-31T12:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
   },
   {
    "id": "17e8249678c5",
@@ -787,6 +811,18 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "078194ce2827",
+   "theaterId": "amc-oak-tree",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2026-12-31T15:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
   },
   {
    "id": "bb4c67e02e68",
@@ -1272,6 +1308,18 @@
    "source": "cinemaclock-admiral"
   },
   {
+   "id": "b670e1eec283",
+   "theaterId": "amc-oak-tree",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2026-12-31T18:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
    "id": "1fab384cdb77",
    "theaterId": "amc-pacific-place",
    "title": "Dune: Part Three",
@@ -1506,6 +1554,18 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "10d2e730a6c5",
+   "theaterId": "amc-pacific-place",
+   "title": "King",
+   "normTitle": "king",
+   "start": "2026-12-31T19:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "d8b76a10a89c",
    "theaterId": "amc-oak-tree",
    "title": "Jumanji: Open World",
@@ -1693,6 +1753,18 @@
    "theaterId": "amc-oak-tree",
    "title": "Dune: Part Three",
    "normTitle": "dune part three",
+   "start": "2026-12-31T21:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
+   "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "267c2110cb20",
+   "theaterId": "amc-oak-tree",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
    "start": "2026-12-31T21:45:00-08:00",
    "formats": [],
    "tags": [],

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generatedAt": "2026-12-26T17:47:00.563Z",
+ "generatedAt": "2026-12-27T18:10:32.646Z",
  "screenings": [
   {
    "id": "2b0f985b58c7",
@@ -1212,6 +1212,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "0cf5cfd0143a",
+   "theaterId": "regal-meridian",
+   "title": "King",
+   "normTitle": "king",
+   "start": "2026-12-28T16:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "411d5ce32285",
    "theaterId": "amc-pacific-place",
    "title": "Avengers: Doomsday",
@@ -2100,6 +2112,18 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "b2591ea355d5",
+   "theaterId": "regal-meridian",
+   "title": "King",
+   "normTitle": "king",
+   "start": "2026-12-28T21:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "02939be68a91",
    "theaterId": "regal-thornton",
    "title": "Dune: Part Three",
@@ -2166,6 +2190,18 @@
    "theaterId": "amc-pacific-place",
    "title": "Dune: Part Three",
    "normTitle": "dune part three",
+   "start": "2026-12-28T21:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "bb8ef6edc4cc",
+   "theaterId": "amc-pacific-place",
+   "title": "King",
+   "normTitle": "king",
    "start": "2026-12-28T21:45:00-08:00",
    "formats": [],
    "tags": [],
@@ -2270,6 +2306,18 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "31e262ca15de",
+   "theaterId": "regal-meridian",
+   "title": "King",
+   "normTitle": "king",
+   "start": "2026-12-28T22:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "58c5d996af6a",

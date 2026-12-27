@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generatedAt": "2026-12-26T17:47:00.563Z",
+ "generatedAt": "2026-12-27T18:10:32.646Z",
  "screenings": [
   {
    "id": "b1bb9681ca8c",
@@ -626,6 +626,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "a9d752a705f0",
+   "theaterId": "regal-meridian",
+   "title": "King",
+   "normTitle": "king",
+   "start": "2026-12-27T13:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "58fcadc0a40b",
    "theaterId": "regal-meridian",
    "title": "The Angry Birds Movie 3",
@@ -986,7 +998,8 @@
    "tags": [],
    "ticketUrl": "https://my.pacificsciencecenter.org/80814/80828",
    "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
-   "source": "pacsci"
+   "source": "pacsci",
+   "note": "Sold out"
   },
   {
    "id": "5c631c9dccd3",
@@ -1522,6 +1535,18 @@
    "source": "cinemaclock-admiral"
   },
   {
+   "id": "5fe610f3726b",
+   "theaterId": "regal-meridian",
+   "title": "King",
+   "normTitle": "king",
+   "start": "2026-12-27T18:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "33fe35a3e619",
    "theaterId": "admiral",
    "title": "Jumanji: Open World",
@@ -1916,18 +1941,6 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
-   "id": "67d981d35dc8",
-   "theaterId": "amc-oak-tree",
-   "title": "The Debut",
-   "normTitle": "debut",
-   "start": "2026-12-27T20:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
-   "source": "cinemaclock-amc-oak-tree"
-  },
-  {
    "id": "534f72df8481",
    "theaterId": "amc-pacific-place",
    "title": "Dune: Part Three",
@@ -2028,6 +2041,18 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "0ed4748c9f68",
+   "theaterId": "amc-pacific-place",
+   "title": "King",
+   "normTitle": "king",
+   "start": "2026-12-27T20:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "5264cee044e4",
    "theaterId": "regal-meridian",
    "title": "Jumanji: Open World",
@@ -2050,6 +2075,18 @@
    "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
    "source": "cinemaclock-admiral"
+  },
+  {
+   "id": "283cb0c72f6c",
+   "theaterId": "regal-meridian",
+   "title": "King",
+   "normTitle": "king",
+   "start": "2026-12-27T21:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "cbd3a8495402",
@@ -2294,6 +2331,18 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "0d2a9e689109",
+   "theaterId": "regal-meridian",
+   "title": "King",
+   "normTitle": "king",
+   "start": "2026-12-27T22:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "17994eb1523e",
