@@ -1,6 +1,6 @@
 {
  "date": "2027-01-07",
- "generatedAt": "2026-12-27T18:10:32.646Z",
+ "generatedAt": "2026-12-28T22:50:09.871Z",
  "screenings": [
   {
    "id": "2a15358bcc6f",
@@ -45,10 +45,10 @@
    "info": "Ryusuke Hamaguchi · 2026 · 196 min"
   },
   {
-   "id": "e7f182d41395",
+   "id": "0b8d7e39d397",
    "theaterId": "majestic-bay",
-   "title": "Club Kid",
-   "normTitle": "club kid",
+   "title": "The Debut",
+   "normTitle": "debut",
    "start": "2027-01-07T15:45:00-08:00",
    "formats": [],
    "tags": [],
@@ -183,10 +183,10 @@
    "source": "cinemaclock-tasveer"
   },
   {
-   "id": "8d578c0ad1ad",
+   "id": "99a3e0054cf5",
    "theaterId": "majestic-bay",
-   "title": "Club Kid",
-   "normTitle": "club kid",
+   "title": "The Debut",
+   "normTitle": "debut",
    "start": "2027-01-07T19:15:00-08:00",
    "formats": [],
    "tags": [],

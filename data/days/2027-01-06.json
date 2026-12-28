@@ -1,6 +1,6 @@
 {
  "date": "2027-01-06",
- "generatedAt": "2026-12-27T18:10:32.646Z",
+ "generatedAt": "2026-12-28T22:50:09.871Z",
  "screenings": [
   {
    "id": "7f10b9e51882",
@@ -30,6 +30,30 @@
    "ticketUrl": "https://my.pacificsciencecenter.org/81005/83003",
    "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
    "source": "pacsci"
+  },
+  {
+   "id": "9f4f758705bc",
+   "theaterId": "majestic-bay",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-06T15:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37187?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "053de63a34e7",
+   "theaterId": "majestic-bay",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-06T15:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37189?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
   },
   {
    "id": "618103e62510",
@@ -169,6 +193,18 @@
    "ticketUrl": "https://filmcenter.tasveer.org/home",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
    "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "d3872873ec87",
+   "theaterId": "majestic-bay",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-06T18:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37191?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
   },
   {
    "id": "2272fb19378b",

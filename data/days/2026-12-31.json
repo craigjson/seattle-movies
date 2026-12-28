@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generatedAt": "2026-12-27T18:10:32.646Z",
+ "generatedAt": "2026-12-28T22:50:09.871Z",
  "screenings": [
   {
    "id": "dfe51089ff6c",
@@ -127,6 +127,18 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
+   "id": "b437f800dd80",
+   "theaterId": "amc-pacific-place",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2026-12-31T11:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "2b7bd88bf955",
    "theaterId": "amc-pacific-place",
    "title": "Dune: Part Three",
@@ -199,6 +211,18 @@
    "ticketUrl": "https://my.pacificsciencecenter.org/80814/83126",
    "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
    "source": "pacsci"
+  },
+  {
+   "id": "5d30662ee93c",
+   "theaterId": "regal-meridian",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2026-12-31T12:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "49fd758a027d",
@@ -485,6 +509,20 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
+   "id": "2a6ad3b3cb4e",
+   "theaterId": "amc-pacific-place",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2026-12-31T13:30:00-08:00",
+   "formats": [
+    "subtitled"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "a32e40921de4",
    "theaterId": "amc-pacific-place",
    "title": "The Angry Birds Movie 3",
@@ -659,6 +697,18 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "568d44ff9dc4",
+   "theaterId": "regal-meridian",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2026-12-31T15:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "af6ba42ab977",
@@ -971,6 +1021,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "b4bc47348ef4",
+   "theaterId": "amc-pacific-place",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2026-12-31T16:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "2f81f33a3352",
    "theaterId": "amc-pacific-place",
    "title": "The Debut",
@@ -1070,6 +1132,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "5b2a30bd94f2",
+   "theaterId": "regal-meridian",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2026-12-31T17:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "9a46ce31f386",
    "theaterId": "amc-oak-tree",
    "title": "The Debut",
@@ -1106,6 +1180,18 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "548464d21f59",
+   "theaterId": "regal-meridian",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2026-12-31T18:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "b87a8df31312",
@@ -1432,6 +1518,18 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
+   "id": "3b920031e186",
+   "theaterId": "amc-pacific-place",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2026-12-31T19:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "92897a3f1ba5",
    "theaterId": "majestic-bay",
    "title": "Club Kid",
@@ -1566,6 +1664,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "de262b5c8de6",
+   "theaterId": "regal-meridian",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2026-12-31T20:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "d8b76a10a89c",
    "theaterId": "amc-oak-tree",
    "title": "Jumanji: Open World",
@@ -1616,6 +1726,18 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "fb1151143312",
+   "theaterId": "regal-meridian",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2026-12-31T21:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "c10279cdd0c2",
@@ -1845,6 +1967,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "8fa3037c043a",
+   "theaterId": "regal-meridian",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2026-12-31T22:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "4e755d9c6ec3",
    "theaterId": "amc-pacific-place",
    "title": "Pendulum",
@@ -1882,6 +2016,18 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "4ee89cd160b4",
+   "theaterId": "amc-pacific-place",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2026-12-31T22:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "af89ff015487",

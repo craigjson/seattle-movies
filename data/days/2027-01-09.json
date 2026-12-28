@@ -1,6 +1,6 @@
 {
  "date": "2027-01-09",
- "generatedAt": "2026-12-27T18:10:32.646Z",
+ "generatedAt": "2026-12-28T22:50:09.871Z",
  "screenings": [
   {
    "id": "85d1bb5f7089",
@@ -130,6 +130,18 @@
    "info": "2026"
   },
   {
+   "id": "ecdbfb06b563",
+   "theaterId": "tasveer",
+   "title": "Artificial",
+   "normTitle": "artificial",
+   "start": "2027-01-09T16:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
    "id": "db83e337456c",
    "theaterId": "siff-uptown",
    "title": "Werwulf",
@@ -141,6 +153,30 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-09",
    "source": "siff",
    "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "d521fa1e6fa9",
+   "theaterId": "tasveer",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-09T16:55:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "304ec154319d",
+   "theaterId": "tasveer",
+   "title": "All of a Sudden",
+   "normTitle": "all of a sudden",
+   "start": "2027-01-09T18:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "8deac7840f44",
@@ -193,6 +229,18 @@
    "info": "2026"
   },
   {
+   "id": "086bd3a8e7b8",
+   "theaterId": "tasveer",
+   "title": "Artificial",
+   "normTitle": "artificial",
+   "start": "2027-01-09T19:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
    "id": "fe488e0b1c23",
    "theaterId": "siff-uptown",
    "title": "Werwulf",
@@ -204,6 +252,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-09",
    "source": "siff",
    "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "39779e8661cd",
+   "theaterId": "tasveer",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-09T19:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "2a507f8992a9",

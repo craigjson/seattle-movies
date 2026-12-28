@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "generatedAt": "2026-12-27T18:10:32.646Z",
+ "generatedAt": "2026-12-28T22:50:09.871Z",
  "screenings": [
   {
    "id": "c5d6f6afa32e",
@@ -127,6 +127,18 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
+   "id": "0fc010c2dacc",
+   "theaterId": "amc-pacific-place",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-02T10:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "5e718e22e897",
    "theaterId": "amc-pacific-place",
    "title": "Jumanji: Open World",
@@ -247,6 +259,18 @@
    "ticketUrl": "https://my.pacificsciencecenter.org/80814/83128",
    "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
    "source": "pacsci"
+  },
+  {
+   "id": "ff923ed1dff2",
+   "theaterId": "regal-meridian",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T12:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "f49fb71f9c8f",
@@ -445,6 +469,30 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "c61999a2a859",
+   "theaterId": "amc-pacific-place",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-02T13:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "f4ce370cde4f",
+   "theaterId": "regal-meridian",
+   "title": "Pendulum",
+   "normTitle": "pendulum",
+   "start": "2027-01-02T13:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "4343bc8fe392",
@@ -662,6 +710,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "c8e3e15a57a1",
+   "theaterId": "regal-meridian",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T15:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "7548db2f8396",
    "theaterId": "amc-pacific-place",
    "title": "Jumanji: Open World",
@@ -762,6 +822,21 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "7099061ac660",
+   "theaterId": "regal-meridian",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T16:00:00-08:00",
+   "formats": [
+    "3D",
+    "4DX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "19d9d7c57a92",
    "theaterId": "amc-pacific-place",
    "title": "Mr. Irrelevant",
@@ -804,6 +879,18 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
+   "id": "1d148eafd1bc",
+   "theaterId": "regal-meridian",
+   "title": "Pendulum",
+   "normTitle": "pendulum",
+   "start": "2027-01-02T16:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "ab5165316d6b",
    "theaterId": "amc-oak-tree",
    "title": "The Debut",
@@ -814,6 +901,18 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
    "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "0545ee9ab0c9",
+   "theaterId": "amc-pacific-place",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-02T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "ab596a9788ac",
@@ -1098,6 +1197,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "73a84f4becb6",
+   "theaterId": "regal-meridian",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "b1fc4addd7aa",
    "theaterId": "tasveer",
    "title": "Avengers: Doomsday",
@@ -1132,6 +1243,18 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/8c9c14b6-b7a8-55b1-b028-904ec8692fec",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
+  },
+  {
+   "id": "5657b9b59e4b",
+   "theaterId": "regal-meridian",
+   "title": "Pendulum",
+   "normTitle": "pendulum",
+   "start": "2027-01-02T19:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "f48fb25a5370",
@@ -1172,6 +1295,18 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
+   "id": "d36965e79bfc",
+   "theaterId": "amc-pacific-place",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-02T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "223d755aa223",
    "theaterId": "pacsci-imax",
    "title": "Dune: Part 3",
@@ -1184,6 +1319,21 @@
    "ticketUrl": "https://my.pacificsciencecenter.org/80814/80850",
    "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
    "source": "pacsci"
+  },
+  {
+   "id": "a6dedcfefbb9",
+   "theaterId": "regal-meridian",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T19:30:00-08:00",
+   "formats": [
+    "3D",
+    "4DX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "91ec60515fb7",
@@ -1397,18 +1547,6 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
-   "id": "86930c06ff0d",
-   "theaterId": "majestic-bay",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
-   "start": "2027-01-02T21:45:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37103?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
-  },
-  {
    "id": "1a3bcb07849a",
    "theaterId": "admiral",
    "title": "Avengers: Doomsday",
@@ -1447,16 +1585,16 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
-   "id": "307ef29f315b",
-   "theaterId": "majestic-bay",
-   "title": "Dune: Part Three",
-   "normTitle": "dune part three",
+   "id": "f37ef69c047f",
+   "theaterId": "regal-meridian",
+   "title": "Pendulum",
+   "normTitle": "pendulum",
    "start": "2027-01-02T22:00:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37104?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "2971120ac431",
@@ -1469,18 +1607,6 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
-  },
-  {
-   "id": "a87bb6ee6217",
-   "theaterId": "majestic-bay",
-   "title": "Club Kid",
-   "normTitle": "club kid",
-   "start": "2027-01-02T22:15:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37105?siteToken=qnxpcc571jey8whdwrczs2c7g8",
-   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
-   "source": "majestic-bay"
   },
   {
    "id": "008bf88c9013",
@@ -1525,10 +1651,10 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
-   "id": "74e6f83671af",
+   "id": "2bb2085ee21b",
    "theaterId": "amc-oak-tree",
-   "title": "The Debut",
-   "normTitle": "debut",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
    "start": "2027-01-02T22:30:00-08:00",
    "formats": [],
    "tags": [],
@@ -1549,10 +1675,46 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
-   "id": "0702a2939ebf",
+   "id": "6ccc5db44ec2",
+   "theaterId": "amc-pacific-place",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-02T22:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "306f8bedb55d",
+   "theaterId": "regal-meridian",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T22:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "dacf13c6c763",
+   "theaterId": "regal-meridian",
+   "title": "Pendulum",
+   "normTitle": "pendulum",
+   "start": "2027-01-02T22:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "c4619e96c3b7",
    "theaterId": "amc-oak-tree",
-   "title": "Jumanji: Open World",
-   "normTitle": "jumanji open world",
+   "title": "The Debut",
+   "normTitle": "debut",
    "start": "2027-01-02T22:45:00-08:00",
    "formats": [],
    "tags": [],
@@ -1571,6 +1733,21 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
    "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "c15d6f63da55",
+   "theaterId": "regal-meridian",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-02T23:00:00-08:00",
+   "formats": [
+    "3D",
+    "4DX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   }
  ]
 }

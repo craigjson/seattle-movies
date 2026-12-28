@@ -1,6 +1,6 @@
 {
  "date": "2027-01-05",
- "generatedAt": "2026-12-27T18:10:32.646Z",
+ "generatedAt": "2026-12-28T22:50:09.871Z",
  "screenings": [
   {
    "id": "b9f3f133ba4a",
@@ -91,6 +91,18 @@
    "info": "Robert Eggers · 2026 · 120 min"
   },
   {
+   "id": "fbcb3712b7b6",
+   "theaterId": "tasveer",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-05T16:25:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
    "id": "cf1050778718",
    "theaterId": "beacon",
    "title": "Gimme Shelter",
@@ -101,18 +113,6 @@
    "ticketUrl": "https://thebeacon.film/calendar/movie/gimme-shelter?showtime=FW7HIMENZQKO4TJCKHTBIC7W",
    "sourceUrl": "https://thebeacon.film/calendar",
    "source": "beacon"
-  },
-  {
-   "id": "fbd114b92995",
-   "theaterId": "tasveer",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
-   "start": "2027-01-05T16:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
   },
   {
    "id": "d6eecc4a2d61",
