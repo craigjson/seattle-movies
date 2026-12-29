@@ -1,6 +1,6 @@
 {
  "date": "2027-01-10",
- "generatedAt": "2026-12-28T22:50:09.871Z",
+ "generatedAt": "2026-12-29T20:16:28.010Z",
  "screenings": [
   {
    "id": "04d6125b422a",
@@ -13,6 +13,19 @@
    "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37170?siteToken=qnxpcc571jey8whdwrczs2c7g8",
    "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
    "source": "majestic-bay"
+  },
+  {
+   "id": "94c1d117fd30",
+   "theaterId": "siff-film-center",
+   "title": "The Friend's House is Here",
+   "normTitle": "friends house is here",
+   "start": "2027-01-10T12:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/the-friends-house-is-here-yr",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-10",
+   "source": "siff",
+   "info": "Hossein Keshavarz, Maryam Ataei · 2026 · 97 min"
   },
   {
    "id": "e4118fe5b5b8",
@@ -102,6 +115,19 @@
    "source": "cinemaclock-tasveer"
   },
   {
+   "id": "8ccef02409ba",
+   "theaterId": "siff-film-center",
+   "title": "The Friend's House is Here",
+   "normTitle": "friends house is here",
+   "start": "2027-01-10T15:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/the-friends-house-is-here-yr",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-10",
+   "source": "siff",
+   "info": "Hossein Keshavarz, Maryam Ataei · 2026 · 97 min"
+  },
+  {
    "id": "6fc3bad6fc9a",
    "theaterId": "majestic-bay",
    "title": "The Debut",
@@ -187,6 +213,19 @@
    "ticketUrl": "https://thebeacon.film/calendar/movie/themroc?showtime=BE3DSSGWPELUQ2ZJPCCFQKVT",
    "sourceUrl": "https://thebeacon.film/calendar",
    "source": "beacon"
+  },
+  {
+   "id": "a29defbbabc1",
+   "theaterId": "siff-film-center",
+   "title": "The Friend's House is Here",
+   "normTitle": "friends house is here",
+   "start": "2027-01-10T18:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/the-friends-house-is-here-yr",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-10",
+   "source": "siff",
+   "info": "Hossein Keshavarz, Maryam Ataei · 2026 · 97 min"
   },
   {
    "id": "0e2259cec3ab",

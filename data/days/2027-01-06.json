@@ -1,7 +1,19 @@
 {
  "date": "2027-01-06",
- "generatedAt": "2026-12-28T22:50:09.871Z",
+ "generatedAt": "2026-12-29T20:16:28.010Z",
  "screenings": [
+  {
+   "id": "8897a79c2bae",
+   "theaterId": "crest",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-06T12:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/a1f2362d-58e4-54dd-bef7-455a19d4d2b7",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
   {
    "id": "7f10b9e51882",
    "theaterId": "pacsci-imax",
@@ -16,6 +28,42 @@
    "ticketUrl": "https://my.pacificsciencecenter.org/79929/82988",
    "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
    "source": "pacsci"
+  },
+  {
+   "id": "6a0ed7029cac",
+   "theaterId": "crest",
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "normTitle": "further mis adventures of cliff booth",
+   "start": "2027-01-06T13:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/82bd5af4-b093-5341-ad68-a366829afa80",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "3580ea7f7951",
+   "theaterId": "crest",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-06T13:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/f70fa25d-dc31-5f09-907f-e0078c58b7b7",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
+   "id": "3745d3ac9ed1",
+   "theaterId": "crest",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-06T13:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/535d7c45-2489-532a-a06f-7bc2d6dec5a1",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "6652f57f326c",
@@ -95,6 +143,18 @@
    "source": "pacsci"
   },
   {
+   "id": "c2076e514467",
+   "theaterId": "crest",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-06T15:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/e97371e8-bf52-561d-b003-83d276fa6e06",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
    "id": "e17ea8d28303",
    "theaterId": "siff-downtown",
    "title": "Dune: Part Three",
@@ -106,6 +166,20 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-06",
    "source": "siff",
    "info": "Denis Villeneuve · 2026 · 150 min"
+  },
+  {
+   "id": "768d1a1285ad",
+   "theaterId": "crest",
+   "title": "La Bola Negra",
+   "normTitle": "la bola negra",
+   "start": "2027-01-06T16:00:00-08:00",
+   "formats": [
+    "subtitled"
+   ],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/89abfa16-0ece-5933-bee5-66cc6f4b8617",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "0ab721285350",
@@ -134,6 +208,18 @@
    "info": "Robert Eggers · 2026 · 120 min"
   },
   {
+   "id": "9b20b7a5326c",
+   "theaterId": "crest",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-06T16:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/dc34468e-627c-56f0-b273-bef9e9f9cbdb",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
    "id": "874d2e57a988",
    "theaterId": "beacon",
    "title": "Taking Off",
@@ -144,6 +230,18 @@
    "ticketUrl": "https://thebeacon.film/calendar/movie/taking-off?showtime=WPAVQCVJYURBGK5LXX2LFSXF",
    "sourceUrl": "https://thebeacon.film/calendar",
    "source": "beacon"
+  },
+  {
+   "id": "d7e8b9be3795",
+   "theaterId": "crest",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-06T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/824c4740-eff4-53ae-8eda-dfa1a59df0fa",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "a8440ac4153a",
@@ -220,6 +318,20 @@
    "info": "Ryusuke Hamaguchi · 2026 · 196 min"
   },
   {
+   "id": "a1fdec9f79e0",
+   "theaterId": "crest",
+   "title": "Possible Love",
+   "normTitle": "possible love",
+   "start": "2027-01-06T19:00:00-08:00",
+   "formats": [
+    "subtitled"
+   ],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/9f9c5ba1-a118-58d8-8c66-5022f36aeae0",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
    "id": "0eebedf38cee",
    "theaterId": "majestic-bay",
    "title": "Steel Magnolias",
@@ -246,6 +358,18 @@
    "source": "cinemaclock-tasveer"
   },
   {
+   "id": "f52cadc90faa",
+   "theaterId": "crest",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-06T19:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/5fef9303-f306-5491-951c-b5969ac99e6e",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
    "id": "8659f30e1e90",
    "theaterId": "majestic-bay",
    "title": "Club Kid",
@@ -258,6 +382,18 @@
    "source": "majestic-bay"
   },
   {
+   "id": "73023e9c3130",
+   "theaterId": "crest",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-06T19:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/dbe0ad1a-497b-5ca1-8851-c8f4f0867390",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
    "id": "0ad11de64fb5",
    "theaterId": "beacon",
    "title": "Gimme Shelter",
@@ -268,6 +404,18 @@
    "ticketUrl": "https://thebeacon.film/calendar/movie/gimme-shelter?showtime=EPEP4CW7SUTHLI5E4HZQWYVU",
    "sourceUrl": "https://thebeacon.film/calendar",
    "source": "beacon"
+  },
+  {
+   "id": "5d91d12c279e",
+   "theaterId": "crest",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-06T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/cad8b9ef-eb1f-518e-919c-d359be0b3657",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "8cc878a9d773",

@@ -1,6 +1,6 @@
 {
  "date": "2027-01-08",
- "generatedAt": "2026-12-28T22:50:09.871Z",
+ "generatedAt": "2026-12-29T20:16:28.010Z",
  "screenings": [
   {
    "id": "ae50abefb124",
@@ -64,6 +64,19 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-08",
    "source": "siff",
    "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "9e814f36c732",
+   "theaterId": "siff-film-center",
+   "title": "The Friend's House is Here",
+   "normTitle": "friends house is here",
+   "start": "2027-01-08T16:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/the-friends-house-is-here-yr",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-08",
+   "source": "siff",
+   "info": "Hossein Keshavarz, Maryam Ataei · 2026 · 97 min"
   },
   {
    "id": "a0d4f71df1a9",
@@ -150,6 +163,19 @@
    "ticketUrl": "https://filmcenter.tasveer.org/home",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
    "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "f7d5b9b7afff",
+   "theaterId": "siff-film-center",
+   "title": "The Friend's House is Here",
+   "normTitle": "friends house is here",
+   "start": "2027-01-08T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/the-friends-house-is-here-yr",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-08",
+   "source": "siff",
+   "info": "Hossein Keshavarz, Maryam Ataei · 2026 · 97 min"
   },
   {
    "id": "6ad8079c5dc5",

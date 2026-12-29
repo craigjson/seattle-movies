@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generatedAt": "2026-12-28T22:50:09.871Z",
+ "generatedAt": "2026-12-29T20:16:28.010Z",
  "screenings": [
   {
    "id": "dfe51089ff6c",
@@ -302,18 +302,6 @@
    "source": "cinemaclock-admiral"
   },
   {
-   "id": "f48e2ef91dfa",
-   "theaterId": "regal-meridian",
-   "title": "Jumanji: Open World",
-   "normTitle": "jumanji open world",
-   "start": "2026-12-31T12:20:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
    "id": "9f978ed41f61",
    "theaterId": "amc-oak-tree",
    "title": "Avengers: Doomsday",
@@ -571,9 +559,9 @@
    "start": "2026-12-31T14:00:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/avengers-doomsday/4550595/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/avengers-doomsday/",
+   "source": "tasveer"
   },
   {
    "id": "321a93869c89",
@@ -609,9 +597,9 @@
    "start": "2026-12-31T14:15:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/christmas-pop-up-2026-english-usa/4550594/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/christmas-pop-up-2026-english-usa/",
+   "source": "tasveer"
   },
   {
    "id": "2e46152ae50e",
@@ -670,9 +658,9 @@
    "start": "2026-12-31T14:45:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/the-debut/4550596/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/the-debut/",
+   "source": "tasveer"
   },
   {
    "id": "6c1701204366",
@@ -1494,18 +1482,6 @@
    "source": "crest"
   },
   {
-   "id": "2587d4de10cc",
-   "theaterId": "regal-meridian",
-   "title": "Pendulum",
-   "normTitle": "pendulum",
-   "start": "2026-12-31T19:10:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
    "id": "b59fe78e97c2",
    "theaterId": "amc-oak-tree",
    "title": "The Debut",
@@ -1578,6 +1554,18 @@
    "source": "crest"
   },
   {
+   "id": "c43226824be4",
+   "theaterId": "regal-meridian",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2026-12-31T19:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "3f64d7061f8b",
    "theaterId": "regal-meridian",
    "title": "Mr. Irrelevant",
@@ -1600,6 +1588,18 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
    "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "70bb673861b5",
+   "theaterId": "amc-pacific-place",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "normTitle": "hunger games sunrise on the reaping",
+   "start": "2026-12-31T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "38920cab8b19",
@@ -1640,11 +1640,11 @@
    "source": "pacsci"
   },
   {
-   "id": "aa0489284929",
+   "id": "13f285f16ba6",
    "theaterId": "regal-meridian",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
-   "start": "2026-12-31T19:30:00-08:00",
+   "title": "Pendulum",
+   "normTitle": "pendulum",
+   "start": "2026-12-31T19:40:00-08:00",
    "formats": [],
    "tags": [],
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
@@ -1760,9 +1760,7 @@
    "title": "Jumanji: Open World",
    "normTitle": "jumanji open world",
    "start": "2026-12-31T21:20:00-08:00",
-   "formats": [
-    "3D"
-   ],
+   "formats": [],
    "tags": [],
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
@@ -1931,6 +1929,18 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "e169af9e5011",
+   "theaterId": "regal-meridian",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2026-12-31T21:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "759562657583",
    "theaterId": "admiral",
    "title": "Jumanji: Open World",
@@ -1967,18 +1977,6 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
-   "id": "8fa3037c043a",
-   "theaterId": "regal-meridian",
-   "title": "Werwulf",
-   "normTitle": "werwulf",
-   "start": "2026-12-31T22:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
    "id": "4e755d9c6ec3",
    "theaterId": "amc-pacific-place",
    "title": "Pendulum",
@@ -2003,10 +2001,10 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
-   "id": "d4d3f3acbdc8",
+   "id": "6c7adbe6d66c",
    "theaterId": "regal-meridian",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
    "start": "2026-12-31T22:10:00-08:00",
    "formats": [
     "3D",
@@ -2030,6 +2028,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "ddd70515a953",
+   "theaterId": "regal-meridian",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2026-12-31T22:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "af89ff015487",
    "theaterId": "regal-thornton",
    "title": "Avengers: Doomsday",
@@ -2044,23 +2054,11 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
-   "id": "ec2b99577a77",
-   "theaterId": "regal-meridian",
-   "title": "Pendulum",
-   "normTitle": "pendulum",
-   "start": "2026-12-31T22:20:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
-   "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "84cb98068f1b",
+   "id": "478e8388f615",
    "theaterId": "regal-meridian",
    "title": "Mr. Irrelevant",
    "normTitle": "mr irrelevant",
-   "start": "2026-12-31T22:30:00-08:00",
+   "start": "2026-12-31T22:25:00-08:00",
    "formats": [],
    "tags": [],
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
@@ -2094,6 +2092,18 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "5712262b9009",
+   "theaterId": "regal-meridian",
+   "title": "Pendulum",
+   "normTitle": "pendulum",
+   "start": "2026-12-31T22:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "c1d9bd343eb8",
    "theaterId": "regal-meridian",
    "title": "The Angry Birds Movie 3",
@@ -2118,11 +2128,11 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
-   "id": "45ff70c37b22",
+   "id": "dd23a7c94079",
    "theaterId": "regal-meridian",
    "title": "Avengers: Doomsday",
    "normTitle": "avengers doomsday",
-   "start": "2026-12-31T23:20:00-08:00",
+   "start": "2026-12-31T23:30:00-08:00",
    "formats": [],
    "tags": [],
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",

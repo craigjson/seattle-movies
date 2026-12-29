@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generatedAt": "2026-12-28T22:50:09.871Z",
+ "generatedAt": "2026-12-29T20:16:28.010Z",
  "screenings": [
   {
    "id": "341648e84f00",
@@ -235,6 +235,18 @@
    "source": "majestic-bay"
   },
   {
+   "id": "6e88c0a61666",
+   "theaterId": "amc-pacific-place",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "normTitle": "hunger games sunrise on the reaping",
+   "start": "2027-01-01T12:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "2162a4ba422f",
    "theaterId": "pacsci-imax",
    "title": "Dune: Part 3",
@@ -259,18 +271,6 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "544f97d365fd",
-   "theaterId": "regal-thornton",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
-   "start": "2027-01-01T12:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
-   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "790a4a59f218",
@@ -360,18 +360,6 @@
    "info": "2026"
   },
   {
-   "id": "7bd68dfd3d60",
-   "theaterId": "crest",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
-   "start": "2027-01-01T12:40:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/fbba407d-018d-55e6-9504-edb894639b09",
-   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
-   "source": "crest"
-  },
-  {
    "id": "57d4428922e9",
    "theaterId": "admiral",
    "title": "The Angry Birds Movie 3",
@@ -421,6 +409,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "31a70214cd94",
+   "theaterId": "crest",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-01T13:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/16cb3905-1490-5d9e-aba5-abb8355bb1d5",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
    "id": "3ba91b2d83ed",
    "theaterId": "amc-pacific-place",
    "title": "Mr. Irrelevant",
@@ -431,6 +431,18 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "f2144f877d11",
+   "theaterId": "crest",
+   "title": "Ray Gunn",
+   "normTitle": "ray gunn",
+   "start": "2027-01-01T13:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/e303a057-165c-55e4-bab8-3eea22711381",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "c65e78a54c67",
@@ -459,6 +471,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "ab3e67a0cdf4",
+   "theaterId": "crest",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-01T13:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/53e29368-d22e-581e-a897-2229757af234",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
    "id": "51b5e19a56cb",
    "theaterId": "amc-pacific-place",
    "title": "Werwulf",
@@ -469,6 +493,18 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "85807c41afc1",
+   "theaterId": "crest",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-01T13:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/3fb928b5-db8f-5a2c-b457-412468651ff6",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "6fa8f4e8fa1b",
@@ -682,6 +718,18 @@
    "source": "cinemaclock-admiral"
   },
   {
+   "id": "4e4f48f803bd",
+   "theaterId": "amc-pacific-place",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-01T15:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "015da4a6c94c",
    "theaterId": "regal-meridian",
    "title": "Avengers: Doomsday",
@@ -744,14 +792,14 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
-   "id": "a470bafa8c21",
+   "id": "ad2d62b765f8",
    "theaterId": "crest",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
    "start": "2027-01-01T15:50:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/04a71719-9b3a-54c4-97d9-d08bccc16342",
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/940af569-5fa2-55a9-a38c-e814f89bebd8",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
   },
@@ -808,6 +856,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "b5a4c324fc54",
+   "theaterId": "crest",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-01T16:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/21d4bef8-005a-5143-9faf-685150f92ab0",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
    "id": "9f1faf3c97a9",
    "theaterId": "regal-meridian",
    "title": "Avengers: Doomsday",
@@ -847,6 +907,20 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "863a5aeca520",
+   "theaterId": "crest",
+   "title": "La Bola Negra",
+   "normTitle": "la bola negra",
+   "start": "2027-01-01T16:10:00-08:00",
+   "formats": [
+    "subtitled"
+   ],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/ef874df1-9929-5922-9f31-2e504b028185",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
    "id": "111feb778007",
    "theaterId": "amc-oak-tree",
    "title": "Jumanji: Open World",
@@ -883,11 +957,11 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
-   "id": "8d9a16c2069a",
+   "id": "4656a1fe039c",
    "theaterId": "amc-pacific-place",
-   "title": "The Angry Birds Movie 3",
-   "normTitle": "angry birds movie 3",
-   "start": "2027-01-01T16:25:00-08:00",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "normTitle": "hunger games sunrise on the reaping",
+   "start": "2027-01-01T16:30:00-08:00",
    "formats": [],
    "tags": [],
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
@@ -930,6 +1004,18 @@
    "ticketUrl": "https://filmcenter.tasveer.org/home",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
    "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "620cee522fdb",
+   "theaterId": "crest",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-01T16:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/ec304301-1c53-50f3-9f33-277f33f70104",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "14d74f0c75bf",
@@ -1018,6 +1104,18 @@
    "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37112?siteToken=qnxpcc571jey8whdwrczs2c7g8",
    "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
    "source": "majestic-bay"
+  },
+  {
+   "id": "4e7b90766098",
+   "theaterId": "amc-pacific-place",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-01T18:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "c9b882907c71",
@@ -1179,18 +1277,6 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
-   "id": "4046ccaa180e",
-   "theaterId": "amc-pacific-place",
-   "title": "Dune: Part Three",
-   "normTitle": "dune part three",
-   "start": "2027-01-01T19:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
    "id": "e6b3303efe85",
    "theaterId": "amc-pacific-place",
    "title": "Pendulum",
@@ -1201,6 +1287,18 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "b7ac7d1a83d5",
+   "theaterId": "crest",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-01T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/51e462b7-12d4-5066-80cc-0321ec57e337",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "770645b56248",
@@ -1246,7 +1344,7 @@
    "start": "2027-01-01T19:10:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/72df10b4-d801-526b-9f7a-dd5e25de01f6",
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/f78f349b-c32c-5358-a85d-e4ac4a375e70",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
   },
@@ -1275,6 +1373,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "ba2a2061e121",
+   "theaterId": "crest",
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "normTitle": "further mis adventures of cliff booth",
+   "start": "2027-01-01T19:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/5507ddaf-ea61-5781-ba64-877e2ffc4b77",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
+  },
+  {
    "id": "ce5f462279b8",
    "theaterId": "amc-oak-tree",
    "title": "Werwulf",
@@ -1297,6 +1407,18 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "85c76ac61ad3",
+   "theaterId": "crest",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-01T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/8ff8b38c-c128-5f86-84de-420826c3eeff",
+   "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
+   "source": "crest"
   },
   {
    "id": "40994e1f5e0f",
@@ -1326,18 +1448,6 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "33c22832b69e",
-   "theaterId": "regal-thornton",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
-   "start": "2027-01-01T19:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
-   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "f60f41ca2d65",
@@ -1427,6 +1537,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "1cdc9fbf0706",
+   "theaterId": "amc-pacific-place",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "normTitle": "hunger games sunrise on the reaping",
+   "start": "2027-01-01T20:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "7040a07d5fb6",
    "theaterId": "amc-pacific-place",
    "title": "Dune: Part Three",
@@ -1437,18 +1559,6 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
-  },
-  {
-   "id": "6fcbf6bf01e9",
-   "theaterId": "regal-thornton",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
-   "start": "2027-01-01T20:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
-   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "f1570a054878",
@@ -1477,10 +1587,10 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
-   "id": "e78aae1bdd1c",
+   "id": "02b69c387760",
    "theaterId": "amc-pacific-place",
-   "title": "Dune: Part Three",
-   "normTitle": "dune part three",
+   "title": "Pendulum",
+   "normTitle": "pendulum",
    "start": "2027-01-01T21:30:00-08:00",
    "formats": [],
    "tags": [],
@@ -1515,18 +1625,16 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
-   "id": "04b0d5760497",
-   "theaterId": "regal-thornton",
-   "title": "Avengers: Doomsday",
-   "normTitle": "avengers doomsday",
+   "id": "2b7588fc9236",
+   "theaterId": "amc-pacific-place",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
    "start": "2027-01-01T21:45:00-08:00",
-   "formats": [
-    "RPX"
-   ],
+   "formats": [],
    "tags": [],
-   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
-   "source": "cinemaclock-regal-thornton"
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "b8c68a14f551",
@@ -1541,11 +1649,11 @@
    "source": "cinemaclock-admiral"
   },
   {
-   "id": "407748025093",
+   "id": "49fc743540f0",
    "theaterId": "amc-pacific-place",
-   "title": "Mr. Irrelevant",
-   "normTitle": "mr irrelevant",
-   "start": "2027-01-01T21:50:00-08:00",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-01T21:55:00-08:00",
    "formats": [],
    "tags": [],
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
@@ -1577,18 +1685,6 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
-   "id": "24b1f0dac00d",
-   "theaterId": "amc-pacific-place",
-   "title": "Pendulum",
-   "normTitle": "pendulum",
-   "start": "2027-01-01T22:00:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
    "id": "3830d0365b7d",
    "theaterId": "amc-pacific-place",
    "title": "The Debut",
@@ -1611,6 +1707,18 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "b3918140cf5d",
+   "theaterId": "amc-pacific-place",
+   "title": "Mr. Irrelevant",
+   "normTitle": "mr irrelevant",
+   "start": "2027-01-01T22:05:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "40d6b2f85638",
@@ -1651,18 +1759,6 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
    "source": "cinemaclock-amc-oak-tree"
-  },
-  {
-   "id": "d62ed2aea590",
-   "theaterId": "amc-pacific-place",
-   "title": "Jumanji: Open World",
-   "normTitle": "jumanji open world",
-   "start": "2027-01-01T22:30:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "16a2e63e9b27",

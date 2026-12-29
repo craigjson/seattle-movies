@@ -1,6 +1,6 @@
 {
  "date": "2027-01-09",
- "generatedAt": "2026-12-28T22:50:09.871Z",
+ "generatedAt": "2026-12-29T20:16:28.010Z",
  "screenings": [
   {
    "id": "85d1bb5f7089",
@@ -189,6 +189,19 @@
    "ticketUrl": "https://thebeacon.film/calendar/movie/spring-in-a-small-town?showtime=HK6C5TZ3Z273WP7PCEGBATVL",
    "sourceUrl": "https://thebeacon.film/calendar",
    "source": "beacon"
+  },
+  {
+   "id": "46b37a798bbc",
+   "theaterId": "siff-film-center",
+   "title": "The Friend's House is Here",
+   "normTitle": "friends house is here",
+   "start": "2027-01-09T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/the-friends-house-is-here-yr",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-09",
+   "source": "siff",
+   "info": "Hossein Keshavarz, Maryam Ataei · 2026 · 97 min"
   },
   {
    "id": "9b7ecac42ec5",
