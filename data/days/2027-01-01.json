@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generatedAt": "2026-12-29T20:16:28.010Z",
+ "generatedAt": "2026-12-30T23:46:19.335Z",
  "screenings": [
   {
    "id": "341648e84f00",
@@ -278,11 +278,49 @@
    "title": "Avengers: Doomsday",
    "normTitle": "avengers doomsday",
    "start": "2027-01-01T12:05:00-08:00",
-   "formats": [],
+   "formats": [
+    "3D"
+   ],
    "tags": [],
    "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
    "source": "cinemaclock-admiral"
+  },
+  {
+   "id": "1c03a54f30e9",
+   "theaterId": "regal-meridian",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-01T12:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "d8f7954464d7",
+   "theaterId": "regal-meridian",
+   "title": "Mr. Irrelevant",
+   "normTitle": "mr irrelevant",
+   "start": "2027-01-01T12:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "e86918126ff8",
+   "theaterId": "regal-thornton",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-01T12:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "1bcbc240b8e6",
@@ -322,6 +360,18 @@
    "source": "cinemaclock-admiral"
   },
   {
+   "id": "a681c76ff868",
+   "theaterId": "regal-meridian",
+   "title": "King",
+   "normTitle": "king",
+   "start": "2027-01-01T12:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "16c678a74e46",
    "theaterId": "amc-pacific-place",
    "title": "Avengers: Doomsday",
@@ -358,6 +408,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-01",
    "source": "siff",
    "info": "2026"
+  },
+  {
+   "id": "fbea2c739860",
+   "theaterId": "regal-thornton",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-01T12:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "57d4428922e9",
@@ -421,6 +483,21 @@
    "source": "crest"
   },
   {
+   "id": "4d8f2a986efc",
+   "theaterId": "regal-meridian",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-01T13:00:00-08:00",
+   "formats": [
+    "3D",
+    "4DX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "3ba91b2d83ed",
    "theaterId": "amc-pacific-place",
    "title": "Mr. Irrelevant",
@@ -443,6 +520,18 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/e303a057-165c-55e4-bab8-3eea22711381",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
+  },
+  {
+   "id": "592cbb18aba2",
+   "theaterId": "regal-meridian",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-01T13:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "c65e78a54c67",
@@ -481,6 +570,18 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/53e29368-d22e-581e-a897-2229757af234",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
+  },
+  {
+   "id": "89f5fcfc311e",
+   "theaterId": "regal-meridian",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-01T13:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "51b5e19a56cb",
@@ -533,6 +634,18 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
+   "id": "5f89dacb9d2e",
+   "theaterId": "regal-meridian",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-01T13:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "3c2bfae47ef5",
    "theaterId": "amc-pacific-place",
    "title": "The Debut",
@@ -571,6 +684,30 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "5c95fdb3f856",
+   "theaterId": "regal-thornton",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-01T14:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "7218783f5e96",
+   "theaterId": "regal-meridian",
+   "title": "Focker-in-Law",
+   "normTitle": "focker in law",
+   "start": "2027-01-01T14:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "5761a18abba4",
    "theaterId": "regal-thornton",
    "title": "Avengers: Doomsday",
@@ -585,6 +722,18 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
+   "id": "968927c7dbbb",
+   "theaterId": "regal-meridian",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-01T14:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "d69e8815defc",
    "theaterId": "amc-oak-tree",
    "title": "The Debut",
@@ -597,6 +746,42 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
+   "id": "4495f02a3bcd",
+   "theaterId": "regal-meridian",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-01T14:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "1f3f7381754c",
+   "theaterId": "regal-thornton",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-01T14:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "499c9d9c5eb9",
+   "theaterId": "regal-meridian",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-01T14:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "093c40b666a5",
    "theaterId": "majestic-bay",
    "title": "Avengers: Doomsday",
@@ -607,6 +792,30 @@
    "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37109?siteToken=qnxpcc571jey8whdwrczs2c7g8",
    "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
    "source": "majestic-bay"
+  },
+  {
+   "id": "8724337a4b81",
+   "theaterId": "regal-meridian",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-01T14:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "c6825fae32e7",
+   "theaterId": "regal-thornton",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-01T14:55:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "9ccc4ad98c96",
@@ -645,6 +854,42 @@
    "source": "majestic-bay"
   },
   {
+   "id": "51a087012ab8",
+   "theaterId": "regal-meridian",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-01T15:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "b0ce941a6dc3",
+   "theaterId": "regal-meridian",
+   "title": "Rendu Aakashalu",
+   "normTitle": "rendu aakashalu",
+   "start": "2027-01-01T15:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "c342211570c6",
+   "theaterId": "regal-thornton",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-01T15:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "7577ed0b36e9",
    "theaterId": "admiral",
    "title": "Dune: Part Three",
@@ -681,6 +926,18 @@
    "source": "majestic-bay"
   },
   {
+   "id": "3bc3c2555578",
+   "theaterId": "regal-meridian",
+   "title": "Mr. Irrelevant",
+   "normTitle": "mr irrelevant",
+   "start": "2027-01-01T15:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "57e8a469e6b6",
    "theaterId": "siff-uptown",
    "title": "All of a Sudden",
@@ -694,12 +951,28 @@
    "info": "Ryusuke Hamaguchi · 2026 · 196 min"
   },
   {
+   "id": "11aa5d3a5f3c",
+   "theaterId": "regal-meridian",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-01T15:20:00-08:00",
+   "formats": [
+    "3D"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "b7f529f78f63",
    "theaterId": "admiral",
    "title": "Jumanji: Open World",
    "normTitle": "jumanji open world",
    "start": "2027-01-01T15:25:00-08:00",
-   "formats": [],
+   "formats": [
+    "3D"
+   ],
    "tags": [],
    "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
@@ -828,6 +1101,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-01",
    "source": "siff",
    "info": "2026"
+  },
+  {
+   "id": "059717ec8773",
+   "theaterId": "regal-thornton",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-01T15:55:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "9732dc089b24",
@@ -981,6 +1266,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "d770eabbf50d",
+   "theaterId": "regal-meridian",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-01T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "54062ffe9dd3",
    "theaterId": "siff-uptown",
    "title": "Werwulf",
@@ -1001,9 +1298,9 @@
    "start": "2027-01-01T16:30:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/avengers-doomsday/4556325/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/avengers-doomsday/",
+   "source": "tasveer"
   },
   {
    "id": "620cee522fdb",
@@ -1018,6 +1315,18 @@
    "source": "crest"
   },
   {
+   "id": "6be8be720fad",
+   "theaterId": "regal-meridian",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-01T16:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "14d74f0c75bf",
    "theaterId": "tasveer",
    "title": "The Debut",
@@ -1025,9 +1334,9 @@
    "start": "2027-01-01T16:40:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/the-debut/4556327/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/the-debut/",
+   "source": "tasveer"
   },
   {
    "id": "ee6688398b87",
@@ -1042,6 +1351,18 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
+   "id": "5fa4033cd676",
+   "theaterId": "regal-meridian",
+   "title": "King",
+   "normTitle": "king",
+   "start": "2027-01-01T16:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "2f6c986817b9",
    "theaterId": "amc-pacific-place",
    "title": "Dune: Part Three",
@@ -1052,6 +1373,42 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "1f2fc57b31f7",
+   "theaterId": "regal-meridian",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-01T17:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "0176d59335c8",
+   "theaterId": "regal-thornton",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-01T17:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "d718a8e95841",
+   "theaterId": "regal-meridian",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "normTitle": "hunger games sunrise on the reaping",
+   "start": "2027-01-01T17:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "40a29b5d92d3",
@@ -1066,6 +1423,54 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
+   "id": "27f7bf2f1c13",
+   "theaterId": "regal-meridian",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-01T17:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "b432066310d3",
+   "theaterId": "regal-thornton",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-01T17:25:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "d43b0dbe38aa",
+   "theaterId": "regal-meridian",
+   "title": "Mysaa",
+   "normTitle": "mysaa",
+   "start": "2027-01-01T17:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "f2007449ef7d",
+   "theaterId": "regal-meridian",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-01T17:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "22f7a48ab90f",
    "theaterId": "amc-oak-tree",
    "title": "Avengers: Doomsday",
@@ -1078,6 +1483,18 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
    "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "c022579432c7",
+   "theaterId": "regal-meridian",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-01T18:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "eee07a389ce2",
@@ -1118,6 +1535,30 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "91ac2e3eb40a",
+   "theaterId": "regal-meridian",
+   "title": "Mr. Irrelevant",
+   "normTitle": "mr irrelevant",
+   "start": "2027-01-01T18:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "33d02596803e",
+   "theaterId": "regal-thornton",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-01T18:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "c9b882907c71",
    "theaterId": "tasveer",
    "title": "All of a Sudden",
@@ -1125,9 +1566,9 @@
    "start": "2027-01-01T18:25:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/all-of-a-sudden/4556326/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/all-of-a-sudden/",
+   "source": "tasveer"
   },
   {
    "id": "7812e72ff92a",
@@ -1192,6 +1633,18 @@
    "source": "majestic-bay"
   },
   {
+   "id": "dedc931e14e5",
+   "theaterId": "regal-meridian",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-01T18:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "bbbc8145b485",
    "theaterId": "admiral",
    "title": "Dune: Part Three",
@@ -1202,6 +1655,18 @@
    "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
    "source": "cinemaclock-admiral"
+  },
+  {
+   "id": "cd96aadf8620",
+   "theaterId": "regal-meridian",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-01T18:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "f998d06dbad5",
@@ -1240,6 +1705,18 @@
    "source": "majestic-bay"
   },
   {
+   "id": "61f252f9f3dc",
+   "theaterId": "regal-thornton",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-01T18:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "dde61240a488",
    "theaterId": "siff-uptown",
    "title": "All of a Sudden",
@@ -1251,6 +1728,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-01",
    "source": "siff",
    "info": "Ryusuke Hamaguchi · 2026 · 196 min"
+  },
+  {
+   "id": "f3e4e79bb84d",
+   "theaterId": "regal-meridian",
+   "title": "Irandu Vaanam",
+   "normTitle": "irandu vaanam",
+   "start": "2027-01-01T18:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "bb12d59bf0fe",
@@ -1320,9 +1809,9 @@
    "start": "2027-01-01T19:05:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/avengers-doomsday/4556324/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/avengers-doomsday/",
+   "source": "tasveer"
   },
   {
    "id": "4e878bf19e3b",
@@ -1361,6 +1850,18 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "d80e47f5e736",
+   "theaterId": "regal-thornton",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-01T19:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "3008ae66a25b",
    "theaterId": "amc-pacific-place",
    "title": "The Debut",
@@ -1383,6 +1884,18 @@
    "ticketUrl": "https://booking.landmarktheatres.com/launch/ticketing/5507ddaf-ea61-5781-ba64-877e2ffc4b77",
    "sourceUrl": "https://www.landmarktheatres.com/our-locations/x00mt-landmark-crest-cinema-center-shoreline/",
    "source": "crest"
+  },
+  {
+   "id": "dd8be8f8d587",
+   "theaterId": "regal-meridian",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-01T19:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "ce5f462279b8",
@@ -1488,6 +2001,18 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
+   "id": "2c8426185e39",
+   "theaterId": "regal-thornton",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-01T19:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "dedfcbf06490",
    "theaterId": "tasveer",
    "title": "The Debut",
@@ -1495,9 +2020,21 @@
    "start": "2027-01-01T19:40:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/the-debut/4556328/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/the-debut/",
+   "source": "tasveer"
+  },
+  {
+   "id": "f5c94a483ffd",
+   "theaterId": "regal-meridian",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-01T19:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "c26ab58c00cf",
@@ -1511,6 +2048,30 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-01",
    "source": "siff",
    "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "60314fa2055e",
+   "theaterId": "regal-meridian",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-01T19:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "5d53826fe8d3",
+   "theaterId": "regal-thornton",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-01T19:55:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "f7f2d0315840",
@@ -1537,6 +2098,44 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "6454c0f2d6af",
+   "theaterId": "regal-thornton",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-01T20:00:00-08:00",
+   "formats": [
+    "RPX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "2fab7d9a2eb9",
+   "theaterId": "regal-thornton",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-01T20:05:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "3101763e3fc9",
+   "theaterId": "regal-thornton",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-01T20:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
    "id": "1cdc9fbf0706",
    "theaterId": "amc-pacific-place",
    "title": "The Hunger Games: Sunrise on the Reaping",
@@ -1547,6 +2146,30 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "72d6bf65ff74",
+   "theaterId": "regal-thornton",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-01T20:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "c060e54a9fa5",
+   "theaterId": "regal-thornton",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-01T20:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "7040a07d5fb6",
@@ -1561,6 +2184,42 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "6fcbf6bf01e9",
+   "theaterId": "regal-thornton",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-01T20:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "9c88a1743e79",
+   "theaterId": "regal-meridian",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-01T20:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "53cb24202754",
+   "theaterId": "regal-meridian",
+   "title": "Focker-in-Law",
+   "normTitle": "focker in law",
+   "start": "2027-01-01T20:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "f1570a054878",
    "theaterId": "admiral",
    "title": "The Angry Birds Movie 3",
@@ -1571,6 +2230,114 @@
    "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
    "source": "cinemaclock-admiral"
+  },
+  {
+   "id": "e38cdf9cf3f0",
+   "theaterId": "regal-meridian",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-01T21:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "5376c84f047e",
+   "theaterId": "regal-meridian",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-01T21:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "958e9c944262",
+   "theaterId": "regal-thornton",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-01T21:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "005246fd3c6a",
+   "theaterId": "regal-thornton",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-01T21:05:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "d65bac046b97",
+   "theaterId": "regal-meridian",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-01T21:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "610f4a516efe",
+   "theaterId": "regal-meridian",
+   "title": "Mr. Irrelevant",
+   "normTitle": "mr irrelevant",
+   "start": "2027-01-01T21:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "c961a4a8d8ee",
+   "theaterId": "regal-meridian",
+   "title": "King",
+   "normTitle": "king",
+   "start": "2027-01-01T21:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "970c3e8bed5a",
+   "theaterId": "regal-meridian",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-01T21:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "74ecdbf70d5a",
+   "theaterId": "regal-meridian",
+   "title": "Mr. Irrelevant",
+   "normTitle": "mr irrelevant",
+   "start": "2027-01-01T21:25:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "58d5349b94a5",
@@ -1597,6 +2364,66 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "c636268cbdbc",
+   "theaterId": "regal-meridian",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-01T21:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "2557e938f946",
+   "theaterId": "regal-meridian",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-01T21:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "cc2572dbf24e",
+   "theaterId": "regal-thornton",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-01T21:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "e8e1c380a46d",
+   "theaterId": "regal-meridian",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-01T21:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "f1405b691874",
+   "theaterId": "regal-meridian",
+   "title": "Mysaa",
+   "normTitle": "mysaa",
+   "start": "2027-01-01T21:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "2d08da13c7fc",
@@ -1637,6 +2464,18 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "2a1bd874fa81",
+   "theaterId": "regal-meridian",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-01T21:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "b8c68a14f551",
    "theaterId": "admiral",
    "title": "Avengers: Doomsday",
@@ -1647,6 +2486,20 @@
    "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
    "source": "cinemaclock-admiral"
+  },
+  {
+   "id": "3737ac62f8f0",
+   "theaterId": "regal-thornton",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-01T21:50:00-08:00",
+   "formats": [
+    "RPX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   },
   {
    "id": "49fc743540f0",
@@ -1697,6 +2550,21 @@
    "source": "cinemaclock-amc-pacific-place"
   },
   {
+   "id": "c534c3a76ce0",
+   "theaterId": "regal-meridian",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-01T22:00:00-08:00",
+   "formats": [
+    "3D",
+    "4DX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "ea988b2fac78",
    "theaterId": "regal-meridian",
    "title": "Pendulum",
@@ -1733,6 +2601,54 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
    "source": "cinemaclock-amc-pacific-place"
+  },
+  {
+   "id": "f81a141e108e",
+   "theaterId": "regal-meridian",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-01T22:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "aa8f8992232f",
+   "theaterId": "regal-meridian",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-01T22:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "8d13d9c735ef",
+   "theaterId": "regal-meridian",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-01T22:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "44a2ad42ed8d",
+   "theaterId": "regal-meridian",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-01T22:25:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
   },
   {
    "id": "fd8efea5ee6f",
@@ -1785,6 +2701,66 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "00f7dc1c9aa6",
+   "theaterId": "regal-meridian",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "normTitle": "hunger games sunrise on the reaping",
+   "start": "2027-01-01T22:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "387dd9137b43",
+   "theaterId": "regal-thornton",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-01T22:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "76e293f83483",
+   "theaterId": "regal-thornton",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-01T22:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "fc71dd0a708a",
+   "theaterId": "regal-meridian",
+   "title": "Pendulum",
+   "normTitle": "pendulum",
+   "start": "2027-01-01T22:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "bcd69c67eb47",
+   "theaterId": "regal-meridian",
+   "title": "Rendu Aakashalu",
+   "normTitle": "rendu aakashalu",
+   "start": "2027-01-01T22:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "2b1b053cc2f1",
    "theaterId": "amc-oak-tree",
    "title": "Jumanji: Open World",
@@ -1809,19 +2785,198 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
+   "id": "6e0dbe33ef5d",
+   "theaterId": "regal-thornton",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-01T22:45:00-08:00",
+   "formats": [
+    "RPX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "bc89d2c4b607",
+   "theaterId": "regal-meridian",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-01T22:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "e06d0a9eb76d",
+   "theaterId": "regal-meridian",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-01T22:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
    "id": "ffc754d726a1",
    "theaterId": "regal-meridian",
    "title": "Avengers: Doomsday",
    "normTitle": "avengers doomsday",
    "start": "2027-01-01T23:00:00-08:00",
-   "formats": [
-    "3D",
-    "4DX"
-   ],
+   "formats": [],
    "tags": [],
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "5c25b35f5bde",
+   "theaterId": "regal-thornton",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-01T23:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "788261e3d3fd",
+   "theaterId": "regal-thornton",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-01T23:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "1ee6c282cdca",
+   "theaterId": "regal-thornton",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-01T23:05:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "0e058da7bf79",
+   "theaterId": "regal-meridian",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-01T23:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "922ac1d2690a",
+   "theaterId": "regal-thornton",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-01T23:10:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "56f20d0e296e",
+   "theaterId": "regal-meridian",
+   "title": "Dune: Part Three",
+   "normTitle": "dune part three",
+   "start": "2027-01-01T23:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "4a3668e5cb31",
+   "theaterId": "regal-thornton",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-01T23:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "da2d8de9ce9e",
+   "theaterId": "regal-meridian",
+   "title": "Irandu Vaanam",
+   "normTitle": "irandu vaanam",
+   "start": "2027-01-01T23:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "cf815bfa2f9b",
+   "theaterId": "regal-thornton",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-01T23:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
+  },
+  {
+   "id": "7d5011ff3f6e",
+   "theaterId": "regal-meridian",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-01T23:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "020e11d88eec",
+   "theaterId": "regal-meridian",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-01T23:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
+   "source": "cinemaclock-regal-meridian"
+  },
+  {
+   "id": "72e2279b3f00",
+   "theaterId": "regal-thornton",
+   "title": "Avengers: Doomsday",
+   "normTitle": "avengers doomsday",
+   "start": "2027-01-01T23:55:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.regmovies.com/theatres/regal-thornton-place-imax-1937",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-thornton-place",
+   "source": "cinemaclock-regal-thornton"
   }
  ]
 }

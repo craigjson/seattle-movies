@@ -1,7 +1,36 @@
 {
  "date": "2027-01-08",
- "generatedAt": "2026-12-29T20:16:28.010Z",
+ "generatedAt": "2026-12-30T23:46:19.335Z",
  "screenings": [
+  {
+   "id": "f3e68c23bce0",
+   "theaterId": "pacsci-imax",
+   "title": "Blue Whales: Return of the Giants",
+   "normTitle": "blue whales return of the giants",
+   "start": "2027-01-08T12:45:00-08:00",
+   "formats": [
+    "2D",
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/79929/83272",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "bcfa3c0f24ae",
+   "theaterId": "pacsci-imax",
+   "title": "Deep Sky",
+   "normTitle": "deep sky",
+   "start": "2027-01-08T14:15:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/81005/83249",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
   {
    "id": "ae50abefb124",
    "theaterId": "majestic-bay",
@@ -13,6 +42,20 @@
    "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37155?siteToken=qnxpcc571jey8whdwrczs2c7g8",
    "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
    "source": "majestic-bay"
+  },
+  {
+   "id": "e48a8252e965",
+   "theaterId": "pacsci-imax",
+   "title": "Dune: Part 3",
+   "normTitle": "dune part 3",
+   "start": "2027-01-08T15:45:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/80814/83238",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
   },
   {
    "id": "9b1a4d84b5b4",
@@ -79,30 +122,6 @@
    "info": "Hossein Keshavarz, Maryam Ataei · 2026 · 97 min"
   },
   {
-   "id": "a0d4f71df1a9",
-   "theaterId": "tasveer",
-   "title": "The Debut",
-   "normTitle": "debut",
-   "start": "2027-01-08T16:45:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
-  },
-  {
-   "id": "a67bbd152615",
-   "theaterId": "tasveer",
-   "title": "All of a Sudden",
-   "normTitle": "all of a sudden",
-   "start": "2027-01-08T18:20:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
-  },
-  {
    "id": "9f1d256c36b8",
    "theaterId": "beacon",
    "title": "Eros + Massacre",
@@ -165,6 +184,20 @@
    "source": "cinemaclock-tasveer"
   },
   {
+   "id": "70446119625b",
+   "theaterId": "pacsci-imax",
+   "title": "Dune: Part 3",
+   "normTitle": "dune part 3",
+   "start": "2027-01-08T19:30:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/80814/83243",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
    "id": "f7d5b9b7afff",
    "theaterId": "siff-film-center",
    "title": "The Friend's House is Here",
@@ -189,18 +222,6 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-08",
    "source": "siff",
    "info": "Robert Eggers · 2026 · 120 min"
-  },
-  {
-   "id": "5751a2893104",
-   "theaterId": "tasveer",
-   "title": "The Debut",
-   "normTitle": "debut",
-   "start": "2027-01-08T19:40:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
   }
  ]
 }

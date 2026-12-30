@@ -1,6 +1,6 @@
 {
  "date": "2027-01-09",
- "generatedAt": "2026-12-29T20:16:28.010Z",
+ "generatedAt": "2026-12-30T23:46:19.335Z",
  "screenings": [
   {
    "id": "85d1bb5f7089",
@@ -26,6 +26,21 @@
    "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37161?siteToken=qnxpcc571jey8whdwrczs2c7g8",
    "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
    "source": "majestic-bay"
+  },
+  {
+   "id": "56cbc51b0324",
+   "theaterId": "pacsci-imax",
+   "title": "Blue Whales: Return of the Giants",
+   "normTitle": "blue whales return of the giants",
+   "start": "2027-01-09T12:45:00-08:00",
+   "formats": [
+    "2D",
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/79929/83273",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
   },
   {
    "id": "3a8a67c0205b",
@@ -67,6 +82,20 @@
    "info": "Robert Eggers · 2026 · 120 min"
   },
   {
+   "id": "c89f8a566493",
+   "theaterId": "pacsci-imax",
+   "title": "Deep Sky",
+   "normTitle": "deep sky",
+   "start": "2027-01-09T14:15:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/81005/83250",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
    "id": "53345ee080a7",
    "theaterId": "siff-film-center",
    "title": "My Undesirable Friends: Part II - Exile (Chapters 4-5)",
@@ -90,6 +119,20 @@
    "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37164?siteToken=qnxpcc571jey8whdwrczs2c7g8",
    "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
    "source": "majestic-bay"
+  },
+  {
+   "id": "217a4975bd8f",
+   "theaterId": "pacsci-imax",
+   "title": "Dune: Part 3",
+   "normTitle": "dune part 3",
+   "start": "2027-01-09T15:45:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/80814/83239",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
   },
   {
    "id": "99e0e3aef2c2",
@@ -153,30 +196,6 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-09",
    "source": "siff",
    "info": "Robert Eggers · 2026 · 120 min"
-  },
-  {
-   "id": "d521fa1e6fa9",
-   "theaterId": "tasveer",
-   "title": "The Debut",
-   "normTitle": "debut",
-   "start": "2027-01-09T16:55:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
-  },
-  {
-   "id": "304ec154319d",
-   "theaterId": "tasveer",
-   "title": "All of a Sudden",
-   "normTitle": "all of a sudden",
-   "start": "2027-01-09T18:20:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
   },
   {
    "id": "8deac7840f44",
@@ -252,6 +271,20 @@
    "ticketUrl": "https://filmcenter.tasveer.org/home",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
    "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "012adf3978cb",
+   "theaterId": "pacsci-imax",
+   "title": "Dune: Part 3",
+   "normTitle": "dune part 3",
+   "start": "2027-01-09T19:30:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/80814/83244",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
   },
   {
    "id": "fe488e0b1c23",

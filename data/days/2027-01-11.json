@@ -1,6 +1,6 @@
 {
  "date": "2027-01-11",
- "generatedAt": "2026-12-29T20:16:28.010Z",
+ "generatedAt": "2026-12-30T23:46:19.335Z",
  "screenings": [
   {
    "id": "117131c415ff",
@@ -91,18 +91,6 @@
    "info": "Hossein Keshavarz, Maryam Ataei · 2026 · 97 min"
   },
   {
-   "id": "c5eb7a4a7e69",
-   "theaterId": "tasveer",
-   "title": "The Debut",
-   "normTitle": "debut",
-   "start": "2027-01-11T16:55:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
-  },
-  {
    "id": "d90e52cf8759",
    "theaterId": "tasveer",
    "title": "All of a Sudden",
@@ -167,6 +155,18 @@
    "source": "cinemaclock-tasveer"
   },
   {
+   "id": "b149cfc1e05d",
+   "theaterId": "beacon",
+   "title": "Athens, Ga - Inside/Out",
+   "normTitle": "athens ga inside out",
+   "start": "2027-01-11T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/athens-ga-inside-out?showtime=BBPKUHKLUGOQ7TX4M6LSQXAU",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
+  },
+  {
    "id": "bd3d92b940ce",
    "theaterId": "siff-film-center",
    "title": "The Friend's House is Here",
@@ -191,18 +191,6 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-11",
    "source": "siff",
    "info": "Robert Eggers · 2026 · 120 min"
-  },
-  {
-   "id": "6a6a34315f14",
-   "theaterId": "tasveer",
-   "title": "The Debut",
-   "normTitle": "debut",
-   "start": "2027-01-11T19:40:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
   }
  ]
 }

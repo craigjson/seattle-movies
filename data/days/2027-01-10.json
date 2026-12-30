@@ -1,6 +1,6 @@
 {
  "date": "2027-01-10",
- "generatedAt": "2026-12-29T20:16:28.010Z",
+ "generatedAt": "2026-12-30T23:46:19.335Z",
  "screenings": [
   {
    "id": "04d6125b422a",
@@ -26,6 +26,21 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-10",
    "source": "siff",
    "info": "Hossein Keshavarz, Maryam Ataei · 2026 · 97 min"
+  },
+  {
+   "id": "86e564439d9c",
+   "theaterId": "pacsci-imax",
+   "title": "Blue Whales: Return of the Giants",
+   "normTitle": "blue whales return of the giants",
+   "start": "2027-01-10T12:45:00-08:00",
+   "formats": [
+    "2D",
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/79929/83274",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
   },
   {
    "id": "e4118fe5b5b8",
@@ -66,18 +81,6 @@
    "info": "2026"
   },
   {
-   "id": "3b188627beee",
-   "theaterId": "tasveer",
-   "title": "The Debut",
-   "normTitle": "debut",
-   "start": "2027-01-10T13:20:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
-  },
-  {
    "id": "7bd0b668eaa8",
    "theaterId": "siff-uptown",
    "title": "Werwulf",
@@ -101,6 +104,20 @@
    "ticketUrl": "https://thebeacon.film/calendar/movie/pepe-le-moko?showtime=JMPCFAH7NPYLVZRKQOELWGTW",
    "sourceUrl": "https://thebeacon.film/calendar",
    "source": "beacon"
+  },
+  {
+   "id": "b42457bba4d0",
+   "theaterId": "pacsci-imax",
+   "title": "Deep Sky",
+   "normTitle": "deep sky",
+   "start": "2027-01-10T14:15:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/81005/83251",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
   },
   {
    "id": "b777fb7207d2",
@@ -140,6 +157,20 @@
    "source": "majestic-bay"
   },
   {
+   "id": "edd5ae794eb0",
+   "theaterId": "pacsci-imax",
+   "title": "Dune: Part 3",
+   "normTitle": "dune part 3",
+   "start": "2027-01-10T15:45:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/80814/83240",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
    "id": "36099cd7497e",
    "theaterId": "siff-uptown",
    "title": "Artificial",
@@ -176,18 +207,6 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-10",
    "source": "siff",
    "info": "2026"
-  },
-  {
-   "id": "21dc6d3d32a5",
-   "theaterId": "tasveer",
-   "title": "The Debut",
-   "normTitle": "debut",
-   "start": "2027-01-10T16:20:00-08:00",
-   "formats": [],
-   "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
   },
   {
    "id": "01b9a4322d76",
@@ -264,6 +283,20 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-10",
    "source": "siff",
    "info": "2026"
+  },
+  {
+   "id": "c010112d1cbe",
+   "theaterId": "pacsci-imax",
+   "title": "Dune: Part 3",
+   "normTitle": "dune part 3",
+   "start": "2027-01-10T19:30:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/80814/83245",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
   },
   {
    "id": "343e3ca876b4",
