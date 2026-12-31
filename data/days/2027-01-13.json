@@ -1,0 +1,217 @@
+{
+ "date": "2027-01-13",
+ "generatedAt": "2026-12-31T20:03:29.907Z",
+ "screenings": [
+  {
+   "id": "4abdca675383",
+   "theaterId": "pacsci-imax",
+   "title": "Blue Whales: Return of the Giants",
+   "normTitle": "blue whales return of the giants",
+   "start": "2027-01-13T12:45:00-08:00",
+   "formats": [
+    "2D",
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/79929/83275",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "4e56b409d217",
+   "theaterId": "pacsci-imax",
+   "title": "Deep Sky",
+   "normTitle": "deep sky",
+   "start": "2027-01-13T14:15:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/81005/83252",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "f11ac47195a7",
+   "theaterId": "majestic-bay",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-13T15:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37207?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "1af390f92c31",
+   "theaterId": "pacsci-imax",
+   "title": "Dune: Part 3",
+   "normTitle": "dune part 3",
+   "start": "2027-01-13T15:45:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/80814/83241",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "8b5e21f87128",
+   "theaterId": "siff-uptown",
+   "title": "Artificial",
+   "normTitle": "artificial",
+   "start": "2027-01-13T16:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/artificial",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-13",
+   "source": "siff",
+   "info": "Luca Guadanigno · 2026 · 140 min"
+  },
+  {
+   "id": "2c4f08a401f4",
+   "theaterId": "siff-uptown",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-13T16:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/the-debut",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-13",
+   "source": "siff",
+   "info": "2026"
+  },
+  {
+   "id": "9e5a19ec8867",
+   "theaterId": "beacon",
+   "title": "Little Murders",
+   "normTitle": "little murders",
+   "start": "2027-01-13T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/little-murders?showtime=3KR5O6BDZAGROLGLIB5MWDVN",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
+  },
+  {
+   "id": "7515b373b46f",
+   "theaterId": "siff-uptown",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-13T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/werwulf",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-13",
+   "source": "siff",
+   "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "ae8d214665e2",
+   "theaterId": "siff-film-center",
+   "title": "The Friend's House is Here",
+   "normTitle": "friends house is here",
+   "start": "2027-01-13T16:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/the-friends-house-is-here-yr",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-13",
+   "source": "siff",
+   "info": "Hossein Keshavarz, Maryam Ataei · 2026 · 97 min"
+  },
+  {
+   "id": "6cbdf957b194",
+   "theaterId": "majestic-bay",
+   "title": "Best in Show",
+   "normTitle": "best in show",
+   "start": "2027-01-13T19:00:00-08:00",
+   "formats": [],
+   "tags": [
+    "Retro"
+   ],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37209?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "cdb2a43a3507",
+   "theaterId": "siff-uptown",
+   "title": "Artificial",
+   "normTitle": "artificial",
+   "start": "2027-01-13T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/artificial",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-13",
+   "source": "siff",
+   "info": "Luca Guadanigno · 2026 · 140 min"
+  },
+  {
+   "id": "30893c8148cb",
+   "theaterId": "majestic-bay",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-13T19:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://ticketing.useast.veezi.com/purchase/37210?siteToken=qnxpcc571jey8whdwrczs2c7g8",
+   "sourceUrl": "https://ticketing.useast.veezi.com/sessions/qnxpcc571jey8whdwrczs2c7g8",
+   "source": "majestic-bay"
+  },
+  {
+   "id": "54b035976cb6",
+   "theaterId": "siff-uptown",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-13T19:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/the-debut",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-13",
+   "source": "siff",
+   "info": "2026"
+  },
+  {
+   "id": "c03be35bb0a6",
+   "theaterId": "pacsci-imax",
+   "title": "Dune: Part 3",
+   "normTitle": "dune part 3",
+   "start": "2027-01-13T19:30:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/80814/83246",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "4789463c74d3",
+   "theaterId": "siff-film-center",
+   "title": "The Friend's House is Here",
+   "normTitle": "friends house is here",
+   "start": "2027-01-13T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/the-friends-house-is-here-yr",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-13",
+   "source": "siff",
+   "info": "Hossein Keshavarz, Maryam Ataei · 2026 · 97 min"
+  },
+  {
+   "id": "1f46dbc9fd94",
+   "theaterId": "siff-uptown",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-13T19:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/werwulf",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-13",
+   "source": "siff",
+   "info": "Robert Eggers · 2026 · 120 min"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "generatedAt": "2026-12-30T23:46:19.335Z",
+ "generatedAt": "2026-12-31T20:03:29.907Z",
  "screenings": [
   {
    "id": "c5d6f6afa32e",
@@ -1292,9 +1292,9 @@
    "start": "2027-01-02T16:30:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/avengers-doomsday/4556333/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/avengers-doomsday/",
+   "source": "tasveer"
   },
   {
    "id": "8fe73030b91e",
@@ -1340,9 +1340,9 @@
    "start": "2027-01-02T16:40:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/the-debut/4556331/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/the-debut/",
+   "source": "tasveer"
   },
   {
    "id": "3f48728fc067",
@@ -1570,9 +1570,9 @@
    "start": "2027-01-02T18:25:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/all-of-a-sudden/4556334/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/all-of-a-sudden/",
+   "source": "tasveer"
   },
   {
    "id": "b0ca28a5aecb",
@@ -1815,9 +1815,9 @@
    "start": "2027-01-02T19:05:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/avengers-doomsday/4556329/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/avengers-doomsday/",
+   "source": "tasveer"
   },
   {
    "id": "8cbf3702f772",
@@ -2030,9 +2030,9 @@
    "start": "2027-01-02T19:40:00-08:00",
    "formats": [],
    "tags": [],
-   "ticketUrl": "https://filmcenter.tasveer.org/home",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
-   "source": "cinemaclock-tasveer"
+   "ticketUrl": "https://filmcenter.tasveer.org/checkout/showing/the-debut/4556332/",
+   "sourceUrl": "https://filmcenter.tasveer.org/movie/the-debut/",
+   "source": "tasveer"
   },
   {
    "id": "bf219d894337",
