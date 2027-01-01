@@ -1,6 +1,6 @@
 {
  "date": "2027-01-06",
- "generatedAt": "2026-12-31T20:03:29.907Z",
+ "generatedAt": "2027-01-01T20:13:26.974Z",
  "screenings": [
   {
    "id": "b7f82a4e5c6e",
@@ -731,6 +731,18 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "8712c61aaed2",
+   "theaterId": "admiral",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-06T15:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
    "id": "c931b01d0255",
    "theaterId": "amc-oak-tree",
    "title": "Avengers: Doomsday",
@@ -1301,6 +1313,18 @@
    "theaterId": "admiral",
    "title": "Avengers: Doomsday",
    "normTitle": "avengers doomsday",
+   "start": "2027-01-06T18:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.farawayentertainment.com/movie-theatres/washington/seattle/admiral-theater",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/historic-admiral-theater",
+   "source": "cinemaclock-admiral"
+  },
+  {
+   "id": "8d3de3a154d3",
+   "theaterId": "admiral",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
    "start": "2027-01-06T18:30:00-08:00",
    "formats": [],
    "tags": [],

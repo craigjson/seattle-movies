@@ -1,6 +1,6 @@
 {
  "date": "2027-01-05",
- "generatedAt": "2026-12-31T20:03:29.907Z",
+ "generatedAt": "2027-01-01T20:13:26.974Z",
  "screenings": [
   {
    "id": "07dc00face14",
@@ -1563,20 +1563,6 @@
    "source": "majestic-bay"
   },
   {
-   "id": "7ed11ada7958",
-   "theaterId": "amc-pacific-place",
-   "title": "The Angry Birds Movie 3",
-   "normTitle": "angry birds movie 3",
-   "start": "2027-01-05T19:20:00-08:00",
-   "formats": [
-    "3D"
-   ],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
-  },
-  {
    "id": "f9f41ce6b2f7",
    "theaterId": "crest",
    "title": "Dune: Part Three",
@@ -1601,6 +1587,20 @@
    "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-oak-tree-6/showtimes",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-loews-oak-tree-6",
    "source": "cinemaclock-amc-oak-tree"
+  },
+  {
+   "id": "d59801e052a7",
+   "theaterId": "amc-pacific-place",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
+   "start": "2027-01-05T19:30:00-08:00",
+   "formats": [
+    "3D"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "ea08a30241ba",

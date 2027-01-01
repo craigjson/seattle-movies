@@ -1,6 +1,6 @@
 {
  "date": "2027-01-08",
- "generatedAt": "2026-12-31T20:03:29.907Z",
+ "generatedAt": "2027-01-01T20:13:26.974Z",
  "screenings": [
   {
    "id": "f3e68c23bce0",
@@ -71,6 +71,18 @@
    "info": "Luca Guadanigno · 2026 · 140 min"
   },
   {
+   "id": "349ba33b737d",
+   "theaterId": "tasveer",
+   "title": "Tender Loving Care",
+   "normTitle": "tender loving care",
+   "start": "2027-01-08T16:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
    "id": "3ccfa8aef90e",
    "theaterId": "siff-uptown",
    "title": "The Debut",
@@ -120,6 +132,30 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-08",
    "source": "siff",
    "info": "Hossein Keshavarz, Maryam Ataei · 2026 · 97 min"
+  },
+  {
+   "id": "73e81526c984",
+   "theaterId": "tasveer",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-08T17:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "a67bbd152615",
+   "theaterId": "tasveer",
+   "title": "All of a Sudden",
+   "normTitle": "all of a sudden",
+   "start": "2027-01-08T18:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "9f1d256c36b8",
@@ -222,6 +258,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-08",
    "source": "siff",
    "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "c730c3d8bf27",
+   "theaterId": "tasveer",
+   "title": "Tender Loving Care",
+   "normTitle": "tender loving care",
+   "start": "2027-01-08T19:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   }
  ]
 }

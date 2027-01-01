@@ -1,6 +1,6 @@
 {
  "date": "2027-01-10",
- "generatedAt": "2026-12-31T20:03:29.907Z",
+ "generatedAt": "2027-01-01T20:13:26.974Z",
  "screenings": [
   {
    "id": "04d6125b422a",
@@ -56,6 +56,18 @@
    "info": "Luca Guadanigno · 2026 · 140 min"
   },
   {
+   "id": "89734610adba",
+   "theaterId": "tasveer",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-10T12:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
    "id": "8ee19c638c2b",
    "theaterId": "tasveer",
    "title": "Artificial",
@@ -92,6 +104,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-10",
    "source": "siff",
    "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "9b97a6052dea",
+   "theaterId": "tasveer",
+   "title": "Tender Loving Care",
+   "normTitle": "tender loving care",
+   "start": "2027-01-10T13:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "662046143e3d",
@@ -207,6 +231,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-10",
    "source": "siff",
    "info": "2026"
+  },
+  {
+   "id": "b0886bcfc1c4",
+   "theaterId": "tasveer",
+   "title": "Tender Loving Care",
+   "normTitle": "tender loving care",
+   "start": "2027-01-10T16:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "01b9a4322d76",

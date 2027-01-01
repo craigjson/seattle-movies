@@ -1,6 +1,6 @@
 {
  "date": "2027-01-11",
- "generatedAt": "2026-12-31T20:03:29.907Z",
+ "generatedAt": "2027-01-01T20:13:26.974Z",
  "screenings": [
   {
    "id": "117131c415ff",
@@ -39,6 +39,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-11",
    "source": "siff",
    "info": "Luca Guadanigno · 2026 · 140 min"
+  },
+  {
+   "id": "8965d041c3fd",
+   "theaterId": "tasveer",
+   "title": "Tender Loving Care",
+   "normTitle": "tender loving care",
+   "start": "2027-01-11T16:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "b98d1f6866b1",
@@ -89,6 +101,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-11",
    "source": "siff",
    "info": "Hossein Keshavarz, Maryam Ataei · 2026 · 97 min"
+  },
+  {
+   "id": "bc3028e50b71",
+   "theaterId": "tasveer",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-11T17:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "d90e52cf8759",
@@ -191,6 +215,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-11",
    "source": "siff",
    "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "9f47fd0b3a9a",
+   "theaterId": "tasveer",
+   "title": "Tender Loving Care",
+   "normTitle": "tender loving care",
+   "start": "2027-01-11T19:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "date": "2027-01-13",
- "generatedAt": "2026-12-31T20:03:29.907Z",
+ "generatedAt": "2027-01-01T20:13:26.974Z",
  "screenings": [
   {
    "id": "4abdca675383",
@@ -71,6 +71,18 @@
    "info": "Luca Guadanigno · 2026 · 140 min"
   },
   {
+   "id": "45bff71a4d6b",
+   "theaterId": "tasveer",
+   "title": "All of a Sudden",
+   "normTitle": "all of a sudden",
+   "start": "2027-01-13T16:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
    "id": "2c4f08a401f4",
    "theaterId": "siff-uptown",
    "title": "The Debut",
@@ -109,6 +121,18 @@
    "info": "Robert Eggers · 2026 · 120 min"
   },
   {
+   "id": "2ad96261ff37",
+   "theaterId": "tasveer",
+   "title": "Artificial",
+   "normTitle": "artificial",
+   "start": "2027-01-13T16:35:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
    "id": "ae8d214665e2",
    "theaterId": "siff-film-center",
    "title": "The Friend's House is Here",
@@ -120,6 +144,18 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-13",
    "source": "siff",
    "info": "Hossein Keshavarz, Maryam Ataei · 2026 · 97 min"
+  },
+  {
+   "id": "3d002c07e0a8",
+   "theaterId": "tasveer",
+   "title": "Tender Loving Care",
+   "normTitle": "tender loving care",
+   "start": "2027-01-13T17:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   },
   {
    "id": "6cbdf957b194",
@@ -174,6 +210,18 @@
    "info": "2026"
   },
   {
+   "id": "4495b74987fe",
+   "theaterId": "tasveer",
+   "title": "Artificial",
+   "normTitle": "artificial",
+   "start": "2027-01-13T19:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
    "id": "c03be35bb0a6",
    "theaterId": "pacsci-imax",
    "title": "Dune: Part 3",
@@ -212,6 +260,30 @@
    "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-13",
    "source": "siff",
    "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "a7235d5cf9cf",
+   "theaterId": "tasveer",
+   "title": "Tender Loving Care",
+   "normTitle": "tender loving care",
+   "start": "2027-01-13T19:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "77668d841c97",
+   "theaterId": "tasveer",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-13T19:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
   }
  ]
 }

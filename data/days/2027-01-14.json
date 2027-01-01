@@ -1,0 +1,267 @@
+{
+ "date": "2027-01-14",
+ "generatedAt": "2027-01-01T20:13:26.974Z",
+ "screenings": [
+  {
+   "id": "3a2192ec6fa2",
+   "theaterId": "pacsci-imax",
+   "title": "Blue Whales: Return of the Giants",
+   "normTitle": "blue whales return of the giants",
+   "start": "2027-01-14T12:45:00-08:00",
+   "formats": [
+    "2D",
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/79929/83276",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "3fb40bb604bb",
+   "theaterId": "pacsci-imax",
+   "title": "Deep Sky",
+   "normTitle": "deep sky",
+   "start": "2027-01-14T14:15:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/81005/83253",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "6b7112257d0d",
+   "theaterId": "pacsci-imax",
+   "title": "Dune: Part 3",
+   "normTitle": "dune part 3",
+   "start": "2027-01-14T15:45:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/80814/83242",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "c61613b96a99",
+   "theaterId": "tasveer",
+   "title": "All of a Sudden",
+   "normTitle": "all of a sudden",
+   "start": "2027-01-14T15:55:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "fa5e132f7fb7",
+   "theaterId": "siff-uptown",
+   "title": "Artificial",
+   "normTitle": "artificial",
+   "start": "2027-01-14T16:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/artificial",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-14",
+   "source": "siff",
+   "info": "Luca Guadanigno · 2026 · 140 min"
+  },
+  {
+   "id": "c598adf97f0a",
+   "theaterId": "siff-uptown",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-14T16:15:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/the-debut",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-14",
+   "source": "siff",
+   "info": "2026"
+  },
+  {
+   "id": "336b6703e9f9",
+   "theaterId": "beacon",
+   "title": "Little Murders",
+   "normTitle": "little murders",
+   "start": "2027-01-14T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/little-murders?showtime=3KUQVW5ZYDIPLMJFZTJF6XWL",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon"
+  },
+  {
+   "id": "432ee9737492",
+   "theaterId": "siff-uptown",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-14T16:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/werwulf",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-14",
+   "source": "siff",
+   "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "779de91398c1",
+   "theaterId": "tasveer",
+   "title": "Artificial",
+   "normTitle": "artificial",
+   "start": "2027-01-14T16:35:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "d1526622d045",
+   "theaterId": "siff-film-center",
+   "title": "The Friend's House is Here",
+   "normTitle": "friends house is here",
+   "start": "2027-01-14T16:45:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/the-friends-house-is-here-yr",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-14",
+   "source": "siff",
+   "info": "Hossein Keshavarz, Maryam Ataei · 2026 · 97 min"
+  },
+  {
+   "id": "762e37745ec1",
+   "theaterId": "tasveer",
+   "title": "Tender Loving Care",
+   "normTitle": "tender loving care",
+   "start": "2027-01-14T17:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "59b6a8b4a946",
+   "theaterId": "siff-uptown",
+   "title": "Artificial",
+   "normTitle": "artificial",
+   "start": "2027-01-14T19:00:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/artificial",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-14",
+   "source": "siff",
+   "info": "Luca Guadanigno · 2026 · 140 min"
+  },
+  {
+   "id": "7245a4f54128",
+   "theaterId": "siff-uptown",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-14T19:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/the-debut",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-14",
+   "source": "siff",
+   "info": "2026"
+  },
+  {
+   "id": "b8959c051ce6",
+   "theaterId": "tasveer",
+   "title": "Artificial",
+   "normTitle": "artificial",
+   "start": "2027-01-14T19:20:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "b6e8e671a74c",
+   "theaterId": "beacon",
+   "title": "Blindfold Cinema",
+   "normTitle": "blindfold cinema",
+   "start": "2027-01-14T19:30:00-08:00",
+   "formats": [],
+   "tags": [
+    "Secret film",
+    "Free"
+   ],
+   "ticketUrl": "https://thebeacon.film/calendar/movie/blindfold",
+   "sourceUrl": "https://thebeacon.film/calendar",
+   "source": "beacon",
+   "note": "Title revealed at showtime"
+  },
+  {
+   "id": "e5bb0ae7d95f",
+   "theaterId": "pacsci-imax",
+   "title": "Dune: Part 3",
+   "normTitle": "dune part 3",
+   "start": "2027-01-14T19:30:00-08:00",
+   "formats": [
+    "IMAX"
+   ],
+   "tags": [],
+   "ticketUrl": "https://my.pacificsciencecenter.org/80814/83247",
+   "sourceUrl": "https://my.pacificsciencecenter.org/events?k=imax",
+   "source": "pacsci"
+  },
+  {
+   "id": "e4f193db20f2",
+   "theaterId": "siff-film-center",
+   "title": "The Friend's House is Here",
+   "normTitle": "friends house is here",
+   "start": "2027-01-14T19:30:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/the-friends-house-is-here-yr",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-14",
+   "source": "siff",
+   "info": "Hossein Keshavarz, Maryam Ataei · 2026 · 97 min"
+  },
+  {
+   "id": "922bd5437813",
+   "theaterId": "siff-uptown",
+   "title": "Werwulf",
+   "normTitle": "werwulf",
+   "start": "2027-01-14T19:40:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://www.siff.net/cinema/in-theaters/werwulf",
+   "sourceUrl": "https://www.siff.net/calendar?view=list&date=2027-01-14",
+   "source": "siff",
+   "info": "Robert Eggers · 2026 · 120 min"
+  },
+  {
+   "id": "23f9c702203e",
+   "theaterId": "tasveer",
+   "title": "Tender Loving Care",
+   "normTitle": "tender loving care",
+   "start": "2027-01-14T19:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  },
+  {
+   "id": "bc656254463a",
+   "theaterId": "tasveer",
+   "title": "The Debut",
+   "normTitle": "debut",
+   "start": "2027-01-14T19:50:00-08:00",
+   "formats": [],
+   "tags": [],
+   "ticketUrl": "https://filmcenter.tasveer.org/home",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/tasveer-film-center",
+   "source": "cinemaclock-tasveer"
+  }
+ ]
+}

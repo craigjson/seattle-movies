@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "generatedAt": "2026-12-31T20:03:29.907Z",
+ "generatedAt": "2027-01-01T20:13:26.974Z",
  "screenings": [
   {
    "id": "c5d6f6afa32e",
@@ -2561,6 +2561,20 @@
    "source": "cinemaclock-regal-meridian"
   },
   {
+   "id": "871a2e664b48",
+   "theaterId": "amc-pacific-place",
+   "title": "Jumanji: Open World",
+   "normTitle": "jumanji open world",
+   "start": "2027-01-02T22:10:00-08:00",
+   "formats": [
+    "3D"
+   ],
+   "tags": [],
+   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
+   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
+   "source": "cinemaclock-amc-pacific-place"
+  },
+  {
    "id": "997be8305fc1",
    "theaterId": "regal-meridian",
    "title": "The Debut",
@@ -2585,10 +2599,10 @@
    "source": "cinemaclock-regal-thornton"
   },
   {
-   "id": "2971120ac431",
+   "id": "d6cf842705a0",
    "theaterId": "amc-pacific-place",
-   "title": "Pendulum",
-   "normTitle": "pendulum",
+   "title": "The Angry Birds Movie 3",
+   "normTitle": "angry birds movie 3",
    "start": "2027-01-02T22:15:00-08:00",
    "formats": [],
    "tags": [],
@@ -2619,20 +2633,6 @@
    "ticketUrl": "https://www.regmovies.com/theatres/regal-meridian-4dx-1931",
    "sourceUrl": "https://www.cinemaclock.com/movie-theaters/regal-meridian-4dx",
    "source": "cinemaclock-regal-meridian"
-  },
-  {
-   "id": "ea9a8d22f87f",
-   "theaterId": "amc-pacific-place",
-   "title": "The Angry Birds Movie 3",
-   "normTitle": "angry birds movie 3",
-   "start": "2027-01-02T22:20:00-08:00",
-   "formats": [
-    "3D"
-   ],
-   "tags": [],
-   "ticketUrl": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11/showtimes",
-   "sourceUrl": "https://www.cinemaclock.com/movie-theaters/amc-pacific-place-11",
-   "source": "cinemaclock-amc-pacific-place"
   },
   {
    "id": "1954531c3702",
@@ -2687,10 +2687,10 @@
    "source": "cinemaclock-amc-oak-tree"
   },
   {
-   "id": "85b2f97797b1",
+   "id": "1c6a10bc7e25",
    "theaterId": "amc-pacific-place",
-   "title": "Jumanji: Open World",
-   "normTitle": "jumanji open world",
+   "title": "Pendulum",
+   "normTitle": "pendulum",
    "start": "2027-01-02T22:30:00-08:00",
    "formats": [],
    "tags": [],
